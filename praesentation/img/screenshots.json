@@ -1,0 +1,138 @@
+{
+  "generatedAt": 1779100648844,
+  "site": "/Users/yaserozturk/Kundenprojekte/omerkara/website",
+  "shots": [
+    {
+      "page": "index.html",
+      "slug": "index",
+      "device": "desktop",
+      "file": "index-desktop.jpg"
+    },
+    {
+      "page": "index.html",
+      "slug": "index",
+      "device": "mobil",
+      "file": "index-mobil.jpg"
+    },
+    {
+      "page": "kanzlei.html",
+      "slug": "kanzlei",
+      "device": "desktop",
+      "file": "kanzlei-desktop.jpg"
+    },
+    {
+      "page": "kanzlei.html",
+      "slug": "kanzlei",
+      "device": "mobil",
+      "file": "kanzlei-mobil.jpg"
+    },
+    {
+      "page": "recht.html",
+      "slug": "recht",
+      "device": "desktop",
+      "file": "recht-desktop.jpg"
+    },
+    {
+      "page": "recht.html",
+      "slug": "recht",
+      "device": "mobil",
+      "file": "recht-mobil.jpg"
+    },
+    {
+      "page": "recht-arbeitsrecht.html",
+      "slug": "recht-arbeitsrecht",
+      "device": "desktop",
+      "file": "recht-arbeitsrecht-desktop.jpg"
+    },
+    {
+      "page": "recht-arbeitsrecht.html",
+      "slug": "recht-arbeitsrecht",
+      "device": "mobil",
+      "file": "recht-arbeitsrecht-mobil.jpg"
+    },
+    {
+      "page": "steuern.html",
+      "slug": "steuern",
+      "device": "desktop",
+      "file": "steuern-desktop.jpg"
+    },
+    {
+      "page": "steuern.html",
+      "slug": "steuern",
+      "device": "mobil",
+      "file": "steuern-mobil.jpg"
+    },
+    {
+      "page": "steuerberatung.html",
+      "slug": "steuerberatung",
+      "device": "desktop",
+      "file": "steuerberatung-desktop.jpg"
+    },
+    {
+      "page": "steuerberatung.html",
+      "slug": "steuerberatung",
+      "device": "mobil",
+      "file": "steuerberatung-mobil.jpg"
+    },
+    {
+      "page": "tuerkisches-recht.html",
+      "slug": "tuerkisches-recht",
+      "device": "desktop",
+      "file": "tuerkisches-recht-desktop.jpg"
+    },
+    {
+      "page": "tuerkisches-recht.html",
+      "slug": "tuerkisches-recht",
+      "device": "mobil",
+      "file": "tuerkisches-recht-mobil.jpg"
+    },
+    {
+      "page": "karriere.html",
+      "slug": "karriere",
+      "device": "desktop",
+      "file": "karriere-desktop.jpg"
+    },
+    {
+      "page": "karriere.html",
+      "slug": "karriere",
+      "device": "mobil",
+      "file": "karriere-mobil.jpg"
+    },
+    {
+      "page": "links.html",
+      "slug": "links",
+      "device": "desktop",
+      "file": "links-desktop.jpg"
+    },
+    {
+      "page": "links.html",
+      "slug": "links",
+      "device": "mobil",
+      "file": "links-mobil.jpg"
+    },
+    {
+      "page": "kontakt.html",
+      "slug": "kontakt",
+      "device": "desktop",
+      "file": "kontakt-desktop.jpg"
+    },
+    {
+      "page": "kontakt.html",
+      "slug": "kontakt",
+      "device": "mobil",
+      "file": "kontakt-mobil.jpg"
+    },
+    {
+      "page": "tr/index.html",
+      "slug": "tr-index",
+      "device": "desktop",
+      "file": "tr-index-desktop.jpg"
+    },
+    {
+      "page": "tr/index.html",
+      "slug": "tr-index",
+      "device": "mobil",
+      "file": "tr-index-mobil.jpg"
+    }
+  ]
+}

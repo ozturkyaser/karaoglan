@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="ph-arch-title">
+  <title id="ph-arch-title">Gestalteter Platzhalter: ruhige Architekturlinien einer Berliner Altbaufassade</title>
+  <defs>
+    <linearGradient id="phSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1B2C49"/>
+      <stop offset="1" stop-color="#15233B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#phSky)"/>
+  <!-- weit gesetzte Diagonalen als ruhiges Muster -->
+  <g stroke="#A6772E" stroke-width="1" opacity="0.16">
+    <line x1="-100" y1="160" x2="900" y2="-340"/>
+    <line x1="-100" y1="320" x2="900" y2="-180"/>
+    <line x1="-100" y1="480" x2="900" y2="-20"/>
+    <line x1="-100" y1="640" x2="900" y2="140"/>
+    <line x1="-100" y1="800" x2="900" y2="300"/>
+  </g>
+  <!-- abstrakte Altbaufassade in Linien -->
+  <g stroke="#E8DCC6" stroke-width="2" fill="none" opacity="0.85" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Gebaeude-Umriss -->
+    <path d="M210 520 V210 H590 V520"/>
+    <line x1="160" y1="520" x2="640" y2="520"/>
+    <!-- Gesims-Linien -->
+    <line x1="210" y1="270" x2="590" y2="270"/>
+    <line x1="210" y1="340" x2="590" y2="340"/>
+    <line x1="210" y1="410" x2="590" y2="410"/>
+    <!-- Fensterreihe oben -->
+    <rect x="245" y="220" width="44" height="38" rx="3"/>
+    <rect x="328" y="220" width="44" height="38" rx="3"/>
+    <rect x="411" y="220" width="44" height="38" rx="3"/>
+    <rect x="494" y="220" width="44" height="38" rx="3"/>
+    <!-- Fensterreihe mitte 1 -->
+    <rect x="245" y="290" width="44" height="38" rx="3"/>
+    <rect x="328" y="290" width="44" height="38" rx="3"/>
+    <rect x="411" y="290" width="44" height="38" rx="3"/>
+    <rect x="494" y="290" width="44" height="38" rx="3"/>
+    <!-- Fensterreihe mitte 2 -->
+    <rect x="245" y="360" width="44" height="38" rx="3"/>
+    <rect x="328" y="360" width="44" height="38" rx="3"/>
+    <rect x="411" y="360" width="44" height="38" rx="3"/>
+    <rect x="494" y="360" width="44" height="38" rx="3"/>
+    <!-- Portal / Eingang -->
+    <path d="M375 520 V445 a25 25 0 0 1 50 0 V520"/>
+  </g>
+  <!-- Bronze-Akzentlinie -->
+  <rect x="210" y="206" width="380" height="4" fill="#A6772E"/>
+</svg>
