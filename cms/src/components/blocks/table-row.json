@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_blocks_table_rows",
+  "info": {
+    "displayName": "Tabellenzeile",
+    "description": "Eine Zeile der Tabelle mit bis zu drei Spalten (col_a / col_b / col_c). Die erste Zeile des Tabellen-Blocks wird als Kopfzeile dargestellt, alle weiteren als Datenzeilen. Nicht benötigte Spalten einfach leer lassen."
+  },
+  "options": {},
+  "attributes": {
+    "col_a": {
+      "type": "string",
+      "description": "Inhalt der ersten Spalte."
+    },
+    "col_b": {
+      "type": "string",
+      "description": "Inhalt der zweiten Spalte (leer lassen, wenn nur eine Spalte benötigt wird)."
+    },
+    "col_c": {
+      "type": "string",
+      "description": "Inhalt der dritten Spalte (leer lassen, wenn nur zwei Spalten benötigt werden)."
+    }
+  }
+}

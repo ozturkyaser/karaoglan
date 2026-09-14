@@ -1,0 +1,23 @@
+'use strict';
+
+module.exports = ({ env }) => ({
+  auth: {
+    secret: env('ADMIN_JWT_SECRET'),
+  },
+  apiToken: {
+    salt: env('API_TOKEN_SALT'),
+  },
+  transfer: {
+    token: {
+      salt: env('TRANSFER_TOKEN_SALT'),
+    },
+  },
+  flags: {
+    nps: env.bool('FLAG_NPS', true),
+    promoteEE: env.bool('FLAG_PROMOTE_EE', true),
+  },
+  // Nur für `strapi develop`: die private Ablage der Formular-Anhänge liegt
+  // im Projektordner. Ohne diesen Eintrag würde jeder Upload den Dev-Server
+  // neu starten (Datei-Watcher) und die laufende Anfrage abbrechen.
+  watchIgnoreFiles: ['**/.private-uploads/**'],
+});

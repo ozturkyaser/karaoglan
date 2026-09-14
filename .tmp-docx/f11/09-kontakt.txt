@@ -1,0 +1,24 @@
+[berschrift1] 9. Kontakt (kontakt.html)
+SEO-Title: Kontakt | Kanzlei Karaoglan Berlin-Wilmersdorf
+Meta-Description: Kontakt zu den Rechtsanwälten der Anwalts- und Steuerkanzlei Karaoglan: Wittelsbacherstraße 18, 10707 Berlin. Telefon 030 232582520. Kontaktformular und Terminanfrage.
+H1  Kontakt  <<COLOR>>
+Subline: Schildern Sie uns Ihr Anliegen. Wir melden uns zeitnah.
+Formular-Intro
+Schildern Sie uns Ihr Anliegen vertraulich, auf Deutsch, Türkisch, Englisch oder Arabisch. Wir prüfen Ihre Anfrage und melden uns mit einer ersten Einschätzung zum weiteren Vorgehen.
+Bitte beachten Sie: Eine Anfrage über dieses Formular begründet noch kein Mandat. Läuft in den nächsten Tagen eine Frist ab, rufen Sie uns bitte zusätzlich an.
+Auswahlfeld Rechtsgebiet (Kontaktformular)
+Handels- und Gesellschaftsrecht | Arbeitsrecht | Allgemeines Zivilrecht | Verkehrsunfall | Bußgeld und Fahrverbot | Strafrecht | Steuerrecht und Steuerstreit | Erbschaft- und Schenkungsteuer | Steuerstrafrecht | Buchhaltung und Steuererklärung | Mandate mit Türkei-Bezug | Sonstiges
+Auswahlfeld Anliegen (Terminanfrage)
+Recht | Steuern | Buchhaltung und Steuererklärung | Mandate mit Türkei-Bezug | Sonstiges
+Upload-Hinweis
+Senden Sie uns zunächst nur die wichtigsten Unterlagen, etwa den Bescheid oder das Schreiben der Gegenseite. PDF, JPG, PNG oder Word, höchstens 10 MB.
+Datenschutzhinweis unter dem Formular (ersetzt die Einwilligungs-Checkbox)
+Wir verarbeiten Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage. Einzelheiten finden Sie in unserer Datenschutzerklärung.
+[TECH] Pflicht-Checkbox "willige in die Verarbeitung ein" entfernen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO. Eine zusätzlich eingeholte Einwilligung widerspricht der eigenen Datenschutzerklärung und wäre bei Widerruf ein Problem. Gilt auch für die türkische Seite.
+Bürozeiten
+Montag bis Donnerstag: 09:00 bis 12:30 Uhr und 13:30 bis 17:00 Uhr
+Freitag: 09:00 bis 12:30 Uhr
+Termine auch außerhalb dieser Zeiten nach Vereinbarung.
+Anfahrt
+Die Kanzlei liegt in Berlin-Wilmersdorf, wenige Gehminuten vom U-Bahnhof Adenauerplatz (U7) entfernt. Noch näher liegt der U-Bahnhof Konstanzer Straße (U7).
+[TECH] Kartenkoordinaten auf die exakte Adresse setzen. Den sichtbaren Platzhaltertext unter der Karte löschen.

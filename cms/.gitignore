@@ -1,0 +1,21 @@
+# Strapi-Standard — wird beim Init überschrieben/ergänzt
+node_modules/
+.tmp/
+build/
+dist/
+.cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Strapi Upload (lokal)
+public/uploads/
+
+# OS
+.DS_Store
+
+# Private Ablage der Formular-Anhänge (Mandats-/Bewerbungsunterlagen)
+# — darf NIE ins Repository und wird auch beim Deploy nicht überschrieben.
+.private-uploads/

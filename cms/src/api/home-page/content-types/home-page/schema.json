@@ -1,0 +1,230 @@
+{
+  "kind": "singleType",
+  "collectionName": "home_pages",
+  "info": {
+    "singularName": "home-page",
+    "pluralName": "home-pages",
+    "displayName": "Startseite",
+    "description": "Inhalte der Startseite (index.html): Hero, USP-Block, Verzahnungs-Sektion, Leistungs-Kacheln, Anwalts-Profil, Karriere-Teaser und CTA-Band. i18n DE Default, TR Sekundär."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": { "localized": true }
+  },
+  "attributes": {
+    "hero_overline": {
+      "type": "string",
+      "description": "Hero-Etikett (kleine Vorzeile über der Headline, z. B. „Rechts- und Steuerkanzlei Berlin“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "hero_headline": {
+      "type": "string",
+      "required": true,
+      "description": "Hero-Hauptüberschrift (H1, prägnant, max. 12 Wörter).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "hero_lead": {
+      "type": "text",
+      "required": true,
+      "description": "Hero-Beschreibungstext (1–2 Sätze, klare Nutzenformulierung).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "hero_primary_cta_label": {
+      "type": "string",
+      "description": "Beschriftung des Primär-Buttons im Hero (z. B. „Termin anfragen“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "hero_secondary_cta_label": {
+      "type": "string",
+      "description": "Beschriftung des Sekundär-Buttons im Hero (z. B. „Leistungen ansehen“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "hero_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"],
+      "description": "Hero-Bild rechts neben Headline (Architektur-Linienmotiv oder Foto). Wird in die Media Library hochgeladen."
+    },
+    "hero_image_alt": {
+      "type": "string",
+      "description": "Alt-Text des Hero-Bildes (Screen-Reader, SEO — verbindlich).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "hero_trust_items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blocks.repeater-item",
+      "description": "Drei Vertrauens-Marker unter dem Hero (z. B. „Fachanwalt für Steuerrecht“, „Standort Berlin-Wilmersdorf“, „Beratung deutsch & türkisch“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "usp_overline": {
+      "type": "string",
+      "description": "USP-Etikett (z. B. „Warum Karaoglan“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "usp_headline": {
+      "type": "string",
+      "description": "USP-Überschrift (H2 der „Warum wir“-Sektion).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "usp_lead": {
+      "type": "text",
+      "description": "Einleitungstext zur USP-Sektion.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "usp_items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blocks.repeater-item",
+      "description": "USP-Punkte (3× Titel + Beschreibung): „Rechtliche Klarheit“, „Zeitnaher Service“, „Steuerliches Fachwissen“.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "interlock_overline": {
+      "type": "string",
+      "description": "Verzahnungs-Etikett (z. B. „Aus einer Hand“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "interlock_headline": {
+      "type": "string",
+      "description": "Verzahnungs-Überschrift („Recht und Steuern, die ineinandergreifen“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "interlock_body": {
+      "type": "richtext",
+      "description": "Fließtext zur Verzahnung von Recht und Steuern (2–3 Absätze).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "interlock_cta_label": {
+      "type": "string",
+      "description": "CTA-Link unter dem Verzahnungstext (z. B. „Mehr über die Kanzlei“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "tiles_overline": {
+      "type": "string",
+      "description": "Etikett über den Leistungs-Kacheln (z. B. „Leistungen“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "tiles_headline": {
+      "type": "string",
+      "description": "Überschrift über den Leistungs-Kacheln (z. B. „Unsere Beratungsbereiche“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "tiles_lead": {
+      "type": "text",
+      "description": "Einleitung zu den Leistungs-Kacheln.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "profile_overline": {
+      "type": "string",
+      "description": "Etikett über dem Anwalts-Profil-Block auf der Startseite (z. B. „Die Kanzlei“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "profile_headline": {
+      "type": "string",
+      "description": "Überschrift des Profil-Blocks (z. B. „Rechtsanwalt Ömer Karaoglan“). HART-GESPERRT für KI (Namens-Schutz).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "profile_subtitle": {
+      "type": "string",
+      "description": "Untertitel zum Profil-Block (z. B. „Rechtsanwalt, Fachanwalt für Steuerrecht“). HART-GESPERRT für KI (Berufsbezeichnung).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "profile_body": {
+      "type": "richtext",
+      "description": "Werdegangstext (Studium, Zulassung, Erfahrung). HART-GESPERRT für KI (Berufs-Pflichtangaben).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "profile_cta_label": {
+      "type": "string",
+      "description": "Link-Beschriftung unter dem Profil (z. B. „Mehr zur Kanzlei“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "career_overline": {
+      "type": "string",
+      "description": "Karriere-Teaser-Etikett (z. B. „Karriere“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "career_headline": {
+      "type": "string",
+      "description": "Karriere-Teaser-Überschrift („Werden Sie Teil unseres Teams“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "career_body": {
+      "type": "text",
+      "description": "Karriere-Teaser-Text.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "career_cta_label": {
+      "type": "string",
+      "description": "CTA-Button-Beschriftung im Karriere-Teaser (z. B. „Offene Stellen ansehen“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "career_facts": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blocks.repeater-item",
+      "description": "Kennzahlen-Kärtchen im Karriere-Teaser (z. B. „4 offene Stellen“). Feld `text`=Zahl, Feld `detail`=Beschriftung.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "cta_overline": {
+      "type": "string",
+      "description": "Etikett des unteren CTA-Bandes (z. B. „Kontakt“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "cta_headline": {
+      "type": "string",
+      "description": "Überschrift des CTA-Bandes (z. B. „Sie haben ein rechtliches oder steuerliches Anliegen?“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "cta_body": {
+      "type": "text",
+      "description": "Beschreibungstext des CTA-Bandes.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "cta_primary_label": {
+      "type": "string",
+      "description": "Beschriftung des Primär-Buttons im CTA-Band (z. B. „Termin anfragen“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "cta_secondary_label": {
+      "type": "string",
+      "description": "Beschriftung des Sekundär-Buttons im CTA-Band (z. B. „Kontakt aufnehmen“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "service_areas": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::service-area.service-area",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "content_figures": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blocks.content-figure",
+      "description": "Text-neben-Bild-Blöcke (content-figure) im Wechsel. Reihenfolge = Reihenfolge auf der Seite (oben nach unten). Bild, Alt-Text und optionale Bildunterschrift werden ins bestehende Layout injiziert.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "blocks": {
+      "type": "dynamiczone",
+      "components": [
+        "blocks.rich-text",
+        "blocks.card-grid",
+        "blocks.table-block",
+        "blocks.accordion-group",
+        "blocks.cta-band",
+        "blocks.feature-list"
+      ],
+      "description": "Zusätzliche, frei editierbare Inhaltsblöcke, die unter dem kuratierten Seiteninhalt (vor dem Abschluss-CTA/Footer) erscheinen. Reihenfolge = Anzeigereihenfolge. Ideal, damit der KI-Co-Autor ganze neue Abschnitte hinzufügen kann.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+
+    "seo": {
+      "type": "component",
+      "component": "seo.seo-meta",
+      "repeatable": false,
+      "pluginOptions": { "i18n": { "localized": true } }
+    }
+  }
+}

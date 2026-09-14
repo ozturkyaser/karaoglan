@@ -1,0 +1,77 @@
+{
+  "kind": "singleType",
+  "collectionName": "legal_datenschutzes",
+  "info": {
+    "singularName": "legal-datenschutz",
+    "pluralName": "legal-datenschutzes",
+    "displayName": "Datenschutzerklärung",
+    "description": "DSGVO-Datenschutzerklärung. KOMPLETT HART-GESPERRT gegen KI (Headless-CMS-Plan §4.3) — Pflege ausschließlich durch Super-Admin manuell und ggf. nach fachkundiger Prüfung."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": { "localized": false }
+  },
+  "attributes": {
+    "headline": {
+      "type": "string",
+      "default": "Datenschutzerklärung",
+      "description": "Seiten-H1. HART-GESPERRT."
+    },
+    "version": {
+      "type": "string",
+      "default": "1.0",
+      "description": "Versionsnummer der Datenschutzerklärung (interne Buchführung). HART-GESPERRT."
+    },
+    "valid_from": {
+      "type": "date",
+      "description": "Stichtag, ab dem diese Version gültig ist. HART-GESPERRT."
+    },
+    "body": {
+      "type": "richtext",
+      "required": true,
+      "description": "Vollständige Datenschutzerklärung als Fließtext (Abschnitte 1–16). HART-GESPERRT."
+    },
+    "responsible_block": {
+      "type": "richtext",
+      "description": "§1 Verantwortlicher (Name, Anschrift, E-Mail, Telefon). HART-GESPERRT."
+    },
+    "host_provider_block": {
+      "type": "richtext",
+      "description": "Hosting-Anbieter (Name, Anschrift, AV-Vertrag). HART-GESPERRT."
+    },
+    "supervisory_authority_block": {
+      "type": "richtext",
+      "description": "Aufsichtsbehörde (Berliner Beauftragte für Datenschutz – Anschrift). HART-GESPERRT."
+    },
+    "show_handoff_notice": {
+      "type": "boolean",
+      "default": true,
+      "description": "Steuert das gelbe „Hinweis für den Kunden\"-Banner auf der Seite. Solange aktiv, sieht der Besucher den Übergabe-Hinweis. Vor der Freigabe an den Kunden auf AUS stellen — dann verschwindet das Banner."
+    },
+    "handoff_notice": {
+      "type": "richtext",
+      "description": "Text des „Hinweis für den Kunden\"-Banners (nur wirksam, wenn show_handoff_notice aktiv ist). Leer lassen, um den Standardtext zu behalten."
+    },
+    "blocks": {
+      "type": "dynamiczone",
+      "components": [
+        "blocks.rich-text",
+        "blocks.card-grid",
+        "blocks.table-block",
+        "blocks.accordion-group",
+        "blocks.cta-band",
+        "blocks.feature-list"
+      ],
+      "description": "Zusätzliche, frei editierbare Inhaltsblöcke, die unter dem kuratierten Seiteninhalt (vor dem Abschluss-CTA/Footer) erscheinen. Reihenfolge = Anzeigereihenfolge. Ideal, damit der KI-Co-Autor ganze neue Abschnitte hinzufügen kann.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+
+    "seo": {
+      "type": "component",
+      "component": "seo.seo-meta",
+      "repeatable": false
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_seo_seo_metas",
+  "info": {
+    "displayName": "SEO-Daten",
+    "description": "SEO-Block je Seite: Browser-Title, Meta-Description, Social-Bild, Canonical und Indexierungs-Schalter. Wird in jeden Single-Type / Collection-Type eingebaut."
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "maxLength": 120,
+      "description": "Browser-Title / Suchergebnis-Titel (Empfehlung ≤ 60–65 Zeichen sichtbar; technisches Limit 120, da die bestehenden Seiten-Titel ein Marken-Suffix „… | Kanzlei Karaoglan“ tragen). Ohne Wert wird der Page-Title verwendet."
+    },
+    "description": {
+      "type": "text",
+      "maxLength": 320,
+      "description": "Meta-Description / Snippet im Suchergebnis (Empfehlung ≤ 160 Zeichen sichtbar; technisches Limit 320 — zwei Seiten der Kundenfassung 11 liegen mit 223/225 Zeichen über dem früheren Limit von 200)."
+    },
+    "og_image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "description": "Social-Sharing-Bild (Open Graph / Twitter Card). 1200×630 empfohlen."
+    },
+    "canonical": {
+      "type": "string",
+      "description": "Canonical-URL der Seite (in der Regel automatisch, ggf. überschreiben)."
+    },
+    "no_index": {
+      "type": "boolean",
+      "default": false,
+      "description": "Wenn aktiviert: Suchmaschinen indexieren diese Seite NICHT."
+    }
+  }
+}

@@ -1,0 +1,60 @@
+[berschrift1] 2. Kanzlei (kanzlei.html)
+SEO-Title: Über die Kanzlei | Kanzlei Karaoglan Berlin
+Meta-Description: Anwalts- und Steuerkanzlei Karaoglan in Berlin-Wilmersdorf: die Rechtsanwälte Ömer Karaoglan und Onur Kuzu sowie Steuerfachangestellter Sami Matar. Werdegang, Schwerpunkte und Arbeitsweise.
+H1  Die Kanzlei  <<COLOR>>
+Subline: Inhabergeführt, persönlich und mit klarem Blick auf Recht und Steuern.
+Willkommen
+H2  Recht und Steuern zusammen gedacht  <<COLOR>>
+Die Anwalts- und Steuerkanzlei Karaoglan ist inhabergeführt und sitzt in Berlin-Wilmersdorf. Bei uns sind ausschließlich Rechtsanwälte tätig. Als Rechtsanwälte dürfen wir Sie in Steuersachen unbeschränkt vertreten. Wir beraten und vertreten Unternehmen, Selbständige und Privatpersonen in rechtlichen und steuerlichen Fragen.
+Unser Ansatz ist einfach. Wir prüfen die rechtliche und die steuerliche Seite eines Falls gemeinsam, bevor wir handeln. So vermeiden wir Lösungen, die juristisch aufgehen und steuerlich teuer werden. Erreicht eine außergerichtliche Einigung Ihr Ziel schneller, verfolgen wir sie. Ist das nicht der Fall, gehen wir vor Gericht.
+Sie haben bei uns eine feste Ansprechperson, die Ihre Akte kennt. Wir beraten auf Deutsch, Türkisch und Englisch, im Team sprechen wir außerdem Arabisch. Verschwiegenheit ist die Grundlage jedes Mandats.
+Profil 1
+Label: Rechtsanwalt | Kanzleiinhaber
+H2  Ömer Karaoglan  <<COLOR>>
+Ömer Karaoglan ist in Berlin geboren und hat an der Europa-Universität Viadrina in Frankfurt (Oder) Rechtswissenschaften studiert. Vor dem Referendariat arbeitete er in einer Kanzlei mit steuer- und zivilrechtlichem Schwerpunkt.
+Sein Referendariat absolvierte er am Kammergericht Berlin mit Stationen am Landgericht Berlin, bei der Staatsanwaltschaft Berlin und im Finanzamt Wedding. 
+Nach seiner Zulassung durch die Rechtsanwaltskammer Berlin war er als angestellter Rechtsanwalt mit steuer- und zivilrechtlichem Schwerpunkt tätig. Anschließend gründete er die Kanzlei. Seine Schwerpunkte sind das Steuerrecht, das Gesellschaftsrecht und der deutsch-türkische Rechts- und Wirtschaftsverkehr. Er berät auf Deutsch, Türkisch und Englisch.
+Stationen
+[Listenabsatz] Geboren in Berlin
+[Listenabsatz] Studium der Rechtswissenschaften an der Europa-Universität Viadrina, Frankfurt (Oder)
+[Listenabsatz] Mitarbeit in einer Kanzlei mit steuer- und zivilrechtlichem Schwerpunkt
+[Listenabsatz] Referendariat am Kammergericht Berlin, 
+[Listenabsatz] Stationen: Landgericht Berlin, Staatsanwaltschaft Berlin, Finanzamt Wedding
+[Listenabsatz] Zulassung als Rechtsanwalt durch die Rechtsanwaltskammer Berlin. Vertretungsbefugt an allen deutschen Amts-, Land- und Oberlandesgerichten sowie an allen Bundesgerichten (mit Ausnahme des BGH in Zivilsachen)
+[Listenabsatz] Angestellter Rechtsanwalt mit steuer- und zivilrechtlichem Schwerpunkt
+[Listenabsatz] Gründung der Anwalts- und Steuerkanzlei Karaoglan in Berlin-Wilmersdorf
+Profil 2
+Label: Rechtsanwalt
+H2  Onur Kuzu  <<COLOR>>
+Onur Kuzu ist Rechtsanwalt in der Anwalts- und Steuerkanzlei Karaoglan. Er betreut Mandate im Arbeitsrecht, im Zivilrecht und in der Unfallregulierung.
+Er studierte Rechtswissenschaften an der Europa-Universität Viadrina in Frankfurt (Oder) und arbeitete in der Presseabteilung des Bundesministeriums für Bildung und Forschung. Sein Referendariat absolvierte er am Kammergericht Berlin, unter anderem bei der Staatsanwaltschaft Berlin und in der Rechtsabteilung des Bezirksamts Friedrichshain-Kreuzberg.
+Nach seiner Zulassung durch die Rechtsanwaltskammer Berlin war er als Syndikusrechtsanwalt beim Kommunalen Arbeitgeberverband Berlin tätig und anschließend als angestellter Rechtsanwalt mit Schwerpunkt im Arbeits- und Verkehrsrecht. Er berät auf Deutsch, Türkisch und Englisch.
+Stationen Onur Kuzu
+[Listenabsatz] Studium der Rechtswissenschaften an der Europa-Universität Viadrina, Frankfurt (Oder)
+[Listenabsatz] Tätigkeit in der Presseabteilung des Bundesministeriums für Bildung und Forschung
+[Listenabsatz] Referendariat am Kammergericht Berlin, Stationen: Amtsgericht Wedding, Staatsanwaltschaft Berlin, Rechtsabteilung des Bezirksamts Friedrichshain-Kreuzberg von Berlin
+[Listenabsatz] 2024 Zweites Staatsexamen und Zulassung als Rechtsanwalt durch die Rechtsanwaltskammer Berlin
+[Listenabsatz] Syndikusrechtsanwalt beim Kommunalen Arbeitgeberverband Berlin
+[Listenabsatz] Angestellter Rechtsanwalt mit Schwerpunkt im Arbeits- und Verkehrsrecht
+[Listenabsatz] Rechtsanwalt in der Anwalts- und Steuerkanzlei Karaoglan
+[TECH] Platzhalter "ÖK Portrait folgt" durch Fotos ersetzen oder den Bildbereich ausblenden. Das Label "Fachanwalt für Steuerrecht" über dem Profil ersatzlos löschen.
+Profil 3
+Label: Steuerfachangestellter
+H2  Sami Matar  <<COLOR>>
+Sami Matar verantwortet in der Kanzlei die Finanz- und Lohnbuchhaltung unserer Mandanten und bereitet Jahresabschlüsse und Steuererklärungen vor.
+Er ist in Berlin geboren und absolvierte seine Ausbildung zum Steuerfachangestellten am Oberstufenzentrum Logistik, Touristik und Steuern (OSZ Lotis) in Berlin. Anschließend arbeitete er in drei Berliner Kanzleien, zuständig für Finanz- und Lohnbuchhaltung sowie für die Vorbereitung von Jahresabschlüssen und Steuererklärungen. Dort verantwortete er zudem die Digitalisierung und die Gestaltung der Arbeitsabläufe und bildete mehrere Steuerfachangestellte aus. Daneben führt er ein eigenes Büro für Finanz- und Lohnbuchhaltung. Er spricht Deutsch und Arabisch.
+Stationen Sami Matar
+[Listenabsatz] Geboren in Berlin
+[Listenabsatz] Ausbildung zum Steuerfachangestellten am Oberstufenzentrum Logistik, Touristik und Steuern (OSZ Lotis), Berlin
+[Listenabsatz] Angestellter Steuerfachangestellter in drei Berliner Kanzleien
+[Listenabsatz] Schwerpunkte: Finanz- und Lohnbuchhaltung, Vorbereitung von Jahresabschlüssen und Steuererklärungen
+[Listenabsatz] Zuständig für Digitalisierung und Arbeitsabläufe in der Kanzleiorganisation
+[Listenabsatz] Ausbildung mehrerer Steuerfachangestellter bis zum Abschluss
+[Listenabsatz] Eigenes Büro für Finanz- und Lohnbuchhaltung
+[Listenabsatz] Steuerfachangestellter in der Anwalts- und Steuerkanzlei Karaoglan
+[Listenabsatz] Sprachen: Deutsch und Arabisch
+[TECH] Name, Funktion und Foto einer beschäftigten Person erscheinen nur mit deren Einwilligung auf der Website. Einwilligung vor dem Launch in Textform einholen, mit Hinweis auf die jederzeitige Widerrufbarkeit.
+CTA
+H2  Lernen Sie uns persönlich kennen  <<COLOR>>
+Schildern Sie uns Ihr rechtliches oder steuerliches Anliegen. Wir nehmen uns Zeit für ein erstes Gespräch.
+Buttons: Termin anfragen | Kontakt aufnehmen

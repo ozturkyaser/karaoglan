@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_blocks_card_grids",
+  "info": {
+    "displayName": "Kachel-Raster",
+    "description": "Raster aus Kacheln (z. B. abgeschlossene Mandate, Leistungen, Themen). Optionaler Gruppentitel + Einleitung, darunter mehrere Kacheln. Ideal für eine „Errungenschaften“-Liste."
+  },
+  "options": {},
+  "attributes": {
+    "group_title": {
+      "type": "string",
+      "description": "Optionale Überschrift über dem Kachel-Raster (z. B. „Ausgewählte Mandate“)."
+    },
+    "intro": {
+      "type": "text",
+      "description": "Optionaler Einleitungstext direkt unter dem Gruppentitel."
+    },
+    "cards": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blocks.card",
+      "description": "Die einzelnen Kacheln des Rasters (jeweils Titel-Pflichtfeld, optional Text + Link)."
+    }
+  }
+}

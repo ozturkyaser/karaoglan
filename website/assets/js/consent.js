@@ -196,7 +196,7 @@
       var iframe = document.createElement('iframe');
       iframe.src = mapsUrl;
       iframe.className = 'map-embed';
-      iframe.title = 'Standort der Kanzlei auf Google Maps';
+      iframe.title = 'Standort der Kanzlei auf der OpenStreetMap-Karte';
       iframe.loading = 'lazy';
       iframe.setAttribute('referrerpolicy', 'no-referrer-when-downgrade');
       iframe.allowFullscreen = true;

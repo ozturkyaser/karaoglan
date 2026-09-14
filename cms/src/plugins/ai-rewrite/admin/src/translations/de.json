@@ -1,0 +1,14 @@
+{
+  "plugin.name": "KI umformulieren",
+  "modal.title": "Mit KI umformulieren",
+  "modal.apply": "Übernehmen",
+  "modal.discard": "Verwerfen",
+  "tone.sachlicher": "Sachlicher",
+  "tone.einfacher": "Einfacher",
+  "tone.kuerzer": "Kürzer",
+  "tone.tr": "Nach TR übersetzen",
+  "settings.section": "KI umformulieren",
+  "settings.link": "Konfiguration",
+  "companion.title": "KI-Co-Autor",
+  "menu.label": "KI-Autor"
+}

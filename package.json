@@ -1,0 +1,18 @@
+{
+  "name": "karaoglan-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Anwalts- und Steuerkanzlei Karaoglan — Monorepo: website/ (statisch, Referenz), cms/ (Strapi), cms-ai/ (KI-Endpoint), scripts/ (Build aus Strapi).",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-from-strapi.mjs",
+    "diff": "node scripts/diff-html.mjs",
+    "cms:dev": "cd cms && npm run develop",
+    "cms:seed": "cd cms && npm run seed",
+    "ai:dev": "cd cms-ai && npm run dev",
+    "ai:start": "cd cms-ai && npm run start"
+  },
+  "devDependencies": {
+    "cheerio": "^1.0.0-rc.12"
+  }
+}

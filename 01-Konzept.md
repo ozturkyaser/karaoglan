@@ -94,34 +94,44 @@ und Aktenstatus. Das ist **nicht** Teil dieses Briefings und wird als optionaler
 
 ## 5. Plattform-/Tech-Empfehlung
 
-**Empfehlung: WordPress (aktuelle Version) mit Block-Editor (Gutenberg) und einem hochwertigen, performanten Theme bzw. dem Block-Theme-Ansatz.**
+**Empfehlung (aktualisiert 2026-05-27): Headless CMS — Strapi v5 (self-hosted Node) als Backend für Inhalte und Medien, das bestehende Frontend (statisches HTML/CSS/JS unter `website/`) wird per API befüllt, ergänzt um einen kleinen KI-Editor-Endpoint (Anthropic-API), sodass Inhalte sowohl manuell als auch per KI-Vorschlag bearbeitbar sind.**
 
-### 5.1 Warum WordPress
+Die ursprüngliche Empfehlung war WordPress (siehe historische Variante unter §5.4). Auf ausdrücklichen Wunsch des Inhabers (27.05.2026) wird stattdessen ein Headless-CMS-Setup umgesetzt, weil der Inhaber Inhaltspflege **per API und KI** möchte. Details siehe `05-Headless-CMS-Plan.md`.
 
-- **Inhaltspflege durch den Kunden:** Stellenanzeigen, Leistungstexte und Linksammlung kann das Kanzlei-Team nach kurzer Einweisung selbst pflegen. Genau das ist hier der Kernbedarf.
-- **Mehrsprachigkeit DE/TR:** ausgereifte, etablierte Lösungen verfügbar — Empfehlung **Polylang** (schlank, DSGVO-unkritisch, klare URL-Struktur `/de/` `/tr/`, getrennte SEO-Metadaten je Sprache). Alternative WPML bei größerem Übersetzungsvolumen.
-- **Formulare:** ausgereifte Plugins für Kontakt-, Bewerbungs- und Terminanfrageformular inkl. Datei-Upload, Spam-Schutz und DSGVO-Einwilligung.
-- **SEO:** sehr starkes Ökosystem (siehe Abschnitt 10).
-- **Wirtschaftlichkeit & Zukunftssicherheit:** größtes CMS-Ökosystem, Hosting in Deutschland problemlos, kein Vendor-Lock-in, der Kunde findet später jederzeit Dienstleister.
-- **Strukturierte Stellenanzeigen:** Karriere-Stellen werden als eigener Custom-Post-Type (oder strukturierter Inhaltstyp) angelegt — neue Anzeigen sind dann in 5 Minuten online, inkl. Job-Schema für Google.
+### 5.1 Warum Strapi (Headless)
+
+- **Inhaltspflege manuell + KI:** Strapi-Admin für klassische Pflege; ein eigener kleiner Endpoint nutzt dieselbe Strapi-API mit einem Editor-Token, holt sich von der Anthropic-API einen Textvorschlag und schreibt ihn als Draft zurück — derselbe Datenpfad für Mensch und KI, keine Parallelwelten.
+- **Klare Trennung Frontend/Backend:** Frontend bleibt statisch, schnell, kein PHP, keine Plugin-Wildwuchs-Risiken. Strapi kann ausfallen, ohne dass die Website ausfällt.
+- **Mehrsprachigkeit DE/TR:** Strapi i18n als Plugin enthalten (Default DE, Sekundär TR, eigene Locale je Datensatz).
+- **Strukturierte Stellenanzeigen:** als eigener Collection-Type `job-posting` mit allen für `JobPosting`-Schema relevanten Feldern (`datePosted`, `validThrough`, `employmentType`, `hiringOrganization` …).
+- **Rollen & Tokens:** feinkörnige Berechtigungen — Kunde als `Editor` (kein Super-Admin), KI als `editor-bot` mit harter Sperre auf Pflichtangaben (Telefon, Adresse, Impressum, Berufshaftpflicht). Schutz auf zwei Ebenen: Strapi-Rolle **und** KI-Endpoint-Whitelist.
+- **EU-/DSGVO-tauglich:** self-hosted bei europäischem Anbieter (Hetzner / DigitalOcean Frankfurt), kein US-SaaS-Lock-in. Wichtig wegen Anwaltsgeheimnis und Bewerberdaten (§10.3).
+- **Open Source, kein Vendor-Lock-in:** Strapi-Inhalte lassen sich jederzeit als JSON exportieren; das Frontend ist ein eigenständiges statisches Artefakt.
 
 ### 5.2 Geprüfte Alternativen und warum nicht
 
 | Plattform | Bewertung | Ergebnis |
 |---|---|---|
-| **Webflow** | sehr gutes, modernes Design, native Lokalisierung; aber laufende Plattform-Abo-Kosten, Hosting in den USA (DSGVO-Prüfung nötig), Inhaltspflege für juristische Laien weniger gewohnt, Lokalisierung kostenpflichtig in höheren Tarifen | nicht empfohlen — Kosten/Datenschutz/Lock-in |
-| **Craft CMS** | exzellent für Entwickler und komplexe Strukturen, gute Mehrsprachigkeit; für eine Einzelkanzlei jedoch überdimensioniert, kleineres Dienstleister-Ökosystem | nicht empfohlen — zu komplex für den Bedarf |
-| **TYPO3** | sehr stark bei mehrsprachigen Enterprise-Sites; hoher Pflege- und Einarbeitungsaufwand | nicht empfohlen — Overkill für Einzelkanzlei |
-| **Baukasten (Jimdo/Wix etc.)** | schnell, günstig; aber limitierte SEO-/Struktur-Kontrolle, schwächere Mehrsprachigkeit, wirkt weniger individuell | nicht empfohlen — erreicht das geforderte Niveau nicht |
-| **Individuelle Web-App (Next.js + DB)** | maximale Freiheit; hier ohne Eigenlogik unnötig teuer und wartungsintensiv für den Kunden | nicht empfohlen — siehe Abschnitt 4 |
+| **WordPress** | das ursprünglich vorgeschlagene CMS; sehr großes Ökosystem, einfache Inhaltspflege, viele Plugins; ABER PHP-Monolith macht eine saubere KI-API-Integration aufwendiger (REST-API zwar vorhanden, aber Plugin-/Block-Editor-Konsistenz und KI-Vorschlags-Workflow weniger natürlich als bei Headless) | nicht gewählt — Kunde wünscht KI-Editor-Integration |
+| **Webflow** | sehr gutes Design-Tooling, native Lokalisierung; aber laufende Plattform-Abo-Kosten, US-Hosting (DSGVO-Prüfung nötig), Lock-in bei den Inhalten | nicht empfohlen — Kosten/Datenschutz/Lock-in |
+| **Craft CMS** | exzellent für Entwickler, gute Mehrsprachigkeit; für Einzelkanzlei überdimensioniert, kleineres Ökosystem | nicht empfohlen — zu komplex |
+| **TYPO3** | stark bei mehrsprachigen Enterprise-Sites; hoher Pflege-/Einarbeitungsaufwand | nicht empfohlen — Overkill |
+| **Sanity / Contentful (Headless SaaS)** | sehr starke Headless-CMS; Sanity hat exzellentes Editor-UI, Contentful enterprise-fertig; ABER laufende SaaS-Kosten, US-Hosting (DSGVO-Prüfung), Inhalte liegen extern | nicht gewählt — DSGVO + Kostenstruktur |
+| **Directus** | ebenfalls solides Open-Source-Headless-CMS, Postgres-nativ, gute API; sehr nah an Strapi | gleichwertig vertretbar — Entscheidung pro Strapi wegen größerem Plugin-/Beispiel-Ökosystem und ausdrücklicher Nennung durch den Inhaber |
+| **Baukasten (Jimdo/Wix)** | schnell, günstig; limitierte SEO-/Struktur-Kontrolle, keine API-Pflege | nicht empfohlen |
+| **Individuelle Web-App (Next.js + DB)** | maximale Freiheit; hier ohne Eigenlogik unnötig teuer | nicht empfohlen — siehe Abschnitt 4 |
 
 ### 5.3 Technischer Rahmen
 
-- **Hosting:** deutscher/EU-Anbieter mit aktuellem PHP, SSL, automatischen Backups, Staging-Umgebung. (Hinweis: Der Kunde hat ggf. bereits Hosting bei All-Inkl/Kasserver — vor Setup prüfen, siehe Offene Fragen.)
-- **Domain:** `ra-karaoglan.de` ist laut Briefing bereits in Gebrauch (E-Mail-Adressen). Verwendung als primäre Domain.
-- **Theme:** performantes, schlankes Block-Theme oder etabliertes Premium-Theme; individuelle Gestaltung übernimmt der Designer in Phase 02.
-- **Performance:** Caching-Plugin, Bildoptimierung (WebP), Lazy Loading. Ziel: siehe Abschnitt 10.
-- **Wartung:** Wartungsvertrag empfohlen (Updates Core/Plugins, Sicherheits-Monitoring, Backups).
+- **Hosting:** deutscher/EU-Anbieter mit Node-Runtime + Postgres, SSL, automatischen Backups, Staging-Umgebung. Empfehlung: Hetzner VPS (Frankfurt) oder DigitalOcean Frankfurt; Strapi unter `cms.ra-karaoglan.de`, Frontend statisch unter `ra-karaoglan.de`. Details siehe `05-Headless-CMS-Plan.md` §8.
+- **Domain:** `ra-karaoglan.de` ist laut Briefing bereits in Gebrauch (E-Mail-Adressen). Verwendung als primäre Domain. Subdomain `cms.ra-karaoglan.de` für das Backend.
+- **Frontend:** bleibt das bestehende statische HTML/CSS/JS-Setup unter `website/`, wird zur Build-Zeit aus dem CMS gefüllt. Designkomponenten unverändert.
+- **Performance:** Static-Hosting mit aktiviertem HTTP-Caching, bereits implementierte WebP-/Lazy-Loading-Patterns aus Phase 03 bleiben. Ziel: siehe Abschnitt 10.
+- **Wartung:** Wartungsvertrag empfohlen (Strapi-Updates, Postgres-Backups, Security-Patches Node, Sicherheits-Monitoring).
+
+### 5.4 Historische Variante (nicht aktiv)
+
+Die ursprüngliche Konzept-Empfehlung war **WordPress mit Block-Editor und Polylang**. Diese Variante wurde durch die Headless-Entscheidung vom 27.05.2026 ersetzt und ist nur noch als Referenz für künftige Vergleiche dokumentiert. Begründung der Ablösung: Kunde möchte ausdrücklich eine **API-zentrierte Inhaltspflege**, in die ein **KI-Editor** sauber eingebunden werden kann — das ist mit Strapi/Headless deutlich natürlicher als mit WordPress.
 
 ---
 

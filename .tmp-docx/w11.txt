@@ -1,0 +1,767 @@
+Anwalts- und Steuerkanzlei Karaoglan  <<COLOR>>
+Website-Texte | Go-Live-Fassung
+Stand: 14.09.2026, Fassung 11 | Basis: Staging omer.ventureyoungs.de  <<COLOR>>
+Markierungen
+[ERGÄNZEN]  Angabe fehlt. Ohne sie nicht live gehen.  <<HL>>
+[PRÜFEN]  Tatsache bestätigen oder Satz streichen.  <<HL>>
+[TECH]  Anweisung an den Entwickler, kein Seitentext.
+URL-Struktur bleibt unverändert. Keine neuen Seiten.
+Alle Texte ersetzen die Staging-Texte vollständig. Was hier nicht steht, fliegt raus.
+
+Inhalt  <<COLOR>>
+0. Globale Elemente (alle Seiten)
+1. Startseite (index.html)
+2. Kanzlei (kanzlei.html)
+3. Recht | Übersicht (recht.html)
+3.1 Handels- und Gesellschaftsrecht (recht-handels-gesellschaftsrecht.html)
+3.2 Arbeitsrecht (recht-arbeitsrecht.html)
+3.3 Allgemeines Zivilrecht (recht-zivilrecht.html)
+3.4 Strafrecht (recht-strafrecht.html)
+4. Steuern | Übersicht (steuern.html)
+4.1 Allgemeines Steuerrecht (steuern-allgemeines-steuerrecht.html)
+4.2 Steuerverfahren und Steuerstreit (steuern-verfahren-streit.html)
+4.3 Erbschaft- und Schenkungsteuer (steuern-erbschaft-schenkung.html)
+4.4 Steuerstrafrecht (steuern-steuerstrafrecht.html)
+5. Steuerberatung | Übersicht (steuerberatung.html)
+5.1 Lohnbuchführung (steuerberatung-lohnbuchfuehrung.html)
+5.2 Finanzbuchführung (steuerberatung-finanzbuchfuehrung.html)
+5.3 Jahresabschluss (steuerberatung-jahresabschluss.html)
+5.4 Steuererklärung (steuerberatung-steuererklaerung.html)
+6. Mandate mit Türkei-Bezug (tuerkisches-recht.html)
+7. Karriere (karriere.html)
+8. Aktuelles (aktuelles.html)
+9. Kontakt (kontakt.html)
+10. Impressum (impressum.html) | vollständiger Ersatztext
+11. Datenschutzerklärung (datenschutz.html) | Änderungen
+12. Türkische Seite (tr/index.html) | vollständiger Ersatztext
+Anhang: Offene Punkte vor Go-Live
+
+[berschrift1] 0. Globale Elemente (alle Seiten)
+Kanzleiname (Logo, Header, Footer, og:site_name, Copyright, Impressum)
+Anwalts- und Steuerkanzlei Karaoglan
+Kurzform in SEO-Titeln, weil dort die Zeichenzahl begrenzt ist: Kanzlei Karaoglan
+[TECH] BEDINGUNG ZUR FIRMIERUNG, zwingend umsetzen. Der BGH hat die Bezeichnung "Anwalts- und Steuerkanzlei" nur deshalb zugelassen, weil im selben Briefkopf die Namen der Berufsträger mit ihren Berufsbezeichnungen standen (BGH, Urt. v. 19.04.2001 – I ZR 46/99). Überall dort, wo der Kanzleiname erscheint, müssen deshalb auch die Berufsbezeichnungen erscheinen:
+[Listenabsatz] Logo im Header jeder Seite: direkt unter oder neben dem Schriftzug die Zeile "Rechtsanwälte Karaoglan und Kuzu", in kleinerer Schrift, fest mit dem Logo verbunden
+[Listenabsatz] Footer jeder Seite: unter dem Kanzleinamen die Zeile "Rechtsanwalt Ömer Karaoglan | Rechtsanwalt Onur Kuzu"
+[Listenabsatz] Meta-Descriptions, og:site_name und Social-Media-Vorschauen: dort erscheint der Name ohne die Seite ringsum, deshalb muss das Wort "Rechtsanwälte" im Text vorkommen
+[Listenabsatz] Briefkopf, Kanzleischild, Stempel, Visitenkarten, Social-Media-Profile: gleiche Regel
+[Listenabsatz] Kein Hinweis, der einen Steuerberater oder eine Steuerberatungsgesellschaft nahelegt
+Steht der Name isoliert ohne diesen Zusatz, entfällt die Grundlage der Entscheidung.
+[TECH] Zwei Logovarianten anlegen. Volle Variante "Anwalts- und Steuerkanzlei Karaoglan" mit der Subline "Rechtsanwälte Karaoglan und Kuzu" für Header, Briefkopf, Kanzleischild und Visitenkarten. Kompakte Variante ohne den Steuerzusatz, nur Wortmarke oder Siegel, für Favicon, Stempel, Social-Media-Avatar und alle Flächen, auf denen die Subline nicht lesbar mitläuft. Der Steuerzusatz darf nie ohne die Berufsbezeichnung erscheinen.
+[TECH] "Rechts- und Steuerkanzlei Karaoglan" überall ersetzen, auch in Meta-Tags und im Copyright.
+Footer-Claim
+Kanzlei in Berlin-Wilmersdorf für Recht und Steuern. Schwerpunkt im deutsch-türkischen Rechts- und Wirtschaftsverkehr.
+Footer-Kontakt
+Anwalts- und Steuerkanzlei Karaoglan
+Rechtsanwalt Ömer Karaoglan | Rechtsanwalt Onur Kuzu
+Wittelsbacherstraße 18
+10707 Berlin
+Telefon: 030 232582520
+E-Mail: info@ra-karaoglan.de
+Termine nach Vereinbarung
+[TECH] Footer zeigt "+49 (0)30 – XXXXXXX". Auf tuerkisches-recht.html zeigt der tel:-Link auf +49XXXXXXXX. Überall dieselbe geprüfte Nummer einsetzen.
+Footer-Links Leistungen: Recht | Steuern | Steuerberatung | Türkei-Bezug
+Footer-Links Kanzlei: Über die Kanzlei | Karriere | Aktuelles | Kontakt
+Navigation [TECH]
+Mobile Navigation: "Steuern" samt Unterseiten und "Deutsch-Türkisch" fehlen, ergänzen.
+"Links" aus der Hauptnavigation entfernen.
+Label "Türkisches Recht" überall ersetzen: Navigation "Türkei-Bezug", Footer und Formulare "Mandate mit Türkei-Bezug".
+Mega-Menü-Teaser: "Deutsch-türkischer Wirtschafts- und Rechtsverkehr. Ein Schwerpunkt der Kanzlei."
+
+[berschrift1] 1. Startseite (index.html)
+SEO-Title: Kanzlei Karaoglan Berlin | Rechtsanwälte für Recht und Steuern
+Meta-Description: Anwalts- und Steuerkanzlei Karaoglan in Berlin: Rechtsanwälte für Recht und Steuern aus einer Hand. Für kleine und mittlere Unternehmen und Privatpersonen. Steuerstreit, Gesellschaftsrecht, Unfallregulierung und Türkei-Bezug.
+H1  Recht und Steuern aus einer Hand  <<COLOR>>
+Subline: Wir verbinden rechtliche und steuerliche Beratung. Für inhabergeführte Unternehmen, Selbständige und Privatpersonen. In Berlin und mit Bezug zur Türkei.
+Buttons: Termin anfragen | Leistungen ansehen
+Trust-Leiste
+Tätigkeitsschwerpunkt Steuerrecht
+Standort Berlin-Wilmersdorf
+Wir sprechen Deutsch, Türkisch, Englisch und Arabisch
+Persönlich und diskret
+[TECH] Alt-Text Hero-Bild: "Fassade eines Berliner Altbaus". Der Text "Gestalteter Platzhalter" muss raus.
+Block "Aus einer Hand"
+Willkommen in der Anwalts- und Steuerkanzlei Karaoglan. Als Rechtsanwälte beraten und vertreten wir inhabergeführte Unternehmen, Selbständige und Privatpersonen in rechtlichen und steuerlichen Fragen.
+Viele Probleme haben eine rechtliche und eine steuerliche Seite. Ein Aufhebungsvertrag regelt die Abfindung und bestimmt zugleich, wie viel davon nach Steuern bleibt. Eine Übertragung von GmbH-Anteilen ist Gesellschaftsrecht und Schenkungsteuer in einem. Wir prüfen beide Seiten von Anfang an. Sie brauchen für Ihr Anliegen keine zweite Kanzlei.
+Wo es sinnvoll ist, lösen wir Ihr Anliegen außergerichtlich. Wo es nötig ist, vertreten wir Sie vor Finanzamt, Behörden und Gerichten.
+Für Spezialfragen arbeiten wir mit ausgewählten Steuerberatern und Kollegen zusammen.
+Leistungen
+H2  Beratungsbereiche der Kanzlei  <<COLOR>>
+Intro: Vier Schwerpunkte für Unternehmen und Privatpersonen.
+Karte 1 | Unternehmen und Selbständige
+Gründung, Gesellschaftsverträge, Geschäftsführerhaftung, Arbeitsrecht für Arbeitgeber, Buchhaltung und Jahresabschluss. Für Handel, Handwerk, Gastronomie, Dienstleister sowie Taxi- und Mietwagenbetriebe.
+Link: Unternehmerberatung ansehen → recht-handels-gesellschaftsrecht.html
+Karte 2 | Privatpersonen
+Steuererklärung und Einspruch, Erbschaft und Schenkung, Unfallregulierung, Verträge und Forderungen, Strafverfahren.
+Link: Leistungen für Privatpersonen → recht.html
+Karte 3 | Steuerrecht und Steuerstreit
+Einspruch, Betriebsprüfung, Finanzgericht, Erbschaft- und Schenkungsteuer und Steuerstrafrecht.
+Link: Steuerrecht ansehen → steuern.html
+Karte 4 | Türkei-Bezug
+Rechtliche und steuerliche Fragen, die Deutschland und die Türkei berühren. Beratung auf Deutsch und Türkisch.
+Link: Mehr erfahren → tuerkisches-recht.html
+Textlink unter den Karten: Alle Rechtsgebiete im Überblick → recht.html
+Karriere-Teaser
+H2  Werden Sie Teil unseres Teams  <<COLOR>>
+Wir suchen Steuerfachangestellte und Verstärkung für unser Sekretariat. Sie arbeiten in einem kleinen Team in Berlin-Wilmersdorf und von Anfang an nah an echten Mandaten.
+Drei Wertebausteine
+Rechtliche Klarheit
+Wir ordnen Ihren Fall ein und sagen Ihnen offen, welche Schritte sinnvoll sind und wo die Risiken liegen. Auch dann, wenn sich ein Verfahren nicht lohnt.
+Fristen im Blick
+Im Steuer- und Arbeitsrecht entscheiden oft wenige Wochen. Wir prüfen die Fristen zuerst und halten Sie über jeden Verfahrensschritt auf dem Laufenden.
+Steuerliches Fachwissen
+Steuerrecht ist ein Schwerpunkt der Kanzlei. Wir zeigen Ihnen Pflichten und Gestaltungsspielräume und vertreten Sie, wenn es mit dem Finanzamt zum Streit kommt.
+Schwerpunkt-Block
+H2  Recht und Steuern mit Türkei-Bezug  <<COLOR>>
+Unternehmen und Familien mit Verbindungen in beide Länder stehen vor Fragen, die eine Rechtsordnung allein nicht beantwortet. Wir beraten zum deutschen Recht und Steuerrecht mit Blick auf die Türkei. Auf Deutsch und auf Türkisch.
+[Listenabsatz] Gründung und Niederlassung türkischer Unternehmen in Deutschland
+[Listenabsatz] Erbfälle und Schenkungen mit Vermögen in beiden Ländern
+[Listenabsatz] Einkünfte und Konten in der Türkei: Erklärungspflichten in Deutschland
+Button: Mehr erfahren → tuerkisches-recht.html
+Arbeitsweise
+H2  Klarer Ablauf. Persönliche Beratung.  <<COLOR>>
+01 Anfrage
+Sie schildern Ihr Anliegen telefonisch oder über das Kontaktformular.
+02 Erste Einordnung
+Wir prüfen Fristen, Dringlichkeit und welche Unterlagen wir benötigen.
+03 Beratungsgespräch
+Wir besprechen Sachverhalt, Risiken, Handlungsoptionen und die voraussichtlichen Kosten.
+04 Umsetzung
+Wir vertreten Ihre Interessen außergerichtlich, gegenüber Behörden oder vor Gericht.
+Team-Block (ersetzt den bisherigen Einzelblock "Rechtsanwalt Ömer Karaoglan")
+H2  Ihre Ansprechpartner  <<COLOR>>
+Ömer Karaoglan
+Rechtsanwalt | Kanzleiinhaber
+Steuerrecht, Gesellschaftsrecht und Sachverhalte mit Türkei-Bezug. Referendariat am Kammergericht Berlin mit Station im Finanzamt. Berät auf Deutsch, Türkisch und Englisch.
+Onur Kuzu
+Rechtsanwalt
+Arbeitsrecht, Verkehrsunfälle und allgemeines Zivilrecht. Referendariat am Kammergericht Berlin, zuvor Syndikusrechtsanwalt bei einem kommunalen Arbeitgeberverband. Berät auf Deutsch, Türkisch und Englisch.
+Sami Matar
+Steuerfachangestellter
+Finanz- und Lohnbuchhaltung. Langjährig in Berliner Kanzleien tätig, dort auch zuständig für Digitalisierung und Arbeitsabläufe. Spricht Deutsch und Arabisch. [PRÜFEN: weitere Sprachen?]  <<HL>>
+Button: Mehr über die Kanzlei → kanzlei.html
+[TECH] Die Liste "Rechtsanwalt seit 2021 / Fachanwalt für Steuerrecht seit 2025" ersatzlos löschen.
+Aktuelles-Block
+[TECH] Bis zum Launch ausblenden. Die drei Teaser (Einspruch, Betriebsprüfung, GmbH-Gründung) verlinken auf keine existierenden Beiträge. Wieder einblenden, sobald drei geprüfte Beiträge online sind.
+Kontakt-Block
+H2  Sie haben ein rechtliches oder steuerliches Anliegen?  <<COLOR>>
+Schildern Sie uns Ihr Anliegen. Wir melden uns zeitnah mit einer ersten Einschätzung zum weiteren Vorgehen.
+Buttons: Anliegen vertraulich schildern → kontakt.html | 030 232582520 (tel:-Link)
+[TECH] Der zweite Button "Kontakt aufnehmen" zeigt derzeit auf steuern.html.
+
+[berschrift1] 2. Kanzlei (kanzlei.html)
+SEO-Title: Über die Kanzlei | Kanzlei Karaoglan Berlin
+Meta-Description: Anwalts- und Steuerkanzlei Karaoglan in Berlin-Wilmersdorf: die Rechtsanwälte Ömer Karaoglan und Onur Kuzu sowie Steuerfachangestellter Sami Matar. Werdegang, Schwerpunkte und Arbeitsweise.
+H1  Die Kanzlei  <<COLOR>>
+Subline: Inhabergeführt, persönlich und mit klarem Blick auf Recht und Steuern.
+Willkommen
+H2  Recht und Steuern zusammen gedacht  <<COLOR>>
+Die Anwalts- und Steuerkanzlei Karaoglan ist inhabergeführt und sitzt in Berlin-Wilmersdorf. Bei uns sind ausschließlich Rechtsanwälte tätig. Als Rechtsanwälte dürfen wir Sie in Steuersachen unbeschränkt vertreten. Wir beraten und vertreten Unternehmen, Selbständige und Privatpersonen in rechtlichen und steuerlichen Fragen.
+Unser Ansatz ist einfach. Wir prüfen die rechtliche und die steuerliche Seite eines Falls gemeinsam, bevor wir handeln. So vermeiden wir Lösungen, die juristisch aufgehen und steuerlich teuer werden. Erreicht eine außergerichtliche Einigung Ihr Ziel schneller, verfolgen wir sie. Ist das nicht der Fall, gehen wir vor Gericht.
+Sie haben bei uns eine feste Ansprechperson, die Ihre Akte kennt. Wir beraten auf Deutsch, Türkisch und Englisch, im Team sprechen wir außerdem Arabisch. Verschwiegenheit ist die Grundlage jedes Mandats.
+Profil 1
+Label: Rechtsanwalt | Kanzleiinhaber
+H2  Ömer Karaoglan  <<COLOR>>
+Ömer Karaoglan ist in Berlin geboren und hat an der Europa-Universität Viadrina in Frankfurt (Oder) Rechtswissenschaften studiert. Vor dem Referendariat arbeitete er in einer Kanzlei mit steuer- und zivilrechtlichem Schwerpunkt.
+Sein Referendariat absolvierte er am Kammergericht Berlin mit Stationen am Landgericht Berlin, bei der Staatsanwaltschaft Berlin und im Finanzamt Wedding. 
+Nach seiner Zulassung durch die Rechtsanwaltskammer Berlin war er als angestellter Rechtsanwalt mit steuer- und zivilrechtlichem Schwerpunkt tätig. Anschließend gründete er die Kanzlei. Seine Schwerpunkte sind das Steuerrecht, das Gesellschaftsrecht und der deutsch-türkische Rechts- und Wirtschaftsverkehr. Er berät auf Deutsch, Türkisch und Englisch.
+Stationen
+[Listenabsatz] Geboren in Berlin
+[Listenabsatz] Studium der Rechtswissenschaften an der Europa-Universität Viadrina, Frankfurt (Oder)
+[Listenabsatz] Mitarbeit in einer Kanzlei mit steuer- und zivilrechtlichem Schwerpunkt
+[Listenabsatz] Referendariat am Kammergericht Berlin, 
+[Listenabsatz] Stationen: Landgericht Berlin, Staatsanwaltschaft Berlin, Finanzamt Wedding
+[Listenabsatz] Zulassung als Rechtsanwalt durch die Rechtsanwaltskammer Berlin. Vertretungsbefugt an allen deutschen Amts-, Land- und Oberlandesgerichten sowie an allen Bundesgerichten (mit Ausnahme des BGH in Zivilsachen)
+[Listenabsatz] Angestellter Rechtsanwalt mit steuer- und zivilrechtlichem Schwerpunkt
+[Listenabsatz] Gründung der Anwalts- und Steuerkanzlei Karaoglan in Berlin-Wilmersdorf
+Profil 2
+Label: Rechtsanwalt
+H2  Onur Kuzu  <<COLOR>>
+Onur Kuzu ist Rechtsanwalt in der Anwalts- und Steuerkanzlei Karaoglan. Er betreut Mandate im Arbeitsrecht, im Zivilrecht und in der Unfallregulierung.
+Er studierte Rechtswissenschaften an der Europa-Universität Viadrina in Frankfurt (Oder) und arbeitete in der Presseabteilung des Bundesministeriums für Bildung und Forschung. Sein Referendariat absolvierte er am Kammergericht Berlin, unter anderem bei der Staatsanwaltschaft Berlin und in der Rechtsabteilung des Bezirksamts Friedrichshain-Kreuzberg.
+Nach seiner Zulassung durch die Rechtsanwaltskammer Berlin war er als Syndikusrechtsanwalt beim Kommunalen Arbeitgeberverband Berlin tätig und anschließend als angestellter Rechtsanwalt mit Schwerpunkt im Arbeits- und Verkehrsrecht. Er berät auf Deutsch, Türkisch und Englisch.
+Stationen Onur Kuzu
+[Listenabsatz] Studium der Rechtswissenschaften an der Europa-Universität Viadrina, Frankfurt (Oder)
+[Listenabsatz] Tätigkeit in der Presseabteilung des Bundesministeriums für Bildung und Forschung
+[Listenabsatz] Referendariat am Kammergericht Berlin, Stationen: Amtsgericht Wedding, Staatsanwaltschaft Berlin, Rechtsabteilung des Bezirksamts Friedrichshain-Kreuzberg von Berlin
+[Listenabsatz] 2024 Zweites Staatsexamen und Zulassung als Rechtsanwalt durch die Rechtsanwaltskammer Berlin
+[Listenabsatz] Syndikusrechtsanwalt beim Kommunalen Arbeitgeberverband Berlin
+[Listenabsatz] Angestellter Rechtsanwalt mit Schwerpunkt im Arbeits- und Verkehrsrecht
+[Listenabsatz] Rechtsanwalt in der Anwalts- und Steuerkanzlei Karaoglan
+[TECH] Platzhalter "ÖK Portrait folgt" durch Fotos ersetzen oder den Bildbereich ausblenden. Das Label "Fachanwalt für Steuerrecht" über dem Profil ersatzlos löschen.
+Profil 3
+Label: Steuerfachangestellter
+H2  Sami Matar  <<COLOR>>
+Sami Matar verantwortet in der Kanzlei die Finanz- und Lohnbuchhaltung unserer Mandanten und bereitet Jahresabschlüsse und Steuererklärungen vor.
+Er ist in Berlin geboren und absolvierte seine Ausbildung zum Steuerfachangestellten am Oberstufenzentrum Logistik, Touristik und Steuern (OSZ Lotis) in Berlin. Anschließend arbeitete er in drei Berliner Kanzleien, zuständig für Finanz- und Lohnbuchhaltung sowie für die Vorbereitung von Jahresabschlüssen und Steuererklärungen. Dort verantwortete er zudem die Digitalisierung und die Gestaltung der Arbeitsabläufe und bildete mehrere Steuerfachangestellte aus. Daneben führt er ein eigenes Büro für Finanz- und Lohnbuchhaltung. Er spricht Deutsch und Arabisch.
+Stationen Sami Matar
+[Listenabsatz] Geboren in Berlin
+[Listenabsatz] Ausbildung zum Steuerfachangestellten am Oberstufenzentrum Logistik, Touristik und Steuern (OSZ Lotis), Berlin
+[Listenabsatz] Angestellter Steuerfachangestellter in drei Berliner Kanzleien
+[Listenabsatz] Schwerpunkte: Finanz- und Lohnbuchhaltung, Vorbereitung von Jahresabschlüssen und Steuererklärungen
+[Listenabsatz] Zuständig für Digitalisierung und Arbeitsabläufe in der Kanzleiorganisation
+[Listenabsatz] Ausbildung mehrerer Steuerfachangestellter bis zum Abschluss
+[Listenabsatz] Eigenes Büro für Finanz- und Lohnbuchhaltung
+[Listenabsatz] Steuerfachangestellter in der Anwalts- und Steuerkanzlei Karaoglan
+[Listenabsatz] Sprachen: Deutsch und Arabisch
+[TECH] Name, Funktion und Foto einer beschäftigten Person erscheinen nur mit deren Einwilligung auf der Website. Einwilligung vor dem Launch in Textform einholen, mit Hinweis auf die jederzeitige Widerrufbarkeit.
+CTA
+H2  Lernen Sie uns persönlich kennen  <<COLOR>>
+Schildern Sie uns Ihr rechtliches oder steuerliches Anliegen. Wir nehmen uns Zeit für ein erstes Gespräch.
+Buttons: Termin anfragen | Kontakt aufnehmen
+
+[berschrift1] 3. Recht | Übersicht (recht.html)
+SEO-Title: Rechtsanwalt Berlin | Leistungen im Bereich Recht | Kanzlei Karaoglan
+Meta-Description: Rechtliche Beratung und Vertretung in Berlin: Handels- und Gesellschaftsrecht, Arbeitsrecht, Zivilrecht einschließlich Unfallregulierung, Strafrecht und Bußgeldsachen. Für kleine und mittlere Unternehmen und Privatpersonen.
+H1  Leistungen im Bereich Recht  <<COLOR>>
+Subline: Beratung und Vertretung für inhabergeführte Unternehmen, Selbständige und Privatpersonen. Außergerichtlich und vor Gericht.
+H2  Wo wir Sie vertreten  <<COLOR>>
+Karte | Handels- und Gesellschaftsrecht
+Gründung, Gesellschaftsverträge, Anteilsübertragungen, Geschäftsführerhaftung und Unternehmensnachfolge.
+Karte | Arbeitsrecht
+Kündigung, Aufhebungsvertrag, Abfindung, Arbeitsverträge und Abmahnungen.
+Karte | Allgemeines Zivilrecht
+Forderungen, Verträge, Kaufrecht, Mietrecht und Zwangsvollstreckung. Unfallregulierung und Streit mit Haftpflicht- und Kaskoversicherern, auch für Taxi- und Fuhrparkbetriebe.
+Karte | Strafrecht und Bußgeldsachen
+Verteidigung im Wirtschafts- und Steuerstrafrecht, im Verkehrsstrafrecht und im allgemeinen Strafrecht. Einspruch gegen Bußgeldbescheide, Abwehr von Punkten und Fahrverboten.
+H2  Recht und Steuern aus einer Hand  <<COLOR>>
+Rechtliche Fragen enden selten an der Grenze zum Steuerrecht. Weil beide Bereiche in unserer Kanzlei zusammenlaufen, prüfen wir Ihren Fall von Anfang an im Zusammenhang.
+[Listenabsatz] Feste Ansprechperson für Recht und Steuern
+[Listenabsatz] Persönliche, diskrete Beratung
+[Listenabsatz] Fristen und nächste Schritte zuerst
+CTA
+H2  Sie haben ein rechtliches Anliegen?  <<COLOR>>
+Schildern Sie uns Ihren Fall. Wir prüfen Ihre Möglichkeiten und melden uns zeitnah.
+
+[berschrift1] 3.1 Handels- und Gesellschaftsrecht (recht-handels-gesellschaftsrecht.html)
+SEO-Title: Gesellschaftsrecht Berlin | GmbH, Gesellschafter, Geschäftsführer | Kanzlei Karaoglan
+Meta-Description: Handels- und Gesellschaftsrecht in Berlin: GmbH-Gründung, Gesellschaftsverträge, Anteilsübertragung, Geschäftsführerhaftung und Nachfolge. Mit steuerlicher Prüfung aus derselben Hand.
+H1  Handels- und Gesellschaftsrecht  <<COLOR>>
+Subline: Für Gründer, Gesellschafter und Geschäftsführer.
+Gesellschaftsrechtliche Entscheidungen wirken lange. Rechtsform, Gesellschaftsvertrag und die Übertragung von Anteilen bestimmen, wer später entscheidet, wer haftet und wie viel Steuer anfällt. Wir beraten Sie rechtlich und prüfen die steuerlichen Folgen gleich mit.
+H2  Wobei wir Sie unterstützen  <<COLOR>>
+Gründung
+Wahl der Rechtsform, Gründung von GmbH und UG, Gesellschaftsvertrag, Vorbereitung des Notartermins.
+Gesellschafter
+Gesellschaftervereinbarungen, Streit unter Gesellschaftern, Ausscheiden und Abfindung.
+Anteilsübertragung und Nachfolge
+Übertragung von GmbH-Anteilen innerhalb der Familie oder an Dritte, mit Blick auf Schenkungsteuer und Ertragsteuer.
+Geschäftsführer
+Anstellungsvertrag, Pflichten und Haftung, Abwehr persönlicher Inanspruchnahme durch Gläubiger oder Finanzamt.
+Niederlassung in Deutschland
+Zweigniederlassung, Tochtergesellschaft oder Betriebsstätte. Handelsregister und steuerliche Erfassung.
+Handelsrecht
+Liefer- und Vertriebsverträge und Vertragsgestaltung im Geschäftsverkehr.
+FAQ
+Welche Rechtsform passt zu meinem Vorhaben?
+Das lässt sich nicht pauschal beantworten. Bei einer Personengesellschaft (GbR, OHG, KG) brauchen Sie kein Mindestkapital, der Gewinn wird unmittelbar bei den Gesellschaftern mit Einkommensteuer erfasst, und die Gewerbesteuer wird auf die Einkommensteuer angerechnet. Dafür haften Sie persönlich, bei der KG mit Ausnahme der Kommanditisten. Bei einer Kapitalgesellschaft (GmbH, UG) ist die Haftung auf das Gesellschaftsvermögen beschränkt, die Gesellschaft zahlt Körperschaft- und Gewerbesteuer, und bei der Ausschüttung an Sie fällt noch einmal Steuer an. Wer Gewinne im Unternehmen belässt, fährt damit oft günstiger, wer sie vollständig entnimmt, nicht zwingend. Entscheidend sind Haftungsrisiko, Kapitalbedarf, Zahl der Beteiligten und Ihre Entnahmeplanung. Wir rechnen die Varianten für Ihren Fall durch.
+Was unterscheidet die UG von der GmbH?
+Die GmbH erfordert ein Stammkapital von 25.000 Euro, wovon bei der Gründung die Hälfte eingezahlt sein muss. Die UG (haftungsbeschränkt) lässt sich schon ab einem Euro gründen, muss aber jährlich ein Viertel ihres Jahresüberschusses zurücklegen, bis das Stammkapital einer GmbH erreicht ist. Gegenüber Banken und größeren Geschäftspartnern wirkt die GmbH belastbarer.
+Hafte ich als Geschäftsführer persönlich?
+Grundsätzlich haftet die Gesellschaft. Der Geschäftsführer haftet persönlich bei Pflichtverletzungen, etwa bei Zahlungen nach Eintritt der Insolvenzreife oder bei nicht abgeführten Steuern und Sozialversicherungsbeiträgen. Das Finanzamt kann Geschäftsführer durch Haftungsbescheid in Anspruch nehmen.
+Was kostet die Beratung?
+Die voraussichtlichen Kosten besprechen wir vor der Beauftragung. Für Beratung und Vertragsgestaltung vereinbaren wir häufig ein Honorar nach Zeitaufwand oder eine Pauschale.
+CTA
+H2  Sie gründen, übertragen oder streiten?  <<COLOR>>
+Sprechen Sie mit uns, bevor Sie unterschreiben.
+
+[berschrift1] 3.2 Arbeitsrecht (recht-arbeitsrecht.html)
+SEO-Title: Arbeitsrecht Berlin | Kündigung, Abfindung, Aufhebungsvertrag | Kanzlei Karaoglan
+Meta-Description: Arbeitsrecht in Berlin: Beratung und Vertretung bei Kündigung, Aufhebungsvertrag und Abfindung, Arbeitsverträgen und Abmahnungen. Mit Blick auf die Besteuerung der Abfindung.
+H1  Arbeitsrecht  <<COLOR>>
+Subline: Beratung und Vertretung im Arbeitsverhältnis. Außergerichtlich und vor dem Arbeitsgericht.
+Im Arbeitsrecht entscheiden oft wenige Tage. Wer eine Kündigung erhält, muss schnell handeln, sonst wird sie unangreifbar. Wer einen Aufhebungsvertrag unterschreibt, legt Abfindung, Zeugnis und das Risiko einer Sperrzeit beim Arbeitslosengeld fest. Wir prüfen Ihre Lage kurzfristig und sagen Ihnen, was realistisch ist.
+H2  Für Arbeitnehmerinnen und Arbeitnehmer  <<COLOR>>
+[Listenabsatz] Prüfung der Kündigung und Kündigungsschutzklage
+[Listenabsatz] Verhandlung von Aufhebungsvertrag und Abfindung
+[Listenabsatz] Arbeitszeugnis, Überstunden und ausstehender Lohn
+H2  Für Arbeitgeber  <<COLOR>>
+[Listenabsatz] Arbeitsverträge und Vertragsmuster
+[Listenabsatz] Abmahnung und Kündigung, rechtssicher vorbereitet
+[Listenabsatz] Vertretung vor dem Arbeitsgericht
+H2  Abfindung und Steuern  <<COLOR>>
+Eine Abfindung ist steuerpflichtig. Unter Umständen gilt ein ermäßigter Steuersatz nach der sogenannten Fünftelregelung (§ 34 EStG). Seit 2025 berücksichtigt der Arbeitgeber diese Ermäßigung nicht mehr beim Lohnsteuerabzug. Sie wirkt sich erst über die Einkommensteuererklärung aus. Der Zeitpunkt der Auszahlung kann die Steuerlast deutlich verändern. Wir prüfen das bei der Verhandlung mit.
+FAQ
+Wie lange habe ich nach einer Kündigung Zeit?
+Die Kündigungsschutzklage müssen Sie innerhalb von drei Wochen nach Zugang der schriftlichen Kündigung beim Arbeitsgericht erheben. Versäumen Sie die Frist, gilt die Kündigung in aller Regel als wirksam.
+Habe ich Anspruch auf eine Abfindung?
+Einen allgemeinen gesetzlichen Anspruch gibt es nicht. Abfindungen entstehen meist durch Verhandlung, im Aufhebungsvertrag oder im Vergleich vor dem Arbeitsgericht. Ihre Höhe hängt vor allem davon ab, wie gut die Chancen gegen die Kündigung stehen.
+Wer trägt die Anwaltskosten?
+Vor dem Arbeitsgericht trägt in der ersten Instanz jede Seite ihre Anwaltskosten selbst, auch im Fall des Obsiegens. Eine Rechtsschutzversicherung übernimmt die Kosten häufig. Die Deckungsanfrage stellen wir für Sie.
+CTA
+H2  Kündigung erhalten oder Aufhebungsvertrag auf dem Tisch?  <<COLOR>>
+Je früher wir die Unterlagen sehen, desto mehr Möglichkeiten haben Sie. Rufen Sie an oder schicken Sie uns das Schreiben.
+
+[berschrift1] 3.3 Allgemeines Zivilrecht (recht-zivilrecht.html)
+SEO-Title: Zivilrecht und Unfallregulierung Berlin | Kanzlei Karaoglan
+Meta-Description: Allgemeines Zivilrecht in Berlin: Forderungen, Verträge, Kaufrecht, Mietrecht, Zwangsvollstreckung und Regulierung von Verkehrsunfällen gegenüber Haftpflicht- und Kaskoversicherern.
+H1  Allgemeines Zivilrecht  <<COLOR>>
+Subline: Forderungen durchsetzen, unberechtigte Forderungen abwehren, Unfallschäden regulieren.
+Viele Streitigkeiten im Alltag und im Geschäftsleben sind zivilrechtlicher Natur: eine offene Rechnung, ein mangelhaftes Fahrzeug, ein Unfallschaden, den die Versicherung nur zum Teil bezahlt. Wir prüfen die Rechtslage und das Kostenrisiko und setzen Ihre Position durch.
+Nach einem Verkehrsunfall kürzen Versicherer häufig Reparaturkosten, bestreiten Sachverständigenkosten oder berufen sich auf angebliche Vorschäden. Wir regulieren Ihren Schaden vollständig, für Privatpersonen ebenso wie für Taxi-, Mietwagen- und Fuhrparkbetriebe, bei denen jeder Ausfalltag Umsatz kostet.
+H2  Wobei wir Sie unterstützen  <<COLOR>>
+[Listenabsatz] Forderungen: außergerichtliche Durchsetzung, Mahnverfahren und Klage
+[Listenabsatz] Abwehr unberechtigter Forderungen, etwa von Versorgern, Inkassounternehmen oder Vertragspartnern
+[Listenabsatz] Kaufrecht: Mängel, Rücktritt und Rückabwicklung, auch bei finanzierten Fahrzeugkäufen
+[Listenabsatz] Mietrecht: Mieterhöhung, Betriebskosten und Mängel
+[Listenabsatz] Zwangsvollstreckung: Durchsetzung titulierter Forderungen
+[Listenabsatz] Verkehrsunfälle: Regulierung gegenüber Haftpflicht- und Kaskoversicherern
+FAQ
+Lohnt sich ein Prozess?
+Das hängt von den Beweisen, vom Streitwert und von der Zahlungsfähigkeit der Gegenseite ab. Vor Gericht trägt grundsätzlich die unterliegende Partei die Kosten. Wir rechnen Ihnen das Kostenrisiko vorher konkret aus.
+Wann verjährt meine Forderung?
+Die regelmäßige Verjährungsfrist beträgt drei Jahre. Sie beginnt mit dem Ende des Jahres, in dem der Anspruch entstanden ist und Sie davon Kenntnis erlangt haben. Viele Forderungen verjähren deshalb zum 31. Dezember.
+Wer zahlt meinen Anwalt nach einem Unfall?
+Haben Sie den Unfall nicht verschuldet, muss die Haftpflichtversicherung des Unfallgegners auch die Kosten Ihrer anwaltlichen Vertretung übernehmen. Bei geteilter Haftung gilt das anteilig.
+Muss ich den Gutachter oder die Werkstatt der Versicherung nehmen?
+Nein. Nach einem unverschuldeten Unfall dürfen Sie grundsätzlich selbst einen unabhängigen Sachverständigen beauftragen und die Werkstatt wählen. Bei kleinen Schäden kann ein Kostenvoranschlag genügen.
+Muss ich das Fahrzeug reparieren lassen?
+Nein. Sie können auch auf Grundlage des Gutachtens abrechnen. Die Umsatzsteuer erhalten Sie dann aber nur, soweit sie tatsächlich angefallen ist.
+Ihr Fall steht hier nicht? Das allgemeine Zivilrecht reicht weit. Schildern Sie uns Ihr Anliegen. Wir sagen Ihnen offen, ob wir es übernehmen oder ob Sie bei einer spezialisierten Kanzlei besser aufgehoben sind.
+CTA
+H2  Offene Forderung, unberechtigte Rechnung oder Unfallschaden?  <<COLOR>>
+Schicken Sie uns die Unterlagen. Wir prüfen Ihre Ansprüche und sagen Ihnen, was sich durchsetzen lässt.
+
+[berschrift1] 3.4 Strafrecht (recht-strafrecht.html)
+SEO-Title: Strafverteidigung und Bußgeld Berlin | Kanzlei Karaoglan
+Meta-Description: Strafverteidigung in Berlin: Wirtschafts- und Steuerstrafrecht, Verkehrsstrafrecht und allgemeines Strafrecht. Einspruch gegen Bußgeldbescheid, Abwehr von Punkten und Fahrverbot.
+H1  Strafrecht und Bußgeldsachen  <<COLOR>>
+Subline: Verteidigung ab dem ersten Schreiben der Behörden.
+Eine Vorladung der Polizei oder ein Schreiben der Staatsanwaltschaft verunsichert. Eine Regel gilt sofort: Machen Sie keine Angaben zur Sache, bevor Ihr Verteidiger die Akte kennt. Als Beschuldigter sind Sie dazu nicht verpflichtet. Die frühe Phase entscheidet oft über den Ausgang des Verfahrens.
+H2  Wobei wir Sie verteidigen  <<COLOR>>
+[Listenabsatz] Wirtschafts- und Steuerstrafrecht: Vorwürfe im Zusammenhang mit Unternehmen, Steuern und Sozialabgaben (Link: Steuerstrafrecht)
+[Listenabsatz] Verkehrsstrafrecht: Unfallflucht, Trunkenheit im Verkehr, Fahrerlaubnis
+[Listenabsatz] Bußgeldsachen: Geschwindigkeit, Abstand, Rotlicht, Handy am Steuer, Punkte und Fahrverbot
+[Listenabsatz] Allgemeines Strafrecht: Verteidigung im Ermittlungsverfahren und in der Hauptverhandlung
+[Listenabsatz] Nebenklage: Vertretung von Verletzten im Strafverfahren
+H2  Bußgeldbescheid und Fahrverbot  <<COLOR>>
+Ein Bußgeldbescheid ist kein Urteil. Sie können ihn innerhalb von zwei Wochen ab Zustellung mit dem Einspruch angreifen. Für Berufspendler, Außendienstler und Fahrer entscheidet oft nicht die Geldbuße, sondern das Fahrverbot. Wir beantragen Akteneinsicht, prüfen Messverfahren, Messprotokoll und Eichung und verhandeln über die Rechtsfolgen. Wer beruflich auf den Führerschein angewiesen ist, kann unter Umständen ein Fahrverbot gegen eine höhere Geldbuße abwenden.
+Für Taxi-, Mietwagen- und Fuhrparkbetriebe übernehmen wir auch Verfahren gegen den Halter, etwa Anhörungen, Fahrtenbuchauflagen und die Frage, wer am Steuer saß.
+FAQ
+Ich bin als Beschuldigter zur Polizei vorgeladen. Muss ich hingehen?
+Nein. Einer polizeilichen Vorladung als Beschuldigter müssen Sie nicht folgen, und aussagen müssen Sie ohnehin nicht. Sinnvoll ist der umgekehrte Weg: Ihr Verteidiger meldet sich, beantragt Akteneinsicht und prüft, was Ihnen überhaupt vorgeworfen wird. Erst danach entscheiden wir gemeinsam, ob eine Einlassung nützt.
+Ich bin als Zeuge geladen. Gilt das auch für mich?
+Nein. Als Zeuge müssen Sie bei Staatsanwaltschaft und Gericht erscheinen und dort grundsätzlich aussagen. Bei der Polizei besteht eine Erscheinenspflicht nur, wenn die Ladung im Auftrag der Staatsanwaltschaft erfolgt. Ein Aussageverweigerungsrecht kann bestehen, etwa für nahe Angehörige oder wenn Sie sich selbst belasten würden. Prüfen Sie das vorher.
+Kann das Verfahren ohne Gerichtsverhandlung enden?
+Ja. Viele Ermittlungsverfahren werden eingestellt, mangels hinreichenden Tatverdachts oder gegen eine Auflage. Die Chancen dafür sind im Ermittlungsverfahren am größten.
+Wann bekomme ich einen Pflichtverteidiger?
+In gesetzlich bestimmten Fällen, etwa bei schweren Tatvorwürfen, bei Untersuchungshaft oder wenn die Sach- oder Rechtslage schwierig ist. Der Pflichtverteidiger ist nicht kostenlos: Der Staat verauslagt die Vergütung, bei einer Verurteilung holt er sie sich von Ihnen zurück. Sie können den Verteidiger Ihres Vertrauens benennen.
+Was kostet eine Verteidigung?
+Als Wahlverteidiger rechnen wir nach dem Rechtsanwaltsvergütungsgesetz oder nach Vergütungsvereinbarung ab, je nach Umfang des Verfahrens. Die voraussichtlichen Kosten besprechen wir vor der Beauftragung. Werden Sie freigesprochen, erstattet die Staatskasse Ihre Auslagen grundsätzlich nur in Höhe der gesetzlichen Gebühren.
+CTA
+H2  Post von Polizei oder Staatsanwaltschaft?  <<COLOR>>
+Sagen Sie nichts zur Sache und rufen Sie uns an: 030 232582520. Bei Durchsuchung oder Festnahme außerhalb der Bürozeiten: 0176 70235142.
+
+[berschrift1] 4. Steuern | Übersicht (steuern.html)
+SEO-Title: Steuerrecht Berlin | Einspruch, Betriebsprüfung, Finanzgericht | Kanzlei Karaoglan
+Meta-Description: Steuerrecht in Berlin: Einspruch gegen Steuerbescheide, Betriebsprüfung, Klage vor dem Finanzgericht, Erbschaft- und Schenkungsteuer und Steuerstrafrecht. Anwaltliche Vertretung.
+H1  Steuerrecht  <<COLOR>>
+Subline: Wenn es mit dem Finanzamt ernst wird.
+H2  Steuerrecht  <<COLOR>>
+Wir vertreten Sie gegenüber Finanzamt und Finanzgericht. Als Rechtsanwälte sind wir nach § 3 Nr. 1 StBerG zur unbeschränkten Hilfeleistung in Steuersachen befugt. Das umfasst die Beratung ebenso wie die vollständige Vertretung im Verfahren.
+Rechnet das Finanzamt anders als Sie, prüfen wir den Bescheid rechtlich, führen das Einspruchsverfahren und klagen bei Bedarf vor dem Finanzgericht. Droht ein Steuerstrafverfahren, verteidigen wir Sie auch dort.
+Karte | Allgemeines Steuerrecht
+Einkommen-, Körperschaft-, Gewerbe- und Umsatzsteuer. Beratung und Gestaltung für Unternehmen und Privatpersonen.
+Karte | Steuerverfahren und Steuerstreit
+Einspruch, Aussetzung der Vollziehung, Betriebsprüfung, Haftungsbescheid und Klage vor dem Finanzgericht.
+Karte | Erbschaft- und Schenkungsteuer
+Übertragung von Vermögen und Unternehmen. Erbfälle mit Auslandsbezug, insbesondere zur Türkei.
+Karte | Steuerstrafrecht
+Selbstanzeige, Verteidigung beim Vorwurf der Steuerhinterziehung, Durchsuchung.
+Textlink: Laufende Buchhaltung und Steuererklärungen → steuerberatung.html
+CTA
+H2  Steuerbescheid erhalten, Prüfung angekündigt?  <<COLOR>>
+Schicken Sie uns den Bescheid oder die Prüfungsanordnung. Wir prüfen zuerst die Frist.
+
+[berschrift1] 4.1 Allgemeines Steuerrecht (steuern-allgemeines-steuerrecht.html)
+SEO-Title: Steuerrecht für Unternehmen und Privatpersonen Berlin | Kanzlei Karaoglan
+Meta-Description: Beratung im allgemeinen Steuerrecht in Berlin: Einkommensteuer, Körperschaftsteuer, Umsatzsteuer, ausländische Einkünfte und Wegzug. Für kleine und mittlere Unternehmen und Privatpersonen.
+H1  Allgemeines Steuerrecht  <<COLOR>>
+Subline: Steuerliche Folgen kennen, bevor Sie entscheiden.
+Die meisten Steuerprobleme entstehen vor dem Bescheid: bei einer Entscheidung, deren steuerliche Folgen niemand geprüft hat. Wir beraten Sie, bevor Sie handeln.
+H2  Wobei wir Sie unterstützen  <<COLOR>>
+[Listenabsatz] Unternehmen und ihre Gesellschafter: Einkommen-, Körperschaft- und Gewerbesteuer, Gewinnausschüttung und Geschäftsführervergütung
+[Listenabsatz] Umsatzsteuer: Vorsteuerabzug, Rechnungsanforderungen, Umsatzsteuer-Sonderprüfung
+[Listenabsatz] Private Vermögensfragen: Kapitalerträge, Immobilien, Abfindungen
+[Listenabsatz] Auslandsbezug: Konten und Einkünfte im Ausland, Doppelbesteuerungsabkommen, Wegzug aus Deutschland
+FAQ
+Ich bin Gesellschafter-Geschäftsführer. Gehalt oder Gewinnausschüttung?
+Beides hat unterschiedliche Folgen. Das Geschäftsführergehalt mindert den Gewinn der Gesellschaft und unterliegt bei Ihnen der Lohnsteuer. Die Ausschüttung wird aus dem bereits versteuerten Gewinn gezahlt und bei Ihnen noch einmal erfasst. Ein unangemessen hohes Gehalt kann das Finanzamt als verdeckte Gewinnausschüttung behandeln und den Betriebsausgabenabzug versagen. Maßstab ist, was ein fremder Geschäftsführer bekommen hätte. Wir prüfen die Angemessenheit, bevor der Prüfer es tut.
+Firmenwagen: pauschal oder Fahrtenbuch?
+Wird der Wagen auch privat genutzt, versteuern Sie den Vorteil entweder pauschal nach der Ein-Prozent-Regelung oder nach dem tatsächlichen Verhältnis mit einem Fahrtenbuch. Das Fahrtenbuch lohnt sich bei geringer Privatnutzung oder hohem Listenpreis, es muss aber lückenlos und zeitnah geführt sein.
+Lohnt sich ein Elektrofahrzeug als Firmenwagen?
+Steuerlich meist ja. Bei reinen Elektrofahrzeugen wird nur ein Viertel des Bruttolistenpreises angesetzt. Für Fahrzeuge, die nach dem 30.06.2025 und vor dem 01.01.2031 angeschafft werden, gilt diese Viertelregelung bis zu einem Bruttolistenpreis von 100.000 Euro. Zuvor lag die Grenze bei 70.000 Euro. Liegt der Bruttolistenpreis darüber, wird die Bemessungsgrundlage immerhin halbiert. Dasselbe Verhältnis gilt bei der Fahrtenbuchmethode für Anschaffungskosten oder Leasingrate. Wir rechnen Ihnen beide Varianten durch, bevor Sie bestellen.
+Das Finanzamt streicht meinen Vorsteuerabzug wegen einer fehlerhaften Rechnung. Ist das endgültig?
+Nicht unbedingt. Rechnungen lassen sich unter bestimmten Voraussetzungen berichtigen, teilweise mit Rückwirkung auf den ursprünglichen Zeitraum. Entscheidend ist, welche Pflichtangabe fehlt. Bei Leistungsbeschreibung und Leistungszeitpunkt ist das Finanzamt besonders streng. Lassen Sie den Bescheid prüfen, bevor die Einspruchsfrist abläuft.
+Ich habe Konten in der Türkei. Muss ich die Zinsen in Deutschland angeben?
+Wer in Deutschland unbeschränkt steuerpflichtig ist, muss grundsätzlich auch ausländische Kapitalerträge erklären. Das gilt auch für Zinsen auf Konten in der Türkei. Das Doppelbesteuerungsabkommen regelt, ob und in welchem Umfang die türkische Steuer angerechnet wird. Wer Erträge nachträglich erklären muss, sollte das Vorgehen vorher prüfen lassen.
+Was passiert steuerlich, wenn ich aus Deutschland wegziehe?
+Mit dem Wegzug endet in der Regel die unbeschränkte Steuerpflicht. Wer Anteile an einer Kapitalgesellschaft von mindestens einem Prozent hält, kann beim Wegzug aber so besteuert werden, als hätte er die Anteile verkauft. Das sollten Sie vor dem Umzug prüfen lassen.
+
+[berschrift1] 4.2 Steuerverfahren und Steuerstreit (steuern-verfahren-streit.html)
+SEO-Title: Einspruch Steuerbescheid und Betriebsprüfung Berlin | Kanzlei Karaoglan
+Meta-Description: Einspruch gegen Steuerbescheide, Aussetzung der Vollziehung, Betriebsprüfung, Haftungsbescheid und Klage vor dem Finanzgericht Berlin-Brandenburg. Anwaltliche Vertretung in Berlin.
+H1  Steuerverfahren und Steuerstreit  <<COLOR>>
+Subline: Einspruch, Betriebsprüfung, Finanzgericht.
+Ein Steuerbescheid ist kein Schlusswort. Sie können ihn innerhalb eines Monats mit dem Einspruch angreifen. Viele Streitpunkte klären sich bereits im Einspruchsverfahren, andere erst vor dem Finanzgericht. Wir begleiten Sie durch beide Stufen.
+H2  Einspruch gegen den Steuerbescheid  <<COLOR>>
+Wir prüfen den Bescheid, legen fristwahrend Einspruch ein und begründen ihn. Der Einspruch allein stoppt die Zahlungspflicht nicht. Deshalb beantragen wir bei Bedarf die Aussetzung der Vollziehung.
+H2  Betriebsprüfung  <<COLOR>>
+Mit der Prüfungsanordnung sollten Sie handeln. Wir bereiten die Prüfung mit Ihnen vor, begleiten Prüfungstermine und Schlussbesprechung und prüfen den Prüfungsbericht. Wichtig: Ab Bekanntgabe der Prüfungsanordnung ist eine strafbefreiende Selbstanzeige für die angekündigten Steuern und Zeiträume in der Regel ausgeschlossen. Wer Korrekturbedarf sieht, muss vorher handeln.
+H2  Haftungsbescheid  <<COLOR>>
+Geschäftsführer und andere Verantwortliche können für Steuerschulden einer Gesellschaft persönlich in Anspruch genommen werden. Wir prüfen, ob die Voraussetzungen vorliegen und ob das Finanzamt sein Ermessen richtig ausgeübt hat.
+H2  Klage vor dem Finanzgericht  <<COLOR>>
+Bleibt der Einspruch erfolglos, können Sie innerhalb eines Monats nach der Einspruchsentscheidung Klage erheben. Für Berlin ist das Finanzgericht Berlin-Brandenburg in Cottbus zuständig. Wir vertreten Sie dort.
+FAQ
+Wie lange habe ich Zeit für den Einspruch?
+Einen Monat ab Bekanntgabe des Bescheids. Ein per Post versandter Bescheid gilt grundsätzlich am vierten Tag nach Aufgabe zur Post als bekannt gegeben. Das Datum auf dem Bescheid allein ist also nicht maßgeblich. Im Zweifel legen Sie früher Einspruch ein.
+Kann mir ein Einspruch schaden?
+Das Finanzamt kann den Bescheid im Einspruchsverfahren auch zu Ihrem Nachteil ändern. Es muss Sie vorher darauf hinweisen, und Sie können den Einspruch dann zurücknehmen. Deshalb prüfen wir den gesamten Bescheid, bevor wir Einspruch einlegen.
+Muss ich die Steuer trotz Einspruch zahlen?
+Ja, solange keine Aussetzung der Vollziehung gewährt ist. Die Aussetzung setzt ernstliche Zweifel an der Rechtmäßigkeit des Bescheids oder eine unbillige Härte voraus.
+
+[berschrift1] 4.3 Erbschaft- und Schenkungsteuer (steuern-erbschaft-schenkung.html)
+SEO-Title: Erbschaftsteuer und Schenkungsteuer Berlin | auch mit Türkei-Bezug | Kanzlei Karaoglan
+Meta-Description: Erbschaft- und Schenkungsteuer in Berlin: Vermögensübertragung, Unternehmensnachfolge, Erklärungen und Einspruch. Erbfälle mit Vermögen in Deutschland und der Türkei.
+H1  Erbschaft- und Schenkungsteuer  <<COLOR>>
+Subline: Vermögen übertragen, ohne unnötig Steuern zu zahlen.
+Ob Immobilie, Unternehmensanteile oder Geldvermögen: Übertragungen zu Lebzeiten lassen sich planen, Erbfälle meist nicht. Wir beraten bei der Gestaltung von Schenkungen und begleiten Erben durch das Verfahren mit dem Finanzamt.
+H2  Schenkungen zu Lebzeiten  <<COLOR>>
+Die persönlichen Freibeträge stehen alle zehn Jahre neu zur Verfügung. Wer früh plant, kann Vermögen gestaffelt und steuergünstig übertragen.
+H2  Unternehmensnachfolge  <<COLOR>>
+Übertragung von GmbH-Anteilen und Betriebsvermögen, Bewertung, Verschonungsregeln und Feststellungsverfahren.
+H2  Erbfall und Erklärungen  <<COLOR>>
+Anzeige beim Finanzamt, Erbschaftsteuererklärung, Prüfung des Bescheids und Einspruch.
+H2  Erbfälle mit Türkei-Bezug  <<COLOR>>
+Zwischen Deutschland und der Türkei besteht kein Abkommen zur Vermeidung der Doppelbesteuerung bei der Erbschaftsteuer. Ein Erbfall kann deshalb in beiden Ländern Steuer auslösen. Die türkische Steuer lässt sich in Deutschland unter bestimmten Voraussetzungen anrechnen. Ob und in welcher Höhe, hängt vom Wohnsitz der Beteiligten und von der Art und Belegenheit des Vermögens ab. Wir prüfen die deutsche Seite und stimmen die türkische Seite mit unserer Partnerkanzlei in der Türkei ab.
+FAQ
+Muss ich eine Erbschaft dem Finanzamt melden?
+Ja. Erwerbe von Todes wegen und Schenkungen sind dem Finanzamt grundsätzlich innerhalb von drei Monaten anzuzeigen. Das gilt auch dann, wenn am Ende keine Steuer anfällt.
+Der Erblasser lebte in der Türkei, ich lebe in Deutschland. Muss ich in Deutschland Erbschaftsteuer zahlen?
+In der Regel ja. Lebt der Erbe in Deutschland, ist grundsätzlich der gesamte Erwerb in Deutschland steuerpflichtig, auch Vermögen in der Türkei. Zugleich kann die Türkei Steuer erheben. Wie sich beides verrechnen lässt, prüfen wir im Einzelfall.
+
+[berschrift1] 4.4 Steuerstrafrecht (steuern-steuerstrafrecht.html)
+SEO-Title: Steuerstrafrecht Berlin | Selbstanzeige und Verteidigung | Kanzlei Karaoglan
+Meta-Description: Steuerstrafrecht in Berlin: Beratung zur strafbefreienden Selbstanzeige und Verteidigung beim Vorwurf der Steuerhinterziehung, bei Durchsuchung und im Ermittlungsverfahren.
+H1  Steuerstrafrecht  <<COLOR>>
+Subline: Selbstanzeige und Verteidigung.
+Im Steuerstrafrecht treffen zwei Rechtsgebiete aufeinander. Wer den Vorwurf der Steuerhinterziehung abwehren will, braucht Kenntnisse im Steuerrecht und im Strafverfahren. Beides gehört zu den Schwerpunkten der Kanzlei.
+H2  Selbstanzeige  <<COLOR>>
+Wer unrichtige oder unvollständige Angaben gegenüber dem Finanzamt berichtigt, kann Straffreiheit erlangen. Die Anforderungen sind streng. Die Selbstanzeige muss alle unverjährten Steuerstraftaten einer Steuerart vollständig erfassen, mindestens für die letzten zehn Kalenderjahre. Sie ist ausgeschlossen, sobald ein Sperrgrund vorliegt, etwa die Bekanntgabe einer Prüfungsanordnung. Eine unvollständige Selbstanzeige wirkt nicht strafbefreiend.
+H2  Ermittlungsverfahren  <<COLOR>>
+Leitet die Steuerfahndung oder die Bußgeld- und Strafsachenstelle ein Verfahren ein, gilt: keine Angaben ohne Akteneinsicht. Wir übernehmen die Kommunikation mit den Behörden.
+H2  Durchsuchung  <<COLOR>>
+Bei einer Durchsuchung machen Sie keine Angaben zur Sache und rufen Ihren Verteidiger an: 030 232582520. Außerhalb der Bürozeiten: 0176 70235142.
+FAQ
+Wann ist eine Selbstanzeige nicht mehr möglich?
+Unter anderem dann, wenn Ihnen eine Prüfungsanordnung bekannt gegeben wurde, ein Prüfer zur Prüfung erschienen ist, Ihnen die Einleitung eines Straf- oder Bußgeldverfahrens bekannt gegeben wurde oder die Tat bereits entdeckt war und Sie das wussten oder damit rechnen mussten.
+Was kostet eine Selbstanzeige zusätzlich?
+Die hinterzogene Steuer und die Hinterziehungszinsen sind nachzuzahlen. Übersteigt die Steuerverkürzung 25.000 Euro je Tat, tritt die Straffreiheit nicht automatisch ein. Von der Verfolgung wird dann nur abgesehen, wenn zusätzlich ein Geldbetrag an die Staatskasse gezahlt wird.
+
+[berschrift1] 5. Steuerberatung | Übersicht (steuerberatung.html)
+SEO-Title: Buchhaltung, Jahresabschluss und Steuererklärung Berlin | Kanzlei Karaoglan
+Meta-Description: Laufende steuerliche Betreuung in Berlin: Lohnbuchführung, Finanzbuchführung, Jahresabschluss und Steuererklärungen für Unternehmen und Privatpersonen.
+H1  Laufende steuerliche Betreuung  <<COLOR>>
+Subline: Buchhaltung, Abschluss und Erklärungen. Termingerecht und nachvollziehbar.
+Neben dem Steuerstreit übernehmen wir die laufenden steuerlichen Aufgaben für inhabergeführte Unternehmen, Selbständige und Privatpersonen: Lohnbuchführung, Finanzbuchführung, Jahresabschluss und Steuererklärungen. Als Rechtsanwälte dürfen wir Sie in Steuersachen unbeschränkt vertreten, von der Buchhaltung bis zum Finanzgericht. Ihr Vorteil: Wird aus der Buchhaltung ein Streit mit dem Finanzamt, bleibt Ihr Mandat in derselben Kanzlei.
+Die laufende Buchhaltung bearbeiten unsere Steuerfachangestellten unter der Verantwortung der Rechtsanwälte. Sie haben eine feste Ansprechperson, die Ihre Zahlen kennt, und dieselbe Kanzlei im Rücken, wenn das Finanzamt Fragen stellt. Buchhaltungsfragen besprechen wir mit Ihnen auf Deutsch, Türkisch oder Arabisch.
+Karte | Lohnbuchführung
+Monatliche Lohn- und Gehaltsabrechnung, Meldungen an Finanzamt und Sozialversicherung, Lohnkonten.
+Karte | Finanzbuchführung
+Laufende Buchhaltung, Umsatzsteuer-Voranmeldungen und betriebswirtschaftliche Auswertungen.
+Karte | Jahresabschluss
+Bilanz oder Einnahmenüberschussrechnung und betriebliche Steuererklärungen.
+Karte | Steuererklärung
+Einkommensteuererklärungen für Arbeitnehmer, Selbständige und Vermieter. Prüfung des Bescheids.
+[TECH] Den Satz "Maximieren Sie Ihre Steuervorteile" auf allen Seiten entfernen. Tippfehler im Staging: "So bleibt Ihnen den Rücken frei" entfällt mit dem neuen Text.
+CTA
+H2  Wir übernehmen Ihre laufende Buchhaltung  <<COLOR>>
+Sprechen Sie mit uns über die steuerliche Betreuung Ihres Unternehmens. Wir sagen Ihnen, was wir übernehmen und was es kostet.
+
+[berschrift1] 5.1 Lohnbuchführung (steuerberatung-lohnbuchfuehrung.html)
+SEO-Title: Lohnbuchführung Berlin | Lohn- und Gehaltsabrechnung | Kanzlei Karaoglan
+Meta-Description: Lohnbuchführung für Unternehmen in Berlin: monatliche Lohn- und Gehaltsabrechnung, Meldungen an Finanzamt und Sozialversicherung.
+H1  Lohnbuchführung  <<COLOR>>
+Die Lohnabrechnung muss jeden Monat stimmen. Fehler fallen oft erst bei der Lohnsteuer-Außenprüfung oder der Prüfung durch die Rentenversicherung auf und werden dann teuer. Wir übernehmen die Abrechnung und die Meldungen für Sie.
+[Listenabsatz] Monatliche Lohn- und Gehaltsabrechnung
+[Listenabsatz] Lohnsteuer-Anmeldungen und Sozialversicherungsmeldungen
+[Listenabsatz] Minijobs, Sonderzahlungen, Sachbezüge
+[Listenabsatz] Begleitung von Lohnsteuer-Außenprüfungen
+FAQ: Was brauchen Sie jeden Monat von mir?
+Änderungen bei Mitarbeitern, Arbeitszeiten, Sonderzahlungen und Fehlzeiten. Daraus erstellen wir die Abrechnung und übermitteln die Meldungen fristgerecht.
+
+[berschrift1] 5.2 Finanzbuchführung (steuerberatung-finanzbuchfuehrung.html)
+SEO-Title: Finanzbuchhaltung Berlin | Buchführung für Unternehmen | Kanzlei Karaoglan
+Meta-Description: Finanzbuchführung für Unternehmen in Berlin: laufende Buchhaltung, Umsatzsteuer-Voranmeldungen und betriebswirtschaftliche Auswertungen.
+H1  Finanzbuchführung  <<COLOR>>
+Eine saubere Buchhaltung ist die Grundlage für Jahresabschluss, Steuererklärung und jede Betriebsprüfung. Wir buchen Ihre Belege laufend und übermitteln die Umsatzsteuer-Voranmeldungen fristgerecht.
+[Listenabsatz] Laufende Buchführung
+[Listenabsatz] Umsatzsteuer-Voranmeldungen und Zusammenfassende Meldungen
+[Listenabsatz] Betriebswirtschaftliche Auswertungen
+[Listenabsatz] Offene-Posten-Verwaltung
+
+[berschrift1] 5.3 Jahresabschluss (steuerberatung-jahresabschluss.html)
+SEO-Title: Jahresabschluss Berlin | Bilanz und EÜR | Kanzlei Karaoglan
+Meta-Description: Jahresabschluss für Unternehmen in Berlin: Bilanz, Einnahmenüberschussrechnung und betriebliche Steuererklärungen.
+H1  Jahresabschluss  <<COLOR>>
+Wir erstellen Ihren Jahresabschluss und die betrieblichen Steuererklärungen. Weil wir auch im Gesellschafts- und Steuerrecht beraten, sehen wir Gestaltungsfragen, bevor sie zum Problem werden.
+[Listenabsatz] Handels- und Steuerbilanz
+[Listenabsatz] Einnahmenüberschussrechnung
+[Listenabsatz] Körperschaft-, Gewerbe- und Umsatzsteuererklärung
+[Listenabsatz] Offenlegung beim Unternehmensregister
+FAQ: Bis wann muss der Jahresabschluss fertig sein?
+Für die Steuererklärungen gelten gesetzliche Abgabefristen, die bei steuerlicher Beratung länger sind. Kapitalgesellschaften müssen den Jahresabschluss zudem spätestens zwölf Monate nach Ende des Geschäftsjahres offenlegen.
+
+[berschrift1] 5.4 Steuererklärung (steuerberatung-steuererklaerung.html)
+SEO-Title: Einkommensteuererklärung Berlin | Kanzlei Karaoglan
+Meta-Description: Einkommensteuererklärungen in Berlin für Arbeitnehmer, Selbständige und Vermieter. Prüfung des Steuerbescheids und Einspruch.
+H1  Steuererklärung  <<COLOR>>
+Wir erstellen Ihre Einkommensteuererklärung und prüfen den Bescheid. Stimmt er nicht, legen wir Einspruch ein. Auch Einkünfte aus dem Ausland, etwa aus der Türkei, gehören dazu.
+[Listenabsatz] Einkommensteuererklärung für Arbeitnehmer, Selbständige und Vermieter
+[Listenabsatz] Einkünfte und Kapitalerträge aus dem Ausland
+[Listenabsatz] Prüfung des Bescheids und Einspruch
+Weicht ein Bescheid von der Erklärung ab, prüfen wir die Erfolgsaussichten eines Einspruchs.
+FAQ: Muss ich überhaupt eine Steuererklärung abgeben?
+Arbeitnehmer mit nur einem Arbeitsverhältnis sind häufig nicht verpflichtet. Eine Pflicht besteht zum Beispiel bei Nebeneinkünften von mehr als 410 Euro oder wenn Ehegatten die Steuerklassenkombination III/V gewählt haben. Eine freiwillige Erklärung lohnt sich oft trotzdem.
+
+[berschrift1] 6. Mandate mit Türkei-Bezug (tuerkisches-recht.html)
+[TECH] Diese Seite läuft im Staging noch mit altem Layout (Text-Logo, andere Farbe #15233B). Auf das aktuelle Template umstellen. URL bleibt aus SEO-Gründen.
+SEO-Title: Deutsch-türkische Rechtsberatung Berlin | Recht und Steuern | Kanzlei Karaoglan
+Meta-Description: Deutsch-türkischer Rechts- und Wirtschaftsverkehr in Berlin: Gründung und Niederlassung in Deutschland, Verträge, Erbfälle und Steuern mit Türkei-Bezug. Beratung auf Deutsch und Türkisch.
+Label: Schwerpunkt der Kanzlei
+H1  Recht und Steuern mit Türkei-Bezug  <<COLOR>>
+Subline: Für Sachverhalte, die Deutschland und die Türkei berühren. Auf Deutsch und Türkisch.
+H2  Zwei Länder, ein Ansprechpartner in Berlin  <<COLOR>>
+Unternehmen, Familien und Privatpersonen mit Verbindungen in die Türkei stehen vor Fragen, die eine Rechtsordnung allein nicht beantwortet. Wo gründe ich? Wo zahle ich Steuern? Welches Recht gilt für den Vertrag? Wie wird ein Erbe in beiden Ländern besteuert?
+Wir beraten zum deutschen Recht und zum deutschen Steuerrecht und haben dabei die türkische Seite im Blick. Die Beratung führen wir auf Deutsch oder Türkisch.
+H3  Zur Einordnung  <<COLOR>>
+Wir sind in Deutschland als Rechtsanwälte zugelassen und beraten zum deutschen Recht. Fragen, die allein das türkische Recht betreffen, etwa Verfahren vor türkischen Gerichten oder Registern, bearbeiten wir gemeinsam mit unserer Partnerkanzlei in der Türkei. Ihr Ansprechpartner bleibt in Berlin.
+H2  Womit wir Sie unterstützen  <<COLOR>>
+Unternehmen
+Gründung einer GmbH, Zweigniederlassung oder Betriebsstätte in Deutschland durch türkische Unternehmen. Handelsregister, Gewerbeanmeldung und steuerliche Erfassung.
+Verträge und Warenverkehr
+Liefer- und Vertriebsverträge, Rechtswahl und Gerichtsstand, Streit über Mängel und Zahlungen.
+Erbschaft und Schenkung
+Erbfälle und Schenkungen mit Vermögen in beiden Ländern. Zwischen Deutschland und der Türkei gibt es kein Doppelbesteuerungsabkommen für die Erbschaftsteuer. (Link: Erbschaft- und Schenkungsteuer)
+Steuern
+Einkünfte, Konten und Immobilien in der Türkei, Erklärungspflichten in Deutschland, Doppelbesteuerungsabkommen, Wegzug.
+H2  Türkçe danışmanlık  <<COLOR>>
+Für türkischsprachige Mandantinnen und Mandanten gibt es eine eigene Übersichtsseite auf Türkisch.
+Button: Türkçe sayfaya git → tr/index.html
+FAQ
+Beraten Sie auch zum türkischen Recht?
+Unser Schwerpunkt ist das deutsche Recht und Steuerrecht mit Bezug zur Türkei. Wo türkisches Recht entscheidet, arbeiten wir mit unserer Partnerkanzlei in der Türkei zusammen und koordinieren das Mandat von Berlin aus.
+Kann ein türkisches Unternehmen in Deutschland eine GmbH gründen?
+Ja. Eine ausländische Gesellschaft kann Gesellschafterin einer deutschen GmbH sein. Erforderlich sind ein notariell beurkundeter Gesellschaftsvertrag, die Einzahlung des Stammkapitals und die Eintragung ins Handelsregister. Für den Geschäftsführer sind je nach Wohnsitz und Staatsangehörigkeit aufenthaltsrechtliche Fragen zu klären.
+CTA
+H2  Eine Rechtsfrage mit Türkei-Bezug?  <<COLOR>>
+Sprechen Sie mit uns. Auf Deutsch oder auf Türkisch.
+[TECH] Entfernen: "Wir zeichnen uns durch die Gründung zahlreicher Firmen, Zweigniederlassungen, Filialen und einfacher Repräsentanzen in der Türkei und in Deutschland aus", "Spezialgebiet der Kanzlei", "sind wir die richtigen Ansprechpartner", Karte "Türkisches Recht".
+
+[berschrift1] 7. Karriere (karriere.html)
+SEO-Title: Karriere | Kanzlei Karaoglan Berlin
+Meta-Description: Karriere in der Anwalts- und Steuerkanzlei Karaoglan, einer Rechtsanwaltskanzlei in Berlin-Wilmersdorf: offene Stellen für Steuerfachangestellte und Mitarbeitende in Recht und Steuern.
+H1  Karriere  <<COLOR>>
+Subline: Mitarbeiten in einer kleinen Kanzlei für Recht und Steuern.
+Wir sind eine kleine Kanzlei mit wachsendem Mandatsstamm und bauen gerade den Bereich Buchhaltung und Steuererklärungen aus. Bei uns arbeiten Sie nah an den Mandaten und nah an den Anwälten. Sie erleben, wie ein Fall von der ersten Anfrage bis zur Entscheidung verläuft.
+H2  Aktuell suchen wir  <<COLOR>>
+[Listenabsatz] Steuerfachangestellte (m/w/d)
+[Listenabsatz] Werkstudierende (m/w/d) der Rechts- oder Wirtschaftswissenschaften
+[Listenabsatz] Auszubildende zur/zum Rechtsanwaltsfachangestellten (m/w/d)
+Initiativbewerbungen sind jederzeit willkommen, auch wenn gerade keine passende Stelle ausgeschrieben ist.
+H2  Bewerbung  <<COLOR>>
+Senden Sie Ihre Unterlagen als PDF an info@ra-karaoglan.de.
+
+[berschrift1] 8. Aktuelles (aktuelles.html)
+Intro
+Hier informieren wir über Entwicklungen im Recht und Steuerrecht, die für unsere Mandanten Bedeutung haben. Die Beiträge geben den Stand zum Veröffentlichungsdatum wieder.
+[TECH] Vor Launch:
+[Listenabsatz] "Steuerfreiheit in der Türkei nach neuem Gesetz" löschen. Der Beitrag nennt kein Gesetz und enthält keine Aussage.
+[Listenabsatz] "Vermögensauskunft für deutsche Steuerpflichtige mit Vermögen in der Türkei" offline nehmen, bis inhaltlich geprüft. Schon der Titel ist schief: "Vermögensauskunft" ist ein Begriff der Zwangsvollstreckung (§ 802c ZPO), nicht des Steuerrechts.
+[Listenabsatz] "Abgabefristen für die Steuererklärung 2025": inhaltlich aktualisieren oder löschen. Die Frist für nicht beratene Steuerpflichtige ist am 31.07.2026 abgelaufen.
+[Listenabsatz] "Unser neuer Bereich Aktuelles ist online": Datum auf das Launch-Datum setzen.
+[Listenabsatz] KI-Symbolbilder mit Flaggen und "Finanzsymbolen" ersetzen.
+
+[berschrift1] 9. Kontakt (kontakt.html)
+SEO-Title: Kontakt | Kanzlei Karaoglan Berlin-Wilmersdorf
+Meta-Description: Kontakt zu den Rechtsanwälten der Anwalts- und Steuerkanzlei Karaoglan: Wittelsbacherstraße 18, 10707 Berlin. Telefon 030 232582520. Kontaktformular und Terminanfrage.
+H1  Kontakt  <<COLOR>>
+Subline: Schildern Sie uns Ihr Anliegen. Wir melden uns zeitnah.
+Formular-Intro
+Schildern Sie uns Ihr Anliegen vertraulich, auf Deutsch, Türkisch, Englisch oder Arabisch. Wir prüfen Ihre Anfrage und melden uns mit einer ersten Einschätzung zum weiteren Vorgehen.
+Bitte beachten Sie: Eine Anfrage über dieses Formular begründet noch kein Mandat. Läuft in den nächsten Tagen eine Frist ab, rufen Sie uns bitte zusätzlich an.
+Auswahlfeld Rechtsgebiet (Kontaktformular)
+Handels- und Gesellschaftsrecht | Arbeitsrecht | Allgemeines Zivilrecht | Verkehrsunfall | Bußgeld und Fahrverbot | Strafrecht | Steuerrecht und Steuerstreit | Erbschaft- und Schenkungsteuer | Steuerstrafrecht | Buchhaltung und Steuererklärung | Mandate mit Türkei-Bezug | Sonstiges
+Auswahlfeld Anliegen (Terminanfrage)
+Recht | Steuern | Buchhaltung und Steuererklärung | Mandate mit Türkei-Bezug | Sonstiges
+Upload-Hinweis
+Senden Sie uns zunächst nur die wichtigsten Unterlagen, etwa den Bescheid oder das Schreiben der Gegenseite. PDF, JPG, PNG oder Word, höchstens 10 MB.
+Datenschutzhinweis unter dem Formular (ersetzt die Einwilligungs-Checkbox)
+Wir verarbeiten Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage. Einzelheiten finden Sie in unserer Datenschutzerklärung.
+[TECH] Pflicht-Checkbox "willige in die Verarbeitung ein" entfernen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO. Eine zusätzlich eingeholte Einwilligung widerspricht der eigenen Datenschutzerklärung und wäre bei Widerruf ein Problem. Gilt auch für die türkische Seite.
+Bürozeiten
+Montag bis Donnerstag: 09:00 bis 12:30 Uhr und 13:30 bis 17:00 Uhr
+Freitag: 09:00 bis 12:30 Uhr
+Termine auch außerhalb dieser Zeiten nach Vereinbarung.
+Anfahrt
+Die Kanzlei liegt in Berlin-Wilmersdorf, wenige Gehminuten vom U-Bahnhof Adenauerplatz (U7) entfernt. Noch näher liegt der U-Bahnhof Konstanzer Straße (U7).
+[TECH] Kartenkoordinaten auf die exakte Adresse setzen. Den sichtbaren Platzhaltertext unter der Karte löschen.
+
+[berschrift1] 10. Impressum (impressum.html) | vollständiger Ersatztext
+[TECH] Kasten "Hinweis für den Kunden" löschen. Abschnitte "Fachanwaltsbezeichnung", "Fachanwaltsordnung (FAO)", "Steuerberatende Tätigkeit (Platzhalter)" und "EU-Streitschlichtung" ersatzlos löschen.
+Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG)
+Anwalts- und Steuerkanzlei Karaoglan
+Rechtsanwalt Ömer Karaoglan (Inhaber)
+Rechtsanwalt Onur Kuzu
+Wittelsbacherstraße 18
+10707 Berlin
+Kontakt
+Telefon: 030 232582520
+E-Mail: info@ra-karaoglan.de
+Berufsbezeichnung und zuständige Kammer
+Rechtsanwalt Ömer Karaoglan und Rechtsanwalt Onur Kuzu sind in der Bundesrepublik Deutschland als Rechtsanwälte zugelassen. Die Berufsbezeichnung "Rechtsanwalt" wurde in der Bundesrepublik Deutschland verliehen.
+Zuständige Kammer:
+Rechtsanwaltskammer Berlin
+Littenstraße 9
+10179 Berlin
+Telefon: 030 306931-0
+www.rak-berlin.de
+Berufsrechtliche Regelungen
+Es gelten insbesondere die Bundesrechtsanwaltsordnung (BRAO), die Berufsordnung für Rechtsanwälte (BORA), das Rechtsanwaltsvergütungsgesetz (RVG), das Gesetz über die Tätigkeit europäischer Rechtsanwälte in Deutschland (EuRAG) und die Berufsregeln der Rechtsanwälte der Europäischen Union (CCBE). Die Regelungen sind auf der Website der Bundesrechtsanwaltskammer unter www.brak.de abrufbar.
+Hilfeleistung in Steuersachen
+Rechtsanwälte sind nach § 3 Nr. 1 des Steuerberatungsgesetzes (StBerG) zur unbeschränkten Hilfeleistung in Steuersachen befugt. Die Kanzlei erbringt steuerberatende Leistungen auf dieser Grundlage. Eine Bestellung als Steuerberater besteht nicht.
+Berufshaftpflichtversicherung
+[ERGÄNZEN: Name und Anschrift des Versicherers]  <<HL>>
+Räumlicher Geltungsbereich: [ERGÄNZEN laut Police]  <<HL>>
+Umsatzsteuer-Identifikationsnummer
+USt-IdNr. gemäß § 27a Umsatzsteuergesetz: DE410443322
+Verantwortlich für journalistisch-redaktionelle Inhalte (§ 18 Abs. 2 MStV)
+Rechtsanwalt Ömer Karaoglan, Anschrift wie oben
+Außergerichtliche Streitschlichtung
+Bei Streitigkeiten aus dem Mandatsverhältnis besteht auf Antrag die Möglichkeit einer außergerichtlichen Streitschlichtung bei der Schlichtungsstelle der Rechtsanwaltschaft (§ 191f BRAO). Die Kanzlei ist zur Teilnahme an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle weder verpflichtet noch bereit.
+Hinweis zu den Inhalten
+Die Inhalte dieser Website dienen der allgemeinen Information. Sie ersetzen keine Beratung im Einzelfall.
+
+[berschrift1] 11. Datenschutzerklärung (datenschutz.html) | Änderungen
+Die Vorlage ist brauchbar. Diese Stellen ändern:
+Kasten "Hinweis für den Kunden": löschen.
+Ziffer 1 Verantwortlicher: "Anwalts- und Steuerkanzlei Karaoglan, Rechtsanwalt Ömer Karaoglan, Wittelsbacherstraße 18, 10707 Berlin, Telefon 030 232582520, E-Mail info@ra-karaoglan.de".
+Ziffer 2 Datenschutzbeauftragter: löschen. Eine Benennungspflicht besteht erst, wenn in der Regel mindestens 20 Personen ständig mit der automatisierten Verarbeitung personenbezogener Daten beschäftigt sind (§ 38 Abs. 1 BDSG).
+Ziffer 3, Satz 2 ersetzen durch:
+"Wir verarbeiten personenbezogene Daten nur, soweit eine Rechtsgrundlage nach Art. 6 DSGVO besteht. Die jeweilige Rechtsgrundlage nennen wir bei den einzelnen Verarbeitungen."
+Ziffer 4 Hosting: [ERGÄNZEN: Name und Anschrift des Hosters, Serverstandort]. Satz ergänzen: "Mit dem Anbieter besteht ein Vertrag zur Auftragsverarbeitung nach Art. 28 DSGVO."  <<HL>>
+Ziffer 5 Logfiles: [ERGÄNZEN: Speicherdauer laut Hoster].  <<HL>>
+Ziffer 7 Kontaktaufnahme, Absatz 2 ersetzen durch:
+"Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, soweit Ihre Anfrage auf die Anbahnung oder Durchführung eines Mandats gerichtet ist, im Übrigen Art. 6 Abs. 1 lit. f DSGVO. Enthalten Ihre Angaben oder Unterlagen besondere Kategorien personenbezogener Daten, etwa Gesundheitsdaten nach einem Unfall, verarbeiten wir diese zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen (Art. 9 Abs. 2 lit. f DSGVO)."
+Neuer Absatz:
+"Die über die Formulare übermittelten Angaben und Dateien werden über [ERGÄNZEN: System und Betreiber, derzeit cms.omer.ventureyoungs.de] verarbeitet. Mit dem Betreiber besteht ein Vertrag zur Auftragsverarbeitung. Er ist zur Verschwiegenheit verpflichtet."  <<HL>>
+Löschfristen: "Anfragen, aus denen kein Mandat entsteht, löschen wir nach [ERGÄNZEN, etwa sechs Monaten]. Bei Mandaten gelten die berufsrechtlichen Aufbewahrungsfristen, für Handakten sechs Jahre nach Ablauf des Kalenderjahres, in dem der Auftrag beendet wurde (§ 50 Abs. 1 BRAO), sowie steuerrechtliche Aufbewahrungsfristen."  <<HL>>
+Ziffer 9 Bewerbungen: "§ 26 BDSG in Verbindung mit" streichen. Rechtsgrundlage nur "Art. 6 Abs. 1 lit. b DSGVO". Grund: Nach EuGH, Urt. v. 30.03.2023 – C-34/21 gilt § 26 Abs. 1 S. 1 BDSG nach h.M. nicht mehr als tragfähige Rechtsgrundlage.
+Ziffer 10 Karte: [ERGÄNZEN: Kartenanbieter mit Anschrift und Link zur Datenschutzerklärung. Bei Drittlandbezug die Übermittlungsgrundlage].  <<HL>>
+Ziffer 14 Aufsichtsbehörde, Platzhalter ersetzen durch:
+"Berliner Beauftragte für Datenschutz und Informationsfreiheit, Alt-Moabit 59-61, 10555 Berlin, Telefon 030 13889-0, E-Mail mailbox@datenschutz-berlin.de"
+Ziffer 15: Platzhaltersatz löschen, sobald HTTPS auf der Live-Domain läuft.
+Ziffer 16: "Stand: [Launch-Datum]".
+
+[berschrift1] 12. Türkische Seite (tr/index.html) | vollständiger Ersatztext
+SEO-Title: Karaoglan Avukatlık Bürosu Berlin | Hukuk ve Vergi Danışmanlığı
+Meta-Description: Berlin'de Karaoglan Avukatlık Bürosu: Alman hukuku ve vergi hukuku alanında danışmanlık. Türkiye bağlantılı şirket, miras ve vergi konuları. Türkçe ve Almanca.
+[TECH] "Karaoglan Hukuk ve Vergi Bürosu" überall durch "Karaoglan Avukatlık Bürosu" ersetzen, auch im Footer und Copyright. Das Wort "mandan" überall durch "müvekkil" ersetzen.
+H1  Hukuk ve vergi: tek elden danışmanlık  <<COLOR>>
+Subline: Karaoglan Avukatlık Bürosu, hukuki ve vergisel danışmanlığı bir araya getirir. Berlin'de, Türkçe ve Almanca.
+Butonlar: Randevu talep et | Hizmetleri gör
+Güven satırı
+Vergi hukuku odaklı çalışma
+Berlin-Wilmersdorf
+Türkçe ve Almanca danışmanlık
+Büro
+Etiket: Avukat (Almanya) | Büro sahibi
+H2  Avukat Ömer Karaoglan  <<COLOR>>
+Ömer Karaoglan Berlin'de doğmuş, hukuk öğrenimini Frankfurt (Oder)'da tamamlamıştır. Stajını Berlin Yüksek Eyalet Mahkemesi (Kammergericht) bünyesinde yapmış, Berlin Bölge Mahkemesi (Landgericht), Berlin Cumhuriyet Başsavcılığı ve Wedding Vergi Dairesi'nde görev almıştır. Bir hukuk bürosunda avukat olarak çalıştıktan sonra kendi bürosunu kurmuştur. Çalışma alanları vergi hukuku, şirketler hukuku ve Türk-Alman hukuki ilişkileridir.
+Avukat Onur Kuzu büromuzda iş hukuku, trafik kazaları ve genel medeni hukuk alanlarında çalışmaktadır. Almanca, Türkçe ve İngilizce danışmanlık vermektedir.
+Uzmanlık
+H2  Türk-Alman hukuki ve ticari ilişkiler  <<COLOR>>
+Almanya ile Türkiye arasında bağlantısı olan şirketler ve aileler, tek bir hukuk düzeninin cevaplayamadığı sorularla karşılaşır. Şirketi nerede kurmalıyım? Vergiyi nerede ödemeliyim? Miras iki ülkede nasıl vergilendirilir? Alman hukuku ve Alman vergi hukuku çerçevesinde, Türkiye tarafını da göz önünde bulundurarak danışmanlık veriyoruz.
+Bilgilendirme: Avukatlarımız Almanya'da baroya kayıtlıdır. Yalnızca Türk hukukunu ilgilendiren konularda, örneğin Türkiye'deki dava veya sicil işlemlerinde, Türkiye'deki ortak hukuk bürosumuzla birlikte çalışıyoruz. Muhatabınız Berlin'de kalır.
+Özel not: Almanya ile Türkiye arasında veraset ve intikal vergisine ilişkin bir çifte vergilendirmeyi önleme anlaşması bulunmamaktadır. Bu nedenle bir miras her iki ülkede de vergiye tabi olabilir.
+Hizmetler
+H2  Hukuk ve vergi alanındaki hizmetlerimiz  <<COLOR>>
+Hukuk
+Ticaret ve şirketler hukuku, iş hukuku, trafik kazaları dahil genel medeni hukuk ve ceza hukuku. İşletmeler ve bireyler için danışmanlık ve temsil.
+Vergi
+Vergi itirazı, vergi incelemesi, vergi mahkemesi, veraset ve intikal vergisi ile vergi ceza hukuku.
+Muhasebe ve beyannameler
+Bordro, muhasebe, yıllık bilanço ve gelir vergisi beyannameleri.
+Türk-Alman konular
+Almanya'da şirket ve şube kuruluşu, ticari sözleşmeler, iki ülkede mal varlığı olan miras ve bağış durumları, Türkiye'deki gelir ve banka hesaplarının Almanya'da beyanı.
+Tüm hizmetlerimizin ayrıntılı açıklaması Almanca sayfamızda yer almaktadır.
+Form
+H2  Randevu talebi  <<COLOR>>
+Bu form ile bize randevu talebinizi iletebilirsiniz. Talebinizi aldıktan sonra randevuyu teyit etmek için sizinle iletişime geçeriz.
+Konu seçenekleri: Hukuk | Vergi | Muhasebe ve beyannameler | Türk-Alman konular | Diğer
+Formun altındaki not (onay kutusu yerine):
+Bilgileriniz yalnızca talebinizin işlenmesi amacıyla kullanılır. Ayrıntılar Almanca gizlilik politikamızda yer almaktadır.
+Bu form üzerinden yapılan talep henüz bir vekâlet ilişkisi kurmaz. Süresi yaklaşan bir işiniz varsa lütfen ayrıca telefonla arayın.
+İletişim
+Karaoglan Avukatlık Bürosu
+Wittelsbacherstraße 18
+10707 Berlin
+Telefon: 030 232582520
+E-posta: info@ra-karaoglan.de
+Görüşmeler randevu ile yapılır.
+CTA
+H2  Hukuki veya vergisel bir konunuz mu var?  <<COLOR>>
+Kişisel iletişime önem veriyoruz. Talebinizi bize iletin, en kısa sürede size dönüş yapalım.
+[TECH] Entfernen: "Vergi Hukuku Uzman Avukatı" (Trust-Leiste, Label, Meta), den Satz zur Gestattung 2025, "Büyük ve orta ölçekli hukuk, vergi ve denetim şirketlerindeki uzun yıllara dayanan deneyimi", "Türkiye'de ve Almanya'da çok sayıda şirket ... kuruluşunda deneyimliyiz", "doğru adres biziz", Karte "Türk hukuku ... büromuzun özel uzmanlık alanı".
+
+[berschrift1] Anhang: Offene Punkte vor Go-Live
+Nr.  <<COLOR>>
+Punkt  <<COLOR>>
+Seite  <<COLOR>>
+Blocker  <<COLOR>>
+Status  <<COLOR>>
+1
+Ist Sami Matar angestellt oder externer Dienstleister mit eigenem Büro? Bei externer Tätigkeit braucht es vor dem ersten Mandantenkontakt eine Verschwiegenheitsvereinbarung in Textform (§ 43e BRAO), und die Teamdarstellung muss die Art der Zusammenarbeit erkennen lassen
+Kanzlei
+ja
+offen
+2
+Name und Anschrift Berufshaftpflichtversicherer, räumlicher Geltungsbereich
+Impressum
+ja
+wird gemacht
+3
+Hoster, Logfile-Dauer, Kartenanbieter, Löschfrist Anfragen
+Datenschutz
+ja
+wird gemacht
+4
+Verschwiegenheitsvereinbarung in Textform (§ 43e BRAO) und AV-Vertrag mit Agentur/CMS-Betreiber
+intern
+ja
+offen
+5
+Firmierung: zwei Logovarianten anlegen (siehe Kapitel 0). Der Steuerzusatz nur mit Subline "Rechtsanwälte Karaoglan und Kuzu", kompakte Variante ohne Steuerzusatz für Favicon, Stempel und Social-Media-Avatar
+global
+ja
+offen
+6
+Einwilligung von Sami Matar für Name und Foto auf der Website, in Textform, widerruflich
+Kanzlei
+ja
+offen
+7
+Spricht Sami Matar außer Deutsch und Arabisch weitere Sprachen? Betrifft nur sein Kurzprofil
+Startseite
+nein
+offen
+8
+Fotos aller drei Teammitglieder
+Kanzlei, Startseite
+nein
+offen
+9
+Aktuelles-Block bleibt ausgeblendet, bis drei geprüfte Beiträge stehen
+Startseite, Aktuelles
+nein
+offen

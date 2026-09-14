@@ -1,0 +1,38 @@
+{
+  "collectionName": "components_blocks_content_figures",
+  "info": {
+    "displayName": "Bild-Text-Block",
+    "description": "Text-neben-Bild-Block (content-figure) im Wechsel: ein gerahmtes Foto mit optionaler Bildunterschrift, daneben Überschrift und Fließtext. Wird auf Startseite, Recht, Steuern, Steuerberatung, Kanzlei und Karriere verwendet. Reihenfolge in der Liste = Reihenfolge der Bildblöcke auf der Seite (von oben nach unten)."
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "description": "Optionale Überschrift des Textteils neben dem Bild (H2). Leer lassen, wenn der umgebende Abschnitt bereits eine Überschrift hat."
+    },
+    "body": {
+      "type": "richtext",
+      "description": "Optionaler Fließtext neben dem Bild (1–3 Absätze)."
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"],
+      "description": "Foto im Bronze-Rahmen (content-figure). Ersetzt beim Pflegen das statische Bild an dieser Position. Wird in die Media Library hochgeladen."
+    },
+    "image_alt": {
+      "type": "string",
+      "description": "Alt-Text des Bildes (Screen-Reader, SEO — verbindlich, sobald ein Bild gepflegt wird)."
+    },
+    "caption": {
+      "type": "string",
+      "description": "Optionale Bildunterschrift unter dem Foto."
+    },
+    "layout": {
+      "type": "enumeration",
+      "enum": ["image-right", "image-left"],
+      "default": "image-right",
+      "description": "Anordnung: Bild rechts (Standard) oder Bild links vom Text. Steuert das Wechsel-Layout der Bildblöcke."
+    }
+  }
+}

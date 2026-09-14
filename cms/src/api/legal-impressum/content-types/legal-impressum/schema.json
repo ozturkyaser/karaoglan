@@ -1,0 +1,157 @@
+{
+  "kind": "singleType",
+  "collectionName": "legal_impressums",
+  "info": {
+    "singularName": "legal-impressum",
+    "pluralName": "legal-impressums",
+    "displayName": "Impressum (rechtliche Pflichtangaben)",
+    "description": "DDG/BRAO-Pflichtangaben des Impressums. KOMPLETT HART-GESPERRT gegen KI (Headless-CMS-Plan §4.3) — die KI darf hier weder lesen noch schreiben. Pflege ausschließlich durch Super-Admin manuell."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": { "localized": false }
+  },
+  "attributes": {
+    "headline": {
+      "type": "string",
+      "default": "Impressum",
+      "description": "Seiten-H1 (in der Regel „Impressum“). HART-GESPERRT."
+    },
+    "provider_name": {
+      "type": "string",
+      "required": true,
+      "description": "Diensteanbieter (Kanzleiname). HART-GESPERRT."
+    },
+    "represented_by": {
+      "type": "string",
+      "description": "Vertreten durch (Anwalt-Name + Anschrift wie oben). HART-GESPERRT."
+    },
+    "street": {
+      "type": "string",
+      "description": "Straße & Hausnummer. HART-GESPERRT."
+    },
+    "postal_code": {
+      "type": "string",
+      "description": "Postleitzahl. HART-GESPERRT."
+    },
+    "city": {
+      "type": "string",
+      "description": "Ort. HART-GESPERRT."
+    },
+    "country": {
+      "type": "string",
+      "default": "Deutschland",
+      "description": "Land. HART-GESPERRT."
+    },
+    "phone": {
+      "type": "string",
+      "description": "Telefon (Pflichtangabe DDG §5). HART-GESPERRT."
+    },
+    "fax": {
+      "type": "string",
+      "description": "Fax (falls vorhanden). HART-GESPERRT."
+    },
+    "email": {
+      "type": "email",
+      "description": "Kontakt-E-Mail (Pflichtangabe DDG §5). HART-GESPERRT."
+    },
+    "bar_chamber_name": {
+      "type": "string",
+      "description": "Zuständige Rechtsanwaltskammer (Name, z. B. „Rechtsanwaltskammer Berlin“). HART-GESPERRT."
+    },
+    "bar_chamber_address": {
+      "type": "text",
+      "description": "Anschrift der Rechtsanwaltskammer (Mehrzeilig). HART-GESPERRT."
+    },
+    "bar_chamber": {
+      "type": "string",
+      "description": "[Legacy-Feld] Zuständige Rechtsanwaltskammer (Kombi-Wert). HART-GESPERRT."
+    },
+    "professional_title": {
+      "type": "string",
+      "description": "Berufsbezeichnung (z. B. „Rechtsanwalt“ oder „Fachanwalt für Steuerrecht“). HART-GESPERRT."
+    },
+    "title_granting_state": {
+      "type": "string",
+      "description": "Staat der Berufsbezeichnungs-Verleihung (z. B. „Bundesrepublik Deutschland“). HART-GESPERRT."
+    },
+    "professional_rules": {
+      "type": "richtext",
+      "description": "Berufsrechtliche Regelungen / Links auf BRAO, BORA, FAO, RVG, CCBE etc. HART-GESPERRT."
+    },
+    "insurance_name": {
+      "type": "string",
+      "description": "Name und Sitz der Berufshaftpflichtversicherung. HART-GESPERRT."
+    },
+    "insurance_address": {
+      "type": "text",
+      "description": "Anschrift der Berufshaftpflichtversicherung. HART-GESPERRT."
+    },
+    "insurance_scope": {
+      "type": "string",
+      "description": "Räumlicher Geltungsbereich des Versicherungsschutzes. HART-GESPERRT."
+    },
+    "tax_id": {
+      "type": "string",
+      "description": "Umsatzsteuer-Identifikationsnummer (§ 27a UStG). HART-GESPERRT."
+    },
+    "tax_consulting_note": {
+      "type": "richtext",
+      "description": "Hinweis zur steuerberatenden Tätigkeit (z. B. Steuerberaterkammer / Anwaltsbezogene Steuerberatung). HART-GESPERRT."
+    },
+    "dispute_resolution_note": {
+      "type": "richtext",
+      "description": "Verbraucherstreitbeilegung / Universalschlichtungsstelle (§ 191f BRAO). HART-GESPERRT."
+    },
+    "eu_dispute_note": {
+      "type": "richtext",
+      "description": "Hinweis zur EU-Streitschlichtung. HART-GESPERRT."
+    },
+    "liability_content": {
+      "type": "richtext",
+      "description": "Haftung für Inhalte (Disclaimer)."
+    },
+    "liability_links": {
+      "type": "richtext",
+      "description": "Haftung für Links (Disclaimer)."
+    },
+    "copyright_note": {
+      "type": "richtext",
+      "description": "Urheberrechts-Hinweis."
+    },
+    "content_block": {
+      "type": "richtext",
+      "description": "Freier Block für ergänzende Pflichtangaben/Disclaimer. HART-GESPERRT."
+    },
+    "show_handoff_notice": {
+      "type": "boolean",
+      "default": true,
+      "description": "Steuert das gelbe „Hinweis für den Kunden\"-Banner auf der Seite. Solange aktiv, sieht der Besucher den Übergabe-Hinweis. Vor der Freigabe an den Kunden auf AUS stellen — dann verschwindet das Banner."
+    },
+    "handoff_notice": {
+      "type": "richtext",
+      "description": "Text des „Hinweis für den Kunden\"-Banners (nur wirksam, wenn show_handoff_notice aktiv ist). Leer lassen, um den Standardtext zu behalten."
+    },
+    "blocks": {
+      "type": "dynamiczone",
+      "components": [
+        "blocks.rich-text",
+        "blocks.card-grid",
+        "blocks.table-block",
+        "blocks.accordion-group",
+        "blocks.cta-band",
+        "blocks.feature-list"
+      ],
+      "description": "Zusätzliche, frei editierbare Inhaltsblöcke, die unter dem kuratierten Seiteninhalt (vor dem Abschluss-CTA/Footer) erscheinen. Reihenfolge = Anzeigereihenfolge. Ideal, damit der KI-Co-Autor ganze neue Abschnitte hinzufügen kann.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+
+    "seo": {
+      "type": "component",
+      "component": "seo.seo-meta",
+      "repeatable": false
+    }
+  }
+}

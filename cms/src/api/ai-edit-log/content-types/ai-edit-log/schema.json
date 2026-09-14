@@ -1,0 +1,70 @@
+{
+  "kind": "collectionType",
+  "collectionName": "ai_edit_logs",
+  "info": {
+    "singularName": "ai-edit-log",
+    "pluralName": "ai-edit-logs",
+    "displayName": "KI-Bearbeitungs-Protokoll",
+    "description": "Audit-Log aller KI-Schreibvorgänge: Vorher, Nachher, Prompt, Status. NICHT durch KI selbst beschreibbar. Wird ausschließlich vom cms-ai-Service beschrieben."
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {
+    "i18n": { "localized": false }
+  },
+  "attributes": {
+    "content_type": {
+      "type": "string",
+      "required": true,
+      "description": "Strapi-UID des betroffenen Content-Types"
+    },
+    "target_document_id": {
+      "type": "string",
+      "required": true,
+      "description": "Strapi documentId des betroffenen Datensatzes"
+    },
+    "locale": {
+      "type": "string"
+    },
+    "field": {
+      "type": "string",
+      "required": true
+    },
+    "instruction": {
+      "type": "text",
+      "description": "User-Instruktion (sachlicher / kürzer / einfacher / TR)"
+    },
+    "value_before": {
+      "type": "text"
+    },
+    "value_after": {
+      "type": "text"
+    },
+    "prompt_used": {
+      "type": "text",
+      "description": "Vollständiger User-Prompt-Teil (System-Prompt nicht — der ist gecacht)"
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": ["draft_written", "blocked_field", "blocked_content_type", "api_error", "applied", "discarded"],
+      "required": true
+    },
+    "model": {
+      "type": "string",
+      "default": "gemini-2.5-flash"
+    },
+    "input_tokens": {
+      "type": "integer"
+    },
+    "output_tokens": {
+      "type": "integer"
+    },
+    "cache_read_tokens": {
+      "type": "integer"
+    },
+    "error_message": {
+      "type": "text"
+    }
+  }
+}

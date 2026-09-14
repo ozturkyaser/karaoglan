@@ -1,0 +1,149 @@
+{
+  "kind": "singleType",
+  "collectionName": "karriere_pages",
+  "info": {
+    "singularName": "karriere-page",
+    "pluralName": "karriere-pages",
+    "displayName": "Karriere-Übersicht",
+    "description": "Karriere-Übersichtsseite (karriere.html). Einleitung, Vorteile-Liste und Liste offener Stellen. Einzelne Stellen liegen unter dem Collection-Type „Stellenangebot“."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": { "localized": true }
+  },
+  "attributes": {
+    "hero_overline": {
+      "type": "string",
+      "description": "Hero-Etikett (z. B. „Karriere“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "hero_headline": {
+      "type": "string",
+      "required": true,
+      "description": "Hero-H1 (z. B. „Werden Sie Teil unseres Teams“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "hero_lead": {
+      "type": "text",
+      "description": "Unterzeile zum Hero.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "intro_overline": {
+      "type": "string",
+      "description": "Etikett über dem Einleitungstext.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "intro_headline": {
+      "type": "string",
+      "description": "Überschrift über dem Einleitungstext.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "intro_body": {
+      "type": "richtext",
+      "description": "Fließtext mit allgemeiner Vorstellung der Karriere-Möglichkeiten.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "reasons_overline": {
+      "type": "string",
+      "description": "Etikett des Vorteile-Blocks (z. B. „Warum bei uns“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "reasons_headline": {
+      "type": "string",
+      "description": "Überschrift des Vorteile-Blocks (z. B. „Was Sie bei uns erwartet“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "reasons_items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blocks.repeater-item",
+      "description": "Liste der Vorteile / Argumente für Bewerber:innen (jeweils 1 Satz).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "openings_overline": {
+      "type": "string",
+      "description": "Etikett des Stellen-Blocks (z. B. „Offene Stellen“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "openings_headline": {
+      "type": "string",
+      "description": "Überschrift des Stellen-Blocks (z. B. „Aktuelle Ausbildungs- und Werkstudenten-Stellen“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "openings_lead": {
+      "type": "text",
+      "description": "Einleitung zum Stellen-Block.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "application_overline": {
+      "type": "string",
+      "description": "Etikett des Bewerbungs-Hinweis-Blocks.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "application_headline": {
+      "type": "string",
+      "description": "Überschrift („Wie Sie sich bewerben“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "application_body": {
+      "type": "richtext",
+      "description": "Hinweistext zum Bewerbungs-Prozess (Unterlagen, Kontakt, Fristen). HART-GESPERRT (Mail-Adresse).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "cta_overline": {
+      "type": "string",
+      "description": "Etikett des unteren CTA-Bandes.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "cta_headline": {
+      "type": "string",
+      "description": "Überschrift des CTA-Bandes.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "cta_body": {
+      "type": "text",
+      "description": "Beschreibungstext des CTA-Bandes.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "hero_media_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"],
+      "description": "Foto im rechten Hero-Panel (page-hero__media) mit Farbübergang. Ersetzt beim Pflegen das statische Hero-Foto. Wird in die Media Library hochgeladen."
+    },
+    "hero_media_image_alt": {
+      "type": "string",
+      "description": "Alt-Text des Hero-Fotos (Screen-Reader, SEO — verbindlich, sobald ein Bild gepflegt wird).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "content_figures": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blocks.content-figure",
+      "description": "Text-neben-Bild-Blöcke (content-figure) im Wechsel. Reihenfolge = Reihenfolge auf der Seite (oben nach unten). Bild, Alt-Text und optionale Bildunterschrift werden ins bestehende Layout injiziert.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "blocks": {
+      "type": "dynamiczone",
+      "components": [
+        "blocks.rich-text",
+        "blocks.card-grid",
+        "blocks.table-block",
+        "blocks.accordion-group",
+        "blocks.cta-band",
+        "blocks.feature-list"
+      ],
+      "description": "Zusätzliche, frei editierbare Inhaltsblöcke, die unter dem kuratierten Seiteninhalt (vor dem Abschluss-CTA/Footer) erscheinen. Reihenfolge = Anzeigereihenfolge. Ideal, damit der KI-Co-Autor ganze neue Abschnitte hinzufügen kann.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+
+    "seo": {
+      "type": "component",
+      "component": "seo.seo-meta",
+      "repeatable": false,
+      "pluginOptions": { "i18n": { "localized": true } }
+    }
+  }
+}

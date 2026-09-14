@@ -1,0 +1,20 @@
+[berschrift1] 11. Datenschutzerklärung (datenschutz.html) | Änderungen
+Die Vorlage ist brauchbar. Diese Stellen ändern:
+Kasten "Hinweis für den Kunden": löschen.
+Ziffer 1 Verantwortlicher: "Anwalts- und Steuerkanzlei Karaoglan, Rechtsanwalt Ömer Karaoglan, Wittelsbacherstraße 18, 10707 Berlin, Telefon 030 232582520, E-Mail info@ra-karaoglan.de".
+Ziffer 2 Datenschutzbeauftragter: löschen. Eine Benennungspflicht besteht erst, wenn in der Regel mindestens 20 Personen ständig mit der automatisierten Verarbeitung personenbezogener Daten beschäftigt sind (§ 38 Abs. 1 BDSG).
+Ziffer 3, Satz 2 ersetzen durch:
+"Wir verarbeiten personenbezogene Daten nur, soweit eine Rechtsgrundlage nach Art. 6 DSGVO besteht. Die jeweilige Rechtsgrundlage nennen wir bei den einzelnen Verarbeitungen."
+Ziffer 4 Hosting: [ERGÄNZEN: Name und Anschrift des Hosters, Serverstandort]. Satz ergänzen: "Mit dem Anbieter besteht ein Vertrag zur Auftragsverarbeitung nach Art. 28 DSGVO."  <<HL>>
+Ziffer 5 Logfiles: [ERGÄNZEN: Speicherdauer laut Hoster].  <<HL>>
+Ziffer 7 Kontaktaufnahme, Absatz 2 ersetzen durch:
+"Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, soweit Ihre Anfrage auf die Anbahnung oder Durchführung eines Mandats gerichtet ist, im Übrigen Art. 6 Abs. 1 lit. f DSGVO. Enthalten Ihre Angaben oder Unterlagen besondere Kategorien personenbezogener Daten, etwa Gesundheitsdaten nach einem Unfall, verarbeiten wir diese zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen (Art. 9 Abs. 2 lit. f DSGVO)."
+Neuer Absatz:
+"Die über die Formulare übermittelten Angaben und Dateien werden über [ERGÄNZEN: System und Betreiber, derzeit cms.omer.ventureyoungs.de] verarbeitet. Mit dem Betreiber besteht ein Vertrag zur Auftragsverarbeitung. Er ist zur Verschwiegenheit verpflichtet."  <<HL>>
+Löschfristen: "Anfragen, aus denen kein Mandat entsteht, löschen wir nach [ERGÄNZEN, etwa sechs Monaten]. Bei Mandaten gelten die berufsrechtlichen Aufbewahrungsfristen, für Handakten sechs Jahre nach Ablauf des Kalenderjahres, in dem der Auftrag beendet wurde (§ 50 Abs. 1 BRAO), sowie steuerrechtliche Aufbewahrungsfristen."  <<HL>>
+Ziffer 9 Bewerbungen: "§ 26 BDSG in Verbindung mit" streichen. Rechtsgrundlage nur "Art. 6 Abs. 1 lit. b DSGVO". Grund: Nach EuGH, Urt. v. 30.03.2023 – C-34/21 gilt § 26 Abs. 1 S. 1 BDSG nach h.M. nicht mehr als tragfähige Rechtsgrundlage.
+Ziffer 10 Karte: [ERGÄNZEN: Kartenanbieter mit Anschrift und Link zur Datenschutzerklärung. Bei Drittlandbezug die Übermittlungsgrundlage].  <<HL>>
+Ziffer 14 Aufsichtsbehörde, Platzhalter ersetzen durch:
+"Berliner Beauftragte für Datenschutz und Informationsfreiheit, Alt-Moabit 59-61, 10555 Berlin, Telefon 030 13889-0, E-Mail mailbox@datenschutz-berlin.de"
+Ziffer 15: Platzhaltersatz löschen, sobald HTTPS auf der Live-Domain läuft.
+Ziffer 16: "Stand: [Launch-Datum]".

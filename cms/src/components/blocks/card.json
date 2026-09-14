@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_blocks_cards",
+  "info": {
+    "displayName": "Kachel",
+    "description": "Einzelne Kachel im Kachel-Raster (Card-Grid). Z. B. ein abgeschlossenes Mandat, eine Leistung oder ein Themenfeld: Titel + Beschreibungstext, optional mit Link auf eine andere Seite."
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "description": "Überschrift der Kachel (z. B. „Erfolgreiche Vertretung im Steuerstreit“)."
+    },
+    "text": {
+      "type": "text",
+      "description": "Beschreibungstext der Kachel (kurzer Fließtext, 1–3 Sätze)."
+    },
+    "link_label": {
+      "type": "string",
+      "description": "Optionaler Link-Text am Fuß der Kachel (z. B. „Mehr erfahren“). Nur wirksam zusammen mit link_slug."
+    },
+    "link_slug": {
+      "type": "string",
+      "description": "Optionales Link-Ziel: interner Seiten-Slug (Datei ohne .html, z. B. „kontakt“ oder „errungenschaften“). Wird zur Linkadresse der Kachel."
+    }
+  }
+}

@@ -1,0 +1,9 @@
+[berschrift1] 8. Aktuelles (aktuelles.html)
+Intro
+Hier informieren wir über Entwicklungen im Recht und Steuerrecht, die für unsere Mandanten Bedeutung haben. Die Beiträge geben den Stand zum Veröffentlichungsdatum wieder.
+[TECH] Vor Launch:
+[Listenabsatz] "Steuerfreiheit in der Türkei nach neuem Gesetz" löschen. Der Beitrag nennt kein Gesetz und enthält keine Aussage.
+[Listenabsatz] "Vermögensauskunft für deutsche Steuerpflichtige mit Vermögen in der Türkei" offline nehmen, bis inhaltlich geprüft. Schon der Titel ist schief: "Vermögensauskunft" ist ein Begriff der Zwangsvollstreckung (§ 802c ZPO), nicht des Steuerrechts.
+[Listenabsatz] "Abgabefristen für die Steuererklärung 2025": inhaltlich aktualisieren oder löschen. Die Frist für nicht beratene Steuerpflichtige ist am 31.07.2026 abgelaufen.
+[Listenabsatz] "Unser neuer Bereich Aktuelles ist online": Datum auf das Launch-Datum setzen.
+[Listenabsatz] KI-Symbolbilder mit Flaggen und "Finanzsymbolen" ersetzen.

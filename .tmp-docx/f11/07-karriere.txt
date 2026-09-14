@@ -1,0 +1,13 @@
+[berschrift1] 7. Karriere (karriere.html)
+SEO-Title: Karriere | Kanzlei Karaoglan Berlin
+Meta-Description: Karriere in der Anwalts- und Steuerkanzlei Karaoglan, einer Rechtsanwaltskanzlei in Berlin-Wilmersdorf: offene Stellen für Steuerfachangestellte und Mitarbeitende in Recht und Steuern.
+H1  Karriere  <<COLOR>>
+Subline: Mitarbeiten in einer kleinen Kanzlei für Recht und Steuern.
+Wir sind eine kleine Kanzlei mit wachsendem Mandatsstamm und bauen gerade den Bereich Buchhaltung und Steuererklärungen aus. Bei uns arbeiten Sie nah an den Mandaten und nah an den Anwälten. Sie erleben, wie ein Fall von der ersten Anfrage bis zur Entscheidung verläuft.
+H2  Aktuell suchen wir  <<COLOR>>
+[Listenabsatz] Steuerfachangestellte (m/w/d)
+[Listenabsatz] Werkstudierende (m/w/d) der Rechts- oder Wirtschaftswissenschaften
+[Listenabsatz] Auszubildende zur/zum Rechtsanwaltsfachangestellten (m/w/d)
+Initiativbewerbungen sind jederzeit willkommen, auch wenn gerade keine passende Stelle ausgeschrieben ist.
+H2  Bewerbung  <<COLOR>>
+Senden Sie Ihre Unterlagen als PDF an info@ra-karaoglan.de.

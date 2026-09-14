@@ -1,0 +1,95 @@
+{
+  "kind": "singleType",
+  "collectionName": "links_pages",
+  "info": {
+    "singularName": "links-page",
+    "pluralName": "links-pages",
+    "displayName": "Links-Übersicht",
+    "description": "Linksammlung-Übersichtsseite (links.html). Einzelne Einträge liegen unter dem Collection-Type „Externer Link“."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": { "localized": true }
+  },
+  "attributes": {
+    "hero_overline": {
+      "type": "string",
+      "description": "Hero-Etikett der Linksammlung (z. B. „Service“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "hero_headline": {
+      "type": "string",
+      "required": true,
+      "description": "Hero-H1 (z. B. „Linksammlung“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "hero_lead": {
+      "type": "text",
+      "description": "Unterzeile zum Hero.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "intro_overline": {
+      "type": "string",
+      "description": "Etikett über dem Einleitungstext (z. B. „Service“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "intro_headline": {
+      "type": "string",
+      "description": "Überschrift über dem Einleitungstext (z. B. „Nützliche Online-Tools“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "intro_body": {
+      "type": "richtext",
+      "description": "Fließtext über der Linksammlung (Vorstellung, worauf der Nutzer geleitet wird).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "cta_overline": {
+      "type": "string",
+      "description": "Etikett des unteren CTA-Bandes.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "cta_headline": {
+      "type": "string",
+      "description": "Überschrift des CTA-Bandes (z. B. „Sie brauchen Beratung?“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "cta_body": {
+      "type": "text",
+      "description": "Beschreibungstext des CTA-Bandes.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "hero_media_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"],
+      "description": "Foto im rechten Hero-Panel (page-hero__media) mit Farbübergang. Ersetzt beim Pflegen das statische Hero-Foto. Wird in die Media Library hochgeladen."
+    },
+    "hero_media_image_alt": {
+      "type": "string",
+      "description": "Alt-Text des Hero-Fotos (Screen-Reader, SEO — verbindlich, sobald ein Bild gepflegt wird).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "blocks": {
+      "type": "dynamiczone",
+      "components": [
+        "blocks.rich-text",
+        "blocks.card-grid",
+        "blocks.table-block",
+        "blocks.accordion-group",
+        "blocks.cta-band",
+        "blocks.feature-list"
+      ],
+      "description": "Zusätzliche, frei editierbare Inhaltsblöcke, die unter dem kuratierten Seiteninhalt (vor dem Abschluss-CTA/Footer) erscheinen. Reihenfolge = Anzeigereihenfolge. Ideal, damit der KI-Co-Autor ganze neue Abschnitte hinzufügen kann.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+
+    "seo": {
+      "type": "component",
+      "component": "seo.seo-meta",
+      "repeatable": false,
+      "pluginOptions": { "i18n": { "localized": true } }
+    }
+  }
+}

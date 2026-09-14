@@ -1,0 +1,163 @@
+{
+  "kind": "collectionType",
+  "collectionName": "service_details",
+  "info": {
+    "singularName": "service-detail",
+    "pluralName": "service-details",
+    "displayName": "Leistung (Detail)",
+    "description": "Einzelne Detail-Leistung (12 Seiten: recht-arbeitsrecht, steuern-erbschaft-schenkung usw.). Pflegt Hero, Intro, Akkordeon-Gruppen, Schluss-Hinweis und Bottom-CTA."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": { "localized": true }
+  },
+  "attributes": {
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true,
+      "description": "URL-Slug der Detailseite (z. B. „arbeitsrecht“, „erbschaft-schenkung“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "title": {
+      "type": "string",
+      "required": true,
+      "description": "Bezeichnung der Leistung (H1, z. B. „Arbeitsrecht“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "card_title": {
+      "type": "string",
+      "description": "Kurztitel für Übersichts-Kachel (oft identisch zum Titel; ggf. mit Umbruch).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "card_text": {
+      "type": "text",
+      "description": "Kurztext für die Kachel auf der Bereichsseite (z. B. recht.html). 1–2 Sätze, klare Nutzenformulierung.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "hero_overline": {
+      "type": "string",
+      "description": "Hero-Etikett der Detailseite (z. B. „Recht“ — der Oberbereich).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "hero_headline": {
+      "type": "string",
+      "description": "Hero-H1 (in der Regel identisch mit `title`).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "hero_lead": {
+      "type": "text",
+      "description": "Lead-Text als Intro auf der Detailseite (.lead).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "intro_body": {
+      "type": "richtext",
+      "description": "Fließtext-Absätze unter dem Lead (Detail-Einführung in das Rechtsgebiet).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "accordion_groups": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blocks.accordion-group",
+      "description": "Strukturierte Leistungsliste als Akkordeon-Gruppen (jede Gruppe: Titel + Liste von Bullet-Items).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "closing_overline": {
+      "type": "string",
+      "description": "Etikett des Schlussblocks (z. B. „Wichtig zu wissen“, „Was bringt Ihnen das“, „Hinweis“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "closing_headline": {
+      "type": "string",
+      "description": "Überschrift des Schlussblocks.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "closing_body": {
+      "type": "richtext",
+      "description": "Fließtext im Schlussblock (Praxis-Hinweis, Frist-Warnung, Mehrwert-Argument).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "related_overline": {
+      "type": "string",
+      "description": "Etikett des Block „Verwandte Leistungen“ am Seitenende.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "related_headline": {
+      "type": "string",
+      "description": "Überschrift („Verwandte Leistungen“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "related_slugs": {
+      "type": "json",
+      "description": "Liste verwandter Leistungs-Slugs (Array von Strings, z. B. [\"recht-handels-gesellschaftsrecht\",\"steuerberatung-lohnbuchfuehrung\"]).",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "cta_overline": {
+      "type": "string",
+      "description": "Etikett des unteren CTA-Bandes.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "cta_headline": {
+      "type": "string",
+      "description": "Überschrift des unteren CTA-Bandes (z. B. „Kündigung erhalten oder arbeitsrechtliche Frage?“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "cta_body": {
+      "type": "text",
+      "description": "Beschreibungstext des CTA-Bandes.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "order": {
+      "type": "integer",
+      "default": 0,
+      "description": "Sortierreihenfolge innerhalb des Leistungsbereichs.",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "service_area": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::service-area.service-area",
+      "inversedBy": "service_details"
+    },
+    "hero_media_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"],
+      "description": "Foto im rechten Hero-Panel (page-hero__media) mit Farbübergang. Ersetzt beim Pflegen das statische Hero-Foto. Wird in die Media Library hochgeladen."
+    },
+    "hero_media_image_alt": {
+      "type": "string",
+      "description": "Alt-Text des Hero-Fotos (Screen-Reader, SEO — verbindlich, sobald ein Bild gepflegt wird).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "content_figures": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blocks.content-figure",
+      "description": "Text-neben-Bild-Blöcke (content-figure) der Leistungs-Unterseite im Wechsel. Reihenfolge = Reihenfolge auf der Seite (oben nach unten). Bild, Alt-Text und optionale Bildunterschrift werden ins bestehende Layout injiziert; ohne gepflegtes Bild bleibt das statische Foto stehen.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "blocks": {
+      "type": "dynamiczone",
+      "components": [
+        "blocks.rich-text",
+        "blocks.card-grid",
+        "blocks.table-block",
+        "blocks.accordion-group",
+        "blocks.cta-band",
+        "blocks.feature-list"
+      ],
+      "description": "Zusätzliche, frei editierbare Inhaltsblöcke, die unter dem kuratierten Seiteninhalt (vor dem Abschluss-CTA/Footer) erscheinen. Reihenfolge = Anzeigereihenfolge. Ideal, damit der KI-Co-Autor ganze neue Abschnitte hinzufügen kann.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+
+    "seo": {
+      "type": "component",
+      "component": "seo.seo-meta",
+      "repeatable": false,
+      "pluginOptions": { "i18n": { "localized": true } }
+    }
+  }
+}

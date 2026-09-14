@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_blocks_feature_lists",
+  "info": {
+    "displayName": "Aufzählungsliste",
+    "description": "Liste von Punkten mit Haken-Symbol (z. B. Vorteile, Leistungsumfang, Argumente). Optionaler Gruppentitel + mehrere Einträge (Haupttext, optional Untertext)."
+  },
+  "options": {},
+  "attributes": {
+    "group_title": {
+      "type": "string",
+      "description": "Optionale Überschrift über der Liste (z. B. „Das übernehmen wir für Sie“)."
+    },
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blocks.repeater-item",
+      "description": "Die Listenpunkte (jeweils Haupttext-Pflichtfeld `text`, optional ein erklärender Untertext `detail`)."
+    }
+  }
+}

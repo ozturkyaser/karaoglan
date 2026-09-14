@@ -1,0 +1,177 @@
+{
+  "kind": "singleType",
+  "collectionName": "kanzlei_pages",
+  "info": {
+    "singularName": "kanzlei-page",
+    "pluralName": "kanzlei-pages",
+    "displayName": "Kanzlei-Seite",
+    "description": "Über-uns-Seite (kanzlei.html): Anwalts-Profil, Werdegangs-Stationen, Beratungsphilosophie."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": { "localized": true }
+  },
+  "attributes": {
+    "hero_overline": {
+      "type": "string",
+      "description": "Hero-Etikett der Unterseite (z. B. „Kanzlei“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "hero_headline": {
+      "type": "string",
+      "required": true,
+      "description": "H1 der Unterseite (z. B. „Die Kanzlei“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "hero_lead": {
+      "type": "text",
+      "description": "Unterzeile / kurzer Lead unter der H1.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "intro_overline": {
+      "type": "string",
+      "description": "Etikett über dem Willkommens-Block (z. B. „Willkommen“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "intro_headline": {
+      "type": "string",
+      "description": "Überschrift des Willkommens-Blocks („Recht und Steuern – ganzheitliche Beratung aus einer Hand“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "intro_body": {
+      "type": "richtext",
+      "description": "Fließtext der Einleitung (3 Absätze: Begrüßung, Verzahnung, Kooperationen).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "portrait_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"],
+      "description": "Porträt von Rechtsanwalt Ömer Karaoglan (oder Initialen-Platzhalter)."
+    },
+    "portrait_alt": {
+      "type": "string",
+      "description": "Alt-Text des Porträts (z. B. „Rechtsanwalt Ömer Karaoglan im Porträt“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "profile_overline": {
+      "type": "string",
+      "description": "Etikett über dem Profil-Block (z. B. „Rechtsanwalt“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "profile_headline": {
+      "type": "string",
+      "description": "Profil-Überschrift (Name; HART-GESPERRT für KI).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "profile_subtitle": {
+      "type": "string",
+      "description": "Berufsbezeichnung (HART-GESPERRT für KI).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "profile_badge_label": {
+      "type": "string",
+      "description": "Auszeichnung als Badge unter dem Porträt (z. B. „Fachanwalt für Steuerrecht“). HART-GESPERRT.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "profile_body": {
+      "type": "richtext",
+      "description": "Werdegangs-Beschreibung als Fließtext (Studium, Referendariat, Zulassung, Fachanwaltsbezeichnung). HART-GESPERRT für KI.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "career_stations_overline": {
+      "type": "string",
+      "description": "Etikett des Werdegangs-Blocks (z. B. „Werdegang“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "career_stations_headline": {
+      "type": "string",
+      "description": "Überschrift des Werdegangs-Blocks (z. B. „Stationen“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "career_stations": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blocks.repeater-item",
+      "description": "Berufliche Stationen / Timeline-Einträge. Feld `text` = Jahr/Marker, Feld `detail` = Beschreibung. HART-GESPERRT für KI.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "philosophy_overline": {
+      "type": "string",
+      "description": "Etikett des Selbstverständnis-Blocks (z. B. „Unser Selbstverständnis“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "philosophy_headline": {
+      "type": "string",
+      "description": "Überschrift des Selbstverständnis-Blocks (z. B. „Wie wir arbeiten“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "philosophy_body": {
+      "type": "richtext",
+      "description": "Optionaler Einleitungstext zum Selbstverständnis.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "philosophy_items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blocks.repeater-item",
+      "description": "Drei Werte/Prinzipien als Feature-Karten (z. B. „Persönlicher Kontakt“, „Vertrauensvoller Umgang“, „Lösungen aus einer Hand“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "cta_overline": {
+      "type": "string",
+      "description": "Etikett des unteren CTA-Bandes.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "cta_headline": {
+      "type": "string",
+      "description": "Überschrift des unteren CTA-Bandes (z. B. „Lernen Sie uns persönlich kennen“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "cta_body": {
+      "type": "text",
+      "description": "Beschreibungstext des CTA-Bandes.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "hero_media_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"],
+      "description": "Foto im rechten Hero-Panel (page-hero__media) mit Farbübergang. Ersetzt beim Pflegen das statische Hero-Foto. Wird in die Media Library hochgeladen."
+    },
+    "hero_media_image_alt": {
+      "type": "string",
+      "description": "Alt-Text des Hero-Fotos (Screen-Reader, SEO — verbindlich, sobald ein Bild gepflegt wird).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "content_figures": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blocks.content-figure",
+      "description": "Text-neben-Bild-Blöcke (content-figure) im Wechsel. Reihenfolge = Reihenfolge auf der Seite (oben nach unten). Bild, Alt-Text und optionale Bildunterschrift werden ins bestehende Layout injiziert.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "blocks": {
+      "type": "dynamiczone",
+      "components": [
+        "blocks.rich-text",
+        "blocks.card-grid",
+        "blocks.table-block",
+        "blocks.accordion-group",
+        "blocks.cta-band",
+        "blocks.feature-list"
+      ],
+      "description": "Zusätzliche, frei editierbare Inhaltsblöcke, die unter dem kuratierten Seiteninhalt (vor dem Abschluss-CTA/Footer) erscheinen. Reihenfolge = Anzeigereihenfolge. Ideal, damit der KI-Co-Autor ganze neue Abschnitte hinzufügen kann.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+
+    "seo": {
+      "type": "component",
+      "component": "seo.seo-meta",
+      "repeatable": false,
+      "pluginOptions": { "i18n": { "localized": true } }
+    }
+  }
+}

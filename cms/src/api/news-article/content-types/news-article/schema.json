@@ -1,0 +1,114 @@
+{
+  "kind": "collectionType",
+  "collectionName": "news_articles",
+  "info": {
+    "singularName": "news-article",
+    "pluralName": "news-articles",
+    "displayName": "Aktuelles-Artikel",
+    "description": "Einzelner Beitrag im News-Bereich „Aktuelles“ (aktuelles.html / aktuelles-<slug>.html). Felder sind so geschnitten, dass das schema.org-Article-Markup direkt daraus erzeugt werden kann."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": { "localized": true }
+  },
+  "attributes": {
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true,
+      "description": "URL-Slug des Beitrags (ergibt aktuelles-<slug>.html).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "title": {
+      "type": "string",
+      "required": true,
+      "description": "Titel des Beitrags (H1 der Detailseite, Kachel-Titel).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "hero_overline": {
+      "type": "string",
+      "description": "Etikett über der H1 (z. B. „Aktuelles“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "excerpt": {
+      "type": "text",
+      "description": "Teaser für die Kachel, Lead-Absatz auf der Detailseite und Fallback für die Meta-Description.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "category": {
+      "type": "enumeration",
+      "enum": ["recht", "steuern", "steuerberatung", "kanzlei", "allgemein"],
+      "default": "allgemein",
+      "description": "Kategorie-Tag (steuert das Label in der Kachel und der Detail-Overline).",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "body": {
+      "type": "richtext",
+      "description": "Artikel-Fließtext (Markdown/HTML).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "cover_image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "description": "Optionales Titelbild (Kachel + Detailseite).",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "cover_image_alt": {
+      "type": "string",
+      "description": "Alternativtext des Titelbildes (Barrierefreiheit).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "author": {
+      "type": "string",
+      "description": "Autor / Verfasser des Beitrags (z. B. „Kanzlei Karaoglan“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "published_date": {
+      "type": "date",
+      "description": "Anzeigedatum, Sortierschlüssel und schema.org datePublished.",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "order": {
+      "type": "integer",
+      "default": 0,
+      "description": "Optionales Pinnen / Sekundär-Sortierung.",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "cta_overline": {
+      "type": "string",
+      "description": "Etikett des unteren CTA-Bandes der Detailseite.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "cta_headline": {
+      "type": "string",
+      "description": "Überschrift des CTA-Bandes.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "cta_body": {
+      "type": "text",
+      "description": "Beschreibungstext des CTA-Bandes.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "hero_media_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"],
+      "description": "Foto im rechten Hero-Panel (page-hero__media) mit Farbübergang. Ersetzt beim Pflegen das statische Hero-Foto. Wird in die Media Library hochgeladen."
+    },
+    "hero_media_image_alt": {
+      "type": "string",
+      "description": "Alt-Text des Hero-Fotos (Screen-Reader, SEO — verbindlich, sobald ein Bild gepflegt wird).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "seo": {
+      "type": "component",
+      "component": "seo.seo-meta",
+      "repeatable": false,
+      "pluginOptions": { "i18n": { "localized": true } }
+    }
+  }
+}

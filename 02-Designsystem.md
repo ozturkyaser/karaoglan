@@ -1,3 +1,237 @@
+# ⭐ RELAUNCH 2026 — Boutique-Luxe (VERBINDLICHE Token-Quelle)
+
+> **Diese Sektion ist ab 2026-07-06 die maßgebliche Design-Direktion und ersetzt die
+> alten Navy-Tokens (`#15233B` + Spectral/Source Sans in Navy-Welt) aus dem Ur-Dokument
+> weiter unten.** Grundlage: Inhaber-Briefing `_uploads/mr98rwll-0-aenderungen.md`
+> (28 Abschnitte) + echte Logo-Dateien in `website/assets/img/logo/`. Der übrige Teil
+> des Dokuments (ab „Design-System — Website …") bleibt als Referenz für Struktur,
+> Komponenten-Logik, SEO und A11y erhalten — nur die **Farb- und Font-Tokens** werden
+> durch die Tabelle in §Token-Tabelle unten überschrieben.
+
+---
+
+## §0 Mood — Boutique-Luxe
+
+**Mood = Boutique-Luxe.** Souverän, ruhig, hochwertig: der Auftritt einer modernen
+Berliner Boutique-Kanzlei, die Kompetenz, Vertrauen und Diskretion in wenigen Sekunden
+ausstrahlt — nicht durch laute Effekte, sondern durch Weißraum, eine gedeckte
+Marken-Palette aus dem Logo (tiefes Waldgrün + Silber + Messing) und eine editorial
+gesetzte Serifen-Typografie. Passt zur Logo-Anmutung (silber-graue Wortmarke auf tiefem
+Waldgrün, quadratische Rahmen-Signet) und zur B2B-Zielgruppe (Unternehmer,
+Geschäftsführer, Gesellschafter, vermögende Privatpersonen).
+
+## §0a Stitch — §H-Override „Token-Quelle, kein Voll-Regenerieren"
+
+Stitch ist hier **nicht** die Screen-Generierungs-Pipeline, sondern nur die
+**Token-/Referenzquelle**. Begründung des Overrides: Es handelt sich um das **Refinement
+einer bereits vollständig gebauten Bestandssite** (statisches Frontend in `website/` +
+Strapi-Build via `scripts/build-from-strapi.mjs`, self-gehostete Fonts, ~30 fertige
+Seiten). Ein Neu-Generieren aller Screens würde die bestehende, funktionierende Struktur
+und CMS-Verdrahtung zerstören. Stitch liefert daher nur ein konsistentes Designsystem +
+optionale Hero-Referenz; die Umsetzung erfolgt durch Token-Änderungen an den bestehenden
+CSS-Dateien.
+
+- **Stitch-Projekt:** `projects/12930009020251716869` („Karaoglan — UI")
+- **Stitch-Designsystem:** `assets/457111123592500817` („Karaoglan Boutique-Luxe")
+- **Stitch-Fonts (Proxy!):** `SOURCE_SERIF_4` (Headline) + `SOURCE_SANS_3` (Body).
+  Stitchs Font-Enum kennt **kein Spectral** — SOURCE_SERIF_4 ist der nächste editorial
+  Serifen-Verwandte (gleiche Adobe-Superfamilie wie Source Sans). Im echten Frontend
+  bleibt **self-hosted Spectral + Source Sans 3** (siehe §Typografie).
+- **Home-Hero-Referenzscreen:** gefeuert (`GEMINI_3_FLASH`, DESKTOP), Client-Timeout wie
+  bei Stitch üblich → `status: PENDING_RETRY` in `.cockpit/stitch.json`. Nicht blockierend;
+  Server rendert i.d.R. trotzdem, HTML per Cockpit-Retry nachziehbar. Nicht launch-relevant.
+
+## §0b Device-Strategie — Primary DESKTOP
+
+**Primary = DESKTOP, Secondary = MOBILE** (für `home` + `kontakt`).
+Begründung: Zielgruppe sind Unternehmer, Geschäftsführer und Gesellschafter, die
+rechtlich-steuerliche Anbieter überwiegend am Desktop recherchieren und vergleichen (B2B,
+längere Lesetexte, Leistungs-/FAQ-Tiefe) — das Layout wird daher desktop-first als
+ruhiges Lese-/Vertrauens-Layout entworfen. Mobil bekommt eigene Behandlung
+(Hero kompakt, CTA + klickbare Telefonnummer/E-Mail sofort sichtbar, Nav reduziert) —
+nicht bloß „verkleinert", da laut Alt-Konzept mobiler Traffic real relevant bleibt.
+
+> Hinweis: Das Ur-Dokument nannte „Mobile-First 7:1". Für den Boutique-Luxe-Relaunch mit
+> B2B-Fokus gilt die neue Direktive **Desktop-primär, Mobile vollwertig** (Inhaber-Briefing
+> betont Unternehmer-Zielgruppe + Desktop-taugliche Leistungstiefe).
+
+## §0c Header-Fotos je Unterseite (NEU 2026-07-06 — generierte Assets)
+
+**Auftrag (Inhaber):** Jede Unterseite bekommt im Kopfbereich rechts ein thematisches
+Foto-Panel mit weichem Grün-Verlauf (analog zum Startseiten-Hero
+`hero-schreibtisch.jpg`). Es existierten nur zwei echte Fotos; die fehlenden acht Motive
+wurden per **Google Gemini „Nano Banana" (`gemini-2.5-flash-image`)** erzeugt und exakt auf
+den Markenlook getrimmt.
+
+**Markenlook (durchgängig getroffen):** warmer, seriöser Editorial-Look, tiefes
+Waldgrün + Messing/Gold + Creme, dunkles poliertes Walnussholz, gedämpftes natürliches
+Licht, ruhige Kanzlei-/Business-Stillleben **ohne erkennbare Gesichter**, keine
+Text-Overlays / Logos / Wasserzeichen. Komposition bewusst **rechts gewichtet**, die
+**linke Bildhälfte läuft dunkel-grün aus** — dort liegt im Layout der Grün-Verlauf drüber.
+
+**Technik:** Quelle 1024×1024, zentrisch auf 1,6:1 beschnitten (1024×640), dann exportiert
+als **Desktop 1200×750** und **Mobil 600×375** (JPEG, `sips`). Ablage: `website/assets/img/`.
+Rohdaten (1024²-PNG) liegen zur Nachbearbeitung in `mockup/assets/generated/gen-<motiv>.png`.
+
+| Datei (Desktop / Mobil) | Seite(n) | Motiv |
+|---|---|---|
+| `hero-recht.jpg` / `hero-recht-mobil.jpg` | Recht + Recht-Unterseiten | Bronzene Justitia mit Waage, Gesetzbücher, Messing-Bankerlampe |
+| `hero-steuern.jpg` / `hero-steuern-mobil.jpg` | Steuern + Unterseiten | Grüne Steuer-Ordner („TAX"), Taschenrechner, Dokumente, Füller |
+| `hero-steuerberatung.jpg` / `hero-steuerberatung-mobil.jpg` | Steuerberatung + Unterseiten | Aufgeschlagenes Zahlenwerk/Bilanz mit Balkendiagramm, Rechner, Brille |
+| `hero-karriere.jpg` / `hero-karriere-mobil.jpg` | Karriere + Karriere-Unterseiten | Helles, einladendes Kanzlei-Büro, Team-/Einzelarbeitsplatz, Tageslicht |
+| `hero-kontakt.jpg` / `hero-kontakt-mobil.jpg` | Kontakt | Ruhiger Besprechungstisch/Empfang, Ledersessel, Messing-Vase |
+| `hero-aktuelles.jpg` / `hero-aktuelles-mobil.jpg` | Aktuelles / News | Stapel Fach-/Wirtschaftszeitungen, dampfender Kaffee, Lesebrille |
+| `hero-tuerkisches-recht.jpg` / `hero-tuerkisches-recht-mobil.jpg` | Türkisches Recht | Zwei grüne Gesetzbände + Messing-Skulptur als „Brücke" zweier Rechtsordnungen (dezent, **kein Flaggen-Klischee**) |
+| `hero-legal.jpg` / `hero-legal-mobil.jpg` | Impressum + Datenschutz | Neutrales Dokument mit Paragraph-Anmutung, Füller, Messing-Briefbeschwerer |
+
+**Bestand (unverändert weiterverwendbar):** `hero-schreibtisch.jpg` (Startseite),
+`hero-kanzlei.jpg` (allgemein / Fallback).
+
+**Alt-Text-Empfehlung für den Entwickler:** rein dekorative Header hinter Verlauf/Headline
+`alt=""` + `aria-hidden`; soll das Foto inhaltlich zählen, je Motiv beschreiben
+(z. B. „Justitia-Figur und Gesetzbücher auf einem Anwalts-Schreibtisch").
+
+**Fallback-Regel:** Alle 8 Motive erfolgreich erzeugt — **kein Fallback nötig.** Sollte
+künftig eine Datei fehlen, ersatzweise `hero-kanzlei.jpg` einsetzen.
+
+**Fehlgeschlagene Generierungen:** keine (8/8 erzeugt, je Desktop + Mobil = 16 Dateien).
+
+## §Typografie — Entscheidung (Override: Spectral bleibt)
+
+`pickFontPair("omerkara","Boutique-Luxe")` bietet deterministisch: Playfair Display +
+Manrope · Lora + Inter Tight · EB Garamond + Manrope.
+
+**Entscheidung: §H-Override — Spectral als Boutique-Luxe-Editorial-Serif beibehalten**,
+Body bleibt **Source Sans 3**. Ein-Satz-Begründung: Spectral ist eine hochwertige,
+kontraststarke Editorial-Serife mit voller **latin-ext-/türkischer Glyphenabdeckung
+(Ğ für KARAOĞLAN)**, ist bereits **DSGVO-sicher self-gehostet** (woff2 in
+`website/assets/fonts/`, kein Google-CDN-Load) und liefert die geforderte Premium-Wirkung
+ohne Font-Neu-Integration und ohne DSGVO-Risiko — ein Wechsel auf Playfair brächte keinen
+Substanzgewinn, aber neue CDN-/Glyphen-Risiken.
+
+- **Display / Headlines:** `Spectral` (self-hosted 400/600; für Display ggf. 600/700).
+  Für Boutique-Luxe-Wirkung: Display-Größen großzügig, Zeilenhöhe eng (1.12–1.18),
+  Labels/Overlines in Spectral-Kapitälchen-Anmutung oder Source Sans mit weitem
+  `letter-spacing` (0.14em, uppercase) — greift die gesperrte Wortmarke „ANWALTSKANZLEI"
+  aus dem Logo auf (Signatur-Detail).
+- **Body:** `Source Sans 3` (self-hosted 400; 600 als woff2 ergänzen für Buttons/Bold).
+- **Woff2-Pflege:** kein Google-Fonts-CDN. Fehlende Schnitte (Spectral 700, Source Sans 600)
+  bei Bedarf als self-gehostete woff2 in `website/assets/fonts/` ergänzen (latin + latin-ext).
+
+## §Farbwelt & Token-Tabelle (VERBINDLICH — ersetzt die alten Navy-Tokens)
+
+Aus Logo-Pixeln extrahiert (PIL): Logo-Grün = `#02231C`, Wortmarken-Silber ≈ `#757575`.
+Alle Kontraste WCAG-geprüft (Skript, sRGB).
+
+### Marke
+
+| Token | Hex | Rolle | Kontrast-Beleg |
+|---|---|---|---|
+| `--color-primary` | `#123A2C` | tiefes Waldgrün (Hero-Band, Footer, Primär-Button, dunkle Sektionen) | Weiß darauf **12.6:1** (AAA) |
+| `--color-primary-dark` | `#02231C` | authentisches Logo-Grün (tiefster Ton, Overlays, Verläufe zu Schwarz) | Weiß darauf **16.67:1** (AAA) |
+| `--color-primary-light` | `#2E5245` | Hover/aufgehelltes Grün, Rahmen auf Dunkel | — |
+| `--color-graphite` | `#3A423F` | Silber/Graphit — Sekundärtext-Dunkel, sekundäre Flächen | Text auf Creme ~9:1 (AAA) |
+| `--color-silver` | `#B9C4BE` | Silber (Hairlines/Labels/Overlines **auf** Grün) | auf `#123A2C` **7.02:1** (AAA) |
+| `--color-accent` | `#A6772E` | **gedecktes Messing/Gold** — feine Akzente, Hairline-Divider, Icon-Striche, Signet-Detail | auf Creme 3.55:1 → nur Großelemente/Deko |
+| `--color-accent-bright` | `#C9A24B` | helleres Gold **auf** Grün (Gold-Text/Marken-Punkt auf Dunkel) | auf `#123A2C` **5.25:1** (AA) |
+| `--color-accent-dark` | `#8A5F22` | dunkles Gold für **Gold-als-Text auf Creme** (Links/Kicker) | auf Creme **5.02:1** (AA) |
+| `--color-accent-light` | `#E8DAB8` | weicher Gold-Tint (Badge-/Zitat-Hintergrund) | — |
+
+### Neutral
+
+| Token | Hex | Rolle | Kontrast-Beleg |
+|---|---|---|---|
+| `--color-bg` | `#F6F2E9` | **warmes Creme** (Seiten-Hintergrund, kein hartes Weiß) | — |
+| `--color-bg-card` | `#FFFFFF` | Karten/Formulare (sparsam, mit 1px Border statt Schatten) | — |
+| `--color-bg-alt` | `#EEE8DA` | alternierende Sektion / ruhiger Block | — |
+| `--color-border` | `#E0D9C9` | Standard-Hairline | — |
+| `--color-border-strong` | `#C6BCA6` | betonte Trennlinie | — |
+| `--color-text` | `#1C2621` | Haupttext (Near-Black mit Grünstich) | auf Creme **13.94:1** (AAA) |
+| `--color-text-muted` | `#55605B` | Sekundärtext | auf Creme **5.85:1** (AA) |
+| `--color-text-on-dark` | `#F1F0E9` | Text auf Waldgrün | auf `#123A2C` ~11:1 (AAA) |
+| `--color-text-on-dark-muted` | `#B9C4BE` | gedämpfter Text auf Grün | auf `#123A2C` **7.02:1** (AAA) |
+
+### §Anti-Monokultur — Akzent-Begründung (PFLICHT)
+
+**Akzent = gedecktes Messing/Gold `#A6772E`.** Begründung: Die Marke lebt aus dem Logo
+(silbrige Wortmarke auf tiefem Waldgrün); ein **warmes, gedämpftes Messing/Gold** ist der
+klassische Boutique-Kanzlei-Kontrast zum kühlen Waldgrün, signalisiert Wertigkeit und
+Diskretion (Metall/Stein/Papier-Materialwelt aus Briefing §2) und ist **explizit kein**
+verbotenes SaaS-Türkis / Tailwind-Indigo / Verlaufs-Gold. Gold wird **nie** als
+Button-Fläche mit weißer Schrift eingesetzt (Weiß auf `#A6772E` nur 3.96:1 → Fail),
+sondern als **feiner Akzent** (Hairline, Kicker in `accent-dark`, Marken-Punkt in
+`accent-bright` auf Grün, dünner Signet-Rahmen).
+
+### CTA-/Button-Regeln (aus Kontrast abgeleitet)
+
+- **Primär-CTA** („Anliegen vertraulich schildern"): Fläche `--color-primary #123A2C`,
+  Schrift Weiß (12.6:1 AAA). Hover → `#02231C`. Radius 4px, kein Verlauf, keine
+  billige Schatten-Kante — allenfalls 1px `accent`-Hairline als Detail.
+- **Sekundär-CTA** („Leistungen ansehen"): Outline in `primary`/`graphite` auf Creme,
+  Text `primary`. Hover → dezente Creme-Alt-Füllung.
+- **Gold** nur als Detail: Kicker-Text (`accent-dark` auf Creme), Divider, kleiner
+  Marken-Punkt/Signet-Akzent, Gold-Border auf dunklen Karten.
+
+## §Logo-Aufbereitung (erledigt + Vorgabe)
+
+Original-JPEGs (mit Hintergrund) in `website/assets/img/logo/`:
+`karaoglan-logo-dunkel-auf-hell(.|-breit).jpeg`, `karaoglan-logo-hell-auf-gruen(-breit|-quadrat).jpeg`.
+
+**Freigestellt + nach WebP konvertiert (per PIL Chroma-Key, transparenter Hintergrund) —
+bereits abgelegt in `website/assets/img/logo/`:**
+
+| Datei | Quelle | Einsatz |
+|---|---|---|
+| `logo-dunkel.webp` (990×349, transparent) | dunkel-auf-hell-breit | **Header auf Creme** — dunkle Wortmarke, sauber/crisp, produktionsreif |
+| `logo-hell.webp` (1259×410, transparent) | hell-auf-gruen-breit | **Footer / dunkle Sektionen** — silber-helle Wortmarke auf Waldgrün |
+| `logo-mark.webp` (328×141, transparent) | hell-auf-gruen-quadrat | Signet/kompakt (Favicon-Basis, App-Icon, Mobile-Header) |
+
+- **Header (auf `--color-bg` Creme):** `logo-dunkel.webp`. Höhe ~40–48px, links, sauber
+  skaliert (Briefing §3). Sticky Header.
+- **Footer (auf `--color-primary` Grün):** `logo-hell.webp`.
+- **Vorgabe/Feinschliff für Umsetzung:** `logo-hell.webp` hat durch JPEG-Artefakte einen
+  minimalen Kanten-Saum (auf Grün kaum sichtbar). Für höchste Boutique-Wirkung sollte —
+  falls der Inhaber eine Vektor-/PNG-Fassung liefert — eine kantenreine Fassung
+  nachgezogen werden. `logo-dunkel.webp` ist bereits kantenrein. Favicon: aus
+  `logo-mark.webp` bzw. Signet-Rahmen (Grün-Kachel `#123A2C` + silberner Rahmen) ableiten.
+- **Nie** die JPEGs mit fremdfarbigem Hintergrund direkt einbetten (Kasten-Effekt).
+
+## §Portrait Ömer Karaoglan — Hinweis (KEIN Stockfoto)
+
+Ein **echtes Portrait liegt NICHT vor**. Das hochgeladene Handschlag-/Justitia-Motiv
+(`_uploads/…`) ist ein **Stockbild und wird vom Briefing (§2 Bildsprache) ausdrücklich
+abgelehnt**. Der Profil-Block (Startseite + Kanzlei-Seite) bekommt daher einen **sauberen,
+markenkonformen Portrait-Platzhalter**, bis der Inhaber ein echtes Foto liefert:
+
+- Platzhalter = ruhiges Rechteck/Porträt-Ratio (4:5) in `--color-bg-alt`/Grün mit
+  silbernem Signet-Rahmen (Marken-Detail), zentriert dezente Initialen „ÖK" in Spectral
+  oder kleines Signet — **keine** Silhouette-Grafik, **kein** Stock-Anwaltsfoto,
+  **keine** KI-erfundene Person.
+- Platzhaltertext dezent darunter: „Portrait folgt." **entfällt sichtbar** — stattdessen
+  neutraler Rahmen ohne Beschriftung (Briefing §1 verlangt Entfernen von „ÖK Portrait folgt").
+- Sobald echtes Foto vorhanden: als optimiertes WebP (Porträt 4:5, ruhiger Zuschnitt,
+  Materialstimmung) in `website/assets/img/` ersetzen.
+
+## §Was sich gegenüber dem Bestand ändert (Vorher → Nachher)
+
+| Bereich | Vorher (Bestand) | Nachher (Boutique-Luxe) |
+|---|---|---|
+| Primärfarbe | Navy `#15233B` | tiefes Waldgrün `#123A2C` (aus echtem Logo) |
+| theme-color | `#15233B` | `#123A2C` |
+| Hintergrund | `#FAF8F4` (fast weiß) | wärmeres Creme `#F6F2E9` |
+| Akzent | Bronze `#A6772E` | bleibt Messing `#A6772E` — jetzt streng als Detail, mit `accent-dark`/`accent-bright` für AA-Text |
+| Logo | (keins / Wortmarke entworfen) | echtes freigestelltes Logo `logo-dunkel/hell.webp` |
+| Fonts | Spectral + Source Sans (Navy-Welt) | **unverändert** self-hosted, in neue Grün-/Creme-Welt gesetzt |
+| Portrait | Stock/Platzhalter „folgt" | markenkonformer Rahmen-Platzhalter, kein Stock |
+
+**Umsetzungs-Hinweis für `projekt-entwickler`:** In `website/assets/css/tokens.css` die
+`--color-primary*`, `--color-bg*`, `--color-text*`, Silber/Graphit- und Akzent-Tokens auf
+die obige Tabelle setzen; `theme-color`-Meta auf `#123A2C`; Logo-Pfade in Header/Footer
+auf die neuen WebPs; Portrait-Block auf Rahmen-Platzhalter. Struktur-/Komponenten-Vorgaben
+(Hero-Reihenfolge, Vertrauensleiste, Leistungs-Karten, Arbeitsweise, FAQ, Kontaktseite,
+Footer, SEO-Titles/Descriptions, interne Links) siehe Briefing `_uploads/mr98rwll-0-aenderungen.md`.
+
+---
 # Design-System — Website Rechts- und Steuerkanzlei Karaoglan
 
 **Kunde:** omerkara (Rechtsanwalt Ömer Karaoglan)
@@ -397,11 +631,44 @@ Startseite-Hero, zweispaltig (Desktop 7/5):
   `radius-lg`, leicht überlappend mit einer Marineblau-Hintergrundform, dezente
   Bronze-Akzentkante. Solange kein Foto vorliegt: gedeckte Platzhalter-Grafik
   (siehe 7.3).
+
+**Umsetzung (Stand 06.07.2026 — Foto-Hero live gestellt gem. Referenz-Mockup):**
+Die frühere abstrakte Marken-Plakette (`.brand-plate`) im Hero ist ersetzt durch ein
+echtes, vom Inhaber geliefertes Kanzlei-Foto (`assets/img/hero-kanzlei.jpg`, plus
+`…-mobil.jpg` als `srcset`-Variante) — Beratungsszene mit Handschlag, Justitia,
+Gesellschaftsvertrag und Steuer-Ordnern, die Recht **und** Steuern zugleich zeigt.
+Klassen: `.home-hero__media` (vollhohes Foto-Panel, `object-position: center 40%`,
+Grün/Gold-Schleier via `::after`, damit das Bild ins Marken-Band greift) mit
+`.home-hero__media-tag` „Recht + Steuern" unten links. Grid = `1.1fr 0.9fr`,
+`align-items: stretch`; auf < 960 px stapelt das Foto als 16:10-Fenster unter Text +
+CTAs (text-first). Kein Auto-Slider — bewusst eine ruhige, statische Hero.
 - Hintergrund der Sektion Off-White; optional sehr dezente Marineblau-Eckfläche.
+
+**AKTUALISIERUNG (06.07.2026 — Referenz-Screenshot `_uploads/mr9gxrs7-…19.02.37.png`,
+Inhaber „so genau wie im Bild"):** Der Hero ist nun ein **nahtloses** Grün-Band, das
+rechts fließend ins Foto übergeht (Foto bündig bis zur rechten Bildschirmkante,
+`.home-hero__media` mit `width: calc(100% + gutter + max(0,(100vw−1280)/2))` nur ≥960px,
+linker Grün-Verlauf blendet ins Text-Panel — **kein** Karten-Rahmen/Schatten, **kein**
+`media-tag`-Badge). Neues Foto `hero-schreibtisch.jpg`/`-mobil.jpg` (Schreibtisch, Lampe,
+Buch „Recht·Steuern·Strategie", Skyline). Overline ersetzt durch goldene Trennlinie
+`.home-hero__rule`; Fließtext auf Referenz-Wortlaut gekürzt; Meta-Zeile entfernt. Grid
+jetzt `1.02fr 0.98fr` + `.home-hero__grid > *{min-width:0}` (Overflow-Guard). **Header**
+trägt jetzt site-weit das Marken-Waldgrün (helles Logo `logo-hell.webp` nur im Header,
+Mobile-Menü bleibt dunkel; Navigation hell, Hover Gold) und einen **Gold-CTA**
+`.btn--gold` (goldene Fläche, dunkelgrüne Versal-Schrift, Sperrung — nie Weiß-auf-Gold).
+Verifiziert per CDP-Emulation (1440/768/390 px, kein Overflow).
 
 **Unterseiten-Hero** (kompakt): Marineblau-Band, Höhe ~220px Desktop / ~160px mobil.
 Enthält Breadcrumb (hell) + `h1` + optional ein Satz Subline. Kein Bild nötig — hält
 die Detailseiten ruhig und schnell.
+
+**Fix 2026-07-10 (Leerraum oben):** Der `.page-hero` setzte den Textblock per
+`align-self:center` in einer Zeile, deren Höhe das rechte Foto (`min-height` bis 340px)
+diktierte — dadurch „schwebte" der Inhalt nach unten und zwischen Menüleiste und
+Überschrift blieb ein leeres Grün-Band. Behoben: Textblock jetzt `align-self:start`
+(Inhalt sitzt direkt unter dem Menü), Hero-`padding-block` auf `space-lg`/`space-xl`
+(oben knapper) reduziert und Foto-`min-height` auf `clamp(200px,21vw,300px)` gedämpft.
+Foto und Text starten nun auf derselben Oberkante; verifiziert per CDP (1440/390 px).
 
 ### 5.6 Akkordeon / strukturierte Listen
 
@@ -1059,6 +1326,29 @@ Breakpoints: `mobile < 600px` · `tablet 600–959px` · `laptop 960–1279px` �
 
 ## 12. Änderungshistorie
 
+- **2026-07-06 (Design-QA Mobile/Tablet, projekt-designer):** Vollständige Layout-QA
+  aller 31 Seiten bei 390 / 768 / 1280 px mit **echter Device-Emulation** (Chrome
+  DevTools Protocol, `Emulation.setDeviceMetricsOverride`), nicht mit dem
+  `--screenshot`-Modus. **Wichtige Klarstellung:** Der zuvor gemeldete „kritische
+  seitenweite Mobile-Overflow bei 390 px" war ein **Tooling-Artefakt** — der
+  `--headless`-Screenshot klemmt die Layout-Viewport-Breite auf min. ~500 px, layoutet
+  also bei 500 px und schneidet den 390-px-Canvas rechts ab. Objektiv gilt auf allen
+  Seiten `scrollWidth == clientWidth` → **kein echter Horizontal-Overflow**. Zwei echte
+  Befunde wurden behoben:
+  1. **Hero-Reihenfolge Mobile (Befund #2):** Die dekorative, `aria-hidden`
+     4:5-Marken-Plakette stand über der H1 (`order:-1`) und schob die Überschrift unter
+     den Fold. `order:-1` entfernt (H1 führt jetzt auch gestapelt zuerst); auf Mobile
+     (`≤599px`) ist die reine Deko-Plakette ausgeblendet (`display:none`) — Hero trägt
+     sich über Eyebrow → H1 → Lead → CTAs → Meta. `pages.css` (`.home-hero__mark`).
+  2. **Karriere-Grid 768 px (echter 3-px-Überstand):** `.jobs-grid` (2 Spalten) hatte
+     kein `min-width:0` auf den Grid-Kindern; der lange Stellentitel
+     „Rechtsanwaltsfachangestellte/r" erzwang eine Spur breiter als der Container.
+     `.jobs-grid > * { min-width: 0 }` ergänzt (`pages.css`). Zusätzlich präventiv
+     `.grid > * { min-width: 0 }` global (`base.css`), damit lange, umbrucharme Wörter
+     künftig in keinem Grid überlaufen. Verifiziert: `scrollWidth == clientWidth` @768.
+  Desktop-Layout und Markensystem (Waldgrün/Gold/Creme, Spectral/Source Sans 3)
+  unverändert — kein neues Farb-/Font-System eingeführt.
+
 - **2026-05-17 (Erstfassung):** vollständiges Design-System auf Basis `01-Konzept.md`.
 - **2026-05-17 (Audit-Klärung D-1 / R-1 / A-2):** Abschnitt 5.12 vollständig
   überarbeitet — Consent-Banner als eigenständig spezifiziertes Konzept. Verbindlich
@@ -1075,3 +1365,131 @@ Breakpoints: `mobile < 600px` · `tablet 600–959px` · `laptop 960–1279px` �
 *Nächster Schritt: Phase 03 — `projekt-entwickler` arbeitet das Audit-Backlog Runde 1
 auf Basis dieses aktualisierten Design-Systems ab (R-1 und der Consent-Anteil von
 D-1 sind damit eindeutig spezifiziert).*
+
+---
+
+## 7.4 Content-Bilder (Text-neben-Bild-Sektionen) — Relaunch 2026-07-06
+
+Bis dato trug jede Seite **nur** ein Hero-Bild; die Inhaltsabschnitte darunter waren
+reine Text-/Icon-Wände. Zur visuellen Auflockerung wurde ein wiederverwendbares
+**Content-Bild-Muster** eingeführt und in die textlastigsten Sektionen der Hauptseiten
+eingesetzt. Desktop-Look und Markensystem (Waldgrün/Gold/Creme, Spectral/Source Sans 3)
+bleiben unverändert.
+
+### Stil (identisch zur Hero-Bildwelt §7.1)
+Ruhige **Still-Life-Motive ohne Menschen/Gesichter**, warmes Tageslicht, geringe
+Schärfentiefe, Palette Waldgrün / Messinggold / Creme / warmes Holz. **Kein Text,
+kein Logo, keine Flaggen** im Bild. Generiert mit Google Gemini „Nano Banana"
+(`gemini-2.5-flash-image`) über `scripts/gen-content-images.mjs` (Prompts + Motiv-
+Liste dort gepflegt), danach per `sips` mittig auf **4:3** zugeschnitten und als JPEG
+in zwei Größen abgelegt.
+
+### Namensschema
+`content-<thema>.jpg` (Desktop, 800×600) und `content-<thema>-mobil.jpg` (560×420),
+in `website/assets/img/`. Einbindung immer mit `srcset`/`sizes`, `width`/`height`
+(gegen Layout-Shift), `loading="lazy"`, `decoding="async"` und beschreibendem `alt`.
+
+| Datei (Desktop / Mobil) | Eingesetzt auf (Sektion) | Motiv |
+|---|---|---|
+| `content-kanzlei-buecher` | index (Die Kanzlei) | Grün/bordeaux Gesetzbücher, Lesebrille, Messing-Bankerlampe |
+| `content-beratung-vertrag` | index (Beratungsansatz) | Bronzene Justitia-Waage im Gleichgewicht + Messing-Füller auf grüner Lederunterlage |
+| `content-recht-akte` | recht (Recht & Steuern aus einer Hand) | Dunkelgrüne Ledergesetzbände, hölzerner Richterhammer, Messing-Kompass |
+| `content-steuern-belege` | steuern (Steuerstreit & Verfahren) | Cremefarbene Belege, grüner Aktenordner, Messing-Rechner |
+| `content-steuerberatung-bilanz` | steuerberatung (Laufende Betreuung) | Aufgeschlagenes Kontobuch, Füller, dunkelgrüne Espressotasse, Morgenlicht |
+| `content-kanzlei-werte` | kanzlei (Willkommen) | Grüne Ledermappe mit Messing-Ecken, Stiftehalter, Vase mit Zweig |
+| `content-karriere-arbeitsplatz` | karriere (Arbeiten bei uns) | Einladender, menschenleerer Kanzlei-Arbeitsplatz, Messing-Lampe, Grünpflanze |
+
+### Muster / Komponente (`components.css` §24)
+Basis ist die bestehende `.split`-Sektion (§18, 7fr/5fr, `--reverse`-Variante, stapelt
+1-spaltig ab 959 px, **Text zuerst** auf Mobil). Neu:
+
+- `figure.split__media.content-figure` → Bild-Spalte
+- `.content-figure__frame` → gerundeter Rahmen (`--radius-lg`), Schatten (`--shadow-md`),
+  dezenter Bronze-Innenrand `rgba(166,119,46,.4)` (analog Hero-Media)
+- `.content-figure img` → `aspect-ratio: 4/3`, `object-fit: cover`
+- `.content-figure--accent` → optionaler versetzter Waldgrün-Grund (Tiefe wie Hero),
+  auf Mobil ausgeblendet (kein Overflow)
+- `.content-figure__caption` → optionale Bildunterschrift mit Bronze-Kantenlinie
+
+**Rhythmus:** Bildseite wechselt sektionsweise (`.split` ↔ `.split--reverse`), damit
+Text und Bild sich abwechseln statt monotoner Wände. Neue Split-Sektionen liegen auf
+den Leistungsseiten als `section--alt` (Creme) zwischen Karten-Grid und CTA-Band.
+
+**Verifiziert:** Desktop (1280) + Mobil (390) je Seite; `scrollWidth == clientWidth`
+(kein Overflow — die vom Scan gemeldeten `mobile-nav`-Treffer sind die per
+`translateX(100%)` ausgeblendete Off-Canvas-Navigation, kein sichtbarer Überlauf).
+
+### Werkzeug
+`scripts/gen-content-images.mjs` — liest `geminiApiKey` aus `~/Marketing/.config.json`,
+generiert je Motiv Desktop+Mobil, cached die Roh-PNGs in `.tmp-content-img/`
+(Reprozessieren ohne neuen API-Call; `--regen` erzwingt Neu-Generierung).
+`scripts/insert-content-images.py` — fügt die Splits anker-basiert und idempotent
+(Assertion: Anker genau 1×) in die HTML-Seiten ein.
+
+---
+
+## CMS-Verdrahtung: Foto-Hero + content-figure (06.07.2026)
+
+Damit das 2026-07-Design (rechtes Hero-Foto-Panel + `content-figure`-Bildblöcke)
+im Strapi-Admin pflegbar ist, wurden Content-Types und Build angeglichen:
+
+- **Neue Component `blocks.content-figure`** (`cms/src/components/blocks/content-figure.json`):
+  `heading` (string), `body` (richtext), `image` (media) + `image_alt` (string),
+  `caption` (string), `layout` (enum `image-right`/`image-left`).
+- **Neue Felder je Seiten-Content-Type**:
+  - `hero_media_image` (media, single) + `hero_media_image_alt` (string, i18n) für das
+    rechte Hero-Foto-Panel (`.page-hero__media`) — service-area, service-detail,
+    kanzlei-page, karriere-page, kontakt-page, job-posting, links-page, news-article,
+    custom-page. Startseite/TR nutzen das bestehende `hero_image`.
+  - `content_figures` (repeatable `blocks.content-figure`, i18n) — home-page, service-area,
+    kanzlei-page, karriere-page.
+- **Build (`scripts/build-from-strapi.mjs`)** injiziert diese Felder positionsgenau in
+  die bestehenden `.page-hero__media`/`.content-figure`-Strukturen. Ohne gepflegtes Bild
+  bleibt das statische Foto (inkl. `srcset`) stehen (Fallback). Ein gepflegtes CMS-Bild
+  ersetzt `src` und entfernt das statische `srcset`/`sizes`. Eine gepflegte `caption`
+  wird als `figcaption.content-figure__caption` additiv ergänzt (Style bereits vorhanden).
+- Text neben dem Bild (`heading`/`body`) bleibt bewusst bei den bestehenden Seiten-
+  Textfeldern (`.split__body`) — die Component-Textfelder sind für künftige eigenständige
+  Bildblöcke reserviert. Verifiziert: `diff-html.mjs` = 30 OK · 0 DIFF (keine Regression).
+
+## Kontakt-/Terminanfragen: Backend-Anbindung + SMTP (09.07.2026)
+
+Die beiden Formulare auf `kontakt.html` (Tab „Kontakt" + Tab „Terminanfrage") sind an das
+Strapi-Backend angebunden. Kein Layout-/Style-Eingriff — es kamen nur eine Fehler-Box und
+Datenattribute hinzu; das visuelle Erscheinungsbild bleibt unverändert.
+
+- **Fehlerzustand:** je Formular ein `.notice.notice--error [data-form-error]`-Kasten
+  (standardmäßig `hidden`, `role="alert"`), analog zur bestehenden `.notice--success`-Box.
+  Erscheint nur, wenn der Serverversand fehlschlägt — mit Telefon/E-Mail als Ausweichweg.
+  Nutzt die bereits definierten Fehler-Tokens (`--color-error*`), also design-konform.
+- **Datenmodell (Strapi):** Collection `anfrage` („Anfragen (Kontakt & Termin)") sammelt
+  alle Eingänge im Admin (Status neu/in Bearbeitung/erledigt, gelesen-Flag). Single-Type
+  `smtp-einstellung` macht den E-Mail-Versand im Admin konfigurierbar (Host, Zugangsdaten,
+  Absender, Admin-Empfänger, Betreffzeilen, Kundenbestätigungs-Text). Passwort ist als
+  `private` markiert und wird nie über die API ausgeliefert.
+- **Versandlogik:** POST an `{cms-api-base}/api/anfragen`. Bei aktivem SMTP erhält der
+  Admin eine Benachrichtigung (Reply-To = Kunde) und der Kunde optional eine Bestätigung
+  (Reply-To = Kanzlei-Adresse). Datenschutz-Einwilligung ist Pflicht; Honeypot als Spamschutz.
+- **Details:** siehe `03-Backlog.md` → „Terminanfrage / Kontaktformular → Backend + SMTP".
+
+## Frei editierbare Block-Zone auf ALLEN Seiten — BUHA-Parität (2026-07-10, projekt-backend)
+- **Was:** Jede kuratierte Bestandsseite besitzt jetzt zusätzlich das Feld `blocks`
+  (Strapi Dynamic Zone) — mit exakt denselben sechs Bausteinen wie „Eigene Seite"
+  (custom-page): `blocks.rich-text`, `blocks.card-grid`, `blocks.table-block`,
+  `blocks.accordion-group`, `blocks.cta-band`, `blocks.feature-list`. Damit kann
+  der KI-Co-Autor (und der Admin von Hand) **jede Seite komplett erweitern** und ganze
+  Abschnitte hinzufügen — nicht mehr nur an festen, verankerten Feldern editieren.
+- **Betroffene Content-Types:** `home-page`, `kanzlei-page`, `kontakt-page`,
+  `karriere-page`, `links-page`, `service-detail`, `service-area`, `tr-landing-page`,
+  `legal-impressum`, `legal-datenschutz`, `job-posting`. (`custom-page` und
+  `news-article` hatten Blöcke bereits.)
+- **Wo erscheinen die Blöcke:** Als eigener Abschnitt am Ende des Hauptinhalts, direkt
+  **vor dem Abschluss-CTA-Band** (`main > section.cta-band`). Gerendert im identischen
+  Kanzlei-Design über denselben Baustein-Renderer (`renderCustomBlock`) wie eigene Seiten
+  — die kuratierten Felder (hero_*, intro_*, profile_*, cta_* …) bleiben unberührt.
+- **Leere `blocks` = kein zusätzliches Markup** (der Build ist bei leerem Feld ein No-op,
+  die Bestandsseiten bleiben byte-identisch zum Fallback).
+- **Technik:** neues Attribut je Schema (i18n `localized:true`), Build-Helfer
+  `appendExtraBlocks()` + `attachBlocks()` in `scripts/build-from-strapi.mjs`
+  (Deep-Populate `populate[blocks][populate]=*`); KI-System-Prompt in
+  `cms/src/plugins/ai-rewrite/server/companion-prompt.js` erklärt die neue Zone.

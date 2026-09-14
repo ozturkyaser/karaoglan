@@ -1,0 +1,47 @@
+{
+  "kind": "collectionType",
+  "collectionName": "related_ctas",
+  "info": {
+    "singularName": "related-cta",
+    "pluralName": "related-ctas",
+    "displayName": "Platzierter Verweis",
+    "description": "Platzierter Hinweis-Button auf EINER bestimmten Bestandsseite, der auf eine andere (oft per Co-Autor neu angelegte) Seite verlinkt. So lässt sich z. B. auf der Startseite ein Button „Unsere Errungenschaften“ einblenden. Wird beim Build dezent vor dem Abschluss-Band der Zielseite eingefügt."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": { "localized": true }
+  },
+  "attributes": {
+    "host_slug": {
+      "type": "string",
+      "required": true,
+      "description": "Bestandsseite, AUF DER der Button erscheinen soll — Dateiname ohne .html (z. B. „index“ für die Startseite, „kanzlei“, „recht-arbeitsrecht“).",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "target_slug": {
+      "type": "string",
+      "required": true,
+      "description": "Ziel-Seite, auf die der Button verlinkt — Slug ohne .html (in der Regel eine eigene Seite / custom-page, z. B. „errungenschaften“).",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "button_text": {
+      "type": "string",
+      "required": true,
+      "description": "Beschriftung des Buttons (z. B. „Unsere Errungenschaften ansehen“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "headline": {
+      "type": "string",
+      "description": "Optionale kurze Überschrift über dem Button (z. B. „Übrigens“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "order": {
+      "type": "integer",
+      "default": 0,
+      "description": "Sortierreihenfolge, falls mehrere Verweise auf derselben Bestandsseite liegen.",
+      "pluginOptions": { "i18n": { "localized": false } }
+    }
+  }
+}

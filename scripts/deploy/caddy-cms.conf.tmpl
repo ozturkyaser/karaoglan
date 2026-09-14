@@ -1,0 +1,23 @@
+# =============================================================================
+# /etc/caddy/sites/omerkara-cms.caddy
+# =============================================================================
+# Wird von companions.sh dynamisch geschrieben (Host-Name wird dort eingesetzt).
+# Reverse-Proxy für die Strapi-Subdomain. HTTPS-Zertifikat (Let's Encrypt) holt
+# Caddy automatisch — DNS-A-Record für `cms.<frontend-host>` muss vor dem Reload
+# auf die Droplet-IP zeigen.
+# =============================================================================
+
+cms.omer.ventureyoungs.de {
+  encode gzip
+  reverse_proxy 127.0.0.1:9015 {
+    header_up X-Forwarded-Proto {scheme}
+    header_up X-Forwarded-Host  {host}
+    # WebSocket-Upgrade für Strapi-Admin Live-Reload
+    header_up Connection {>Connection}
+    header_up Upgrade {>Upgrade}
+  }
+  log {
+    output file /var/log/caddy/omerkara-cms.log
+    format console
+  }
+}

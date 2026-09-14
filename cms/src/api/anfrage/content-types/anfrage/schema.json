@@ -1,0 +1,102 @@
+{
+  "kind": "collectionType",
+  "collectionName": "anfragen",
+  "info": {
+    "singularName": "anfrage",
+    "pluralName": "anfragen",
+    "displayName": "Anfragen (Kontakt & Termin)",
+    "description": "Über das Website-Kontakt- bzw. Terminformular eingegangene Anfragen. Interne Daten — NICHT öffentlich lesbar, nur im Admin und für authentifizierte Rollen sichtbar. Öffentlich ist ausschließlich das Anlegen (POST /api/anfragen)."
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {
+    "i18n": { "localized": false }
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true,
+      "description": "Name der anfragenden Person."
+    },
+    "email": {
+      "type": "email",
+      "required": true,
+      "description": "E-Mail-Adresse für die Antwort / Bestätigung."
+    },
+    "art": {
+      "type": "enumeration",
+      "enum": ["kontakt", "termin", "bewerbung"],
+      "required": true,
+      "default": "kontakt",
+      "description": "Art der Anfrage: allgemeiner Kontakt, Terminanfrage oder Bewerbung (Karriereseiten)."
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": ["neu", "in_bearbeitung", "erledigt"],
+      "default": "neu",
+      "description": "Bearbeitungsstatus (intern)."
+    },
+    "eingegangen_am": {
+      "type": "datetime",
+      "description": "Zeitpunkt des Eingangs (serverseitig gesetzt)."
+    },
+    "telefon": {
+      "type": "string",
+      "description": "Optionale Telefonnummer."
+    },
+    "anliegen": {
+      "type": "string",
+      "description": "Gewähltes Rechtsgebiet / Anliegen (Auswahlfeld des Formulars)."
+    },
+    "nachricht": {
+      "type": "text",
+      "required": true,
+      "description": "Freitext-Nachricht der anfragenden Person."
+    },
+    "kontaktweg": {
+      "type": "string",
+      "description": "Bevorzugter Kontaktweg (E-Mail / Telefon)."
+    },
+    "rueckruf": {
+      "type": "boolean",
+      "default": false,
+      "description": "Rückruf erwünscht (Terminanfrage)."
+    },
+    "wunschtermin1_datum": {
+      "type": "date",
+      "description": "Wunschtermin 1 – Datum."
+    },
+    "wunschtermin1_zeit": {
+      "type": "string",
+      "description": "Wunschtermin 1 – Tageszeit (Vormittag / Nachmittag)."
+    },
+    "wunschtermin2_datum": {
+      "type": "date",
+      "description": "Wunschtermin 2 – Datum."
+    },
+    "wunschtermin2_zeit": {
+      "type": "string",
+      "description": "Wunschtermin 2 – Tageszeit (Vormittag / Nachmittag)."
+    },
+    "gelesen": {
+      "type": "boolean",
+      "default": false,
+      "description": "Intern: Anfrage gelesen ja/nein."
+    },
+    "quelle": {
+      "type": "string",
+      "description": "Herkunft / Seite, von der die Anfrage stammt (z. B. kontakt.html)."
+    },
+    "stelle": {
+      "type": "string",
+      "description": "Nur bei Bewerbungen: Stelle, auf die sich die Bewerbung bezieht (Bezugsstelle des Karriere-Formulars)."
+    },
+    "anhaenge": {
+      "type": "component",
+      "repeatable": true,
+      "component": "anfrage.anhang",
+      "description": "Vom Formular hochgeladene Dateien (Mandatsunterlagen bzw. Bewerbungsunterlagen). Hier stehen nur die Metadaten — die Dateien selbst liegen in der privaten Ablage cms/.private-uploads/anfragen/ und sind ausschließlich über die Aktion „Anhänge (vertraulich)“ im Edit-View herunterladbar."
+    }
+  }
+}

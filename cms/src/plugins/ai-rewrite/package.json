@@ -1,0 +1,39 @@
+{
+  "name": "strapi-plugin-ai-rewrite",
+  "version": "0.4.0",
+  "description": "Strapi-Admin-Plugin: 'Mit KI umformulieren'-Aktion im Edit-View, Settings-Seite für den Google-API-Key + KI-Co-Autor-Widget auf der Homepage (agentischer Chat, der Inhalte und — im Develop-Modus — die Struktur bearbeitet). Google Gemini.",
+  "type": "commonjs",
+  "strapi": {
+    "name": "ai-rewrite",
+    "displayName": "KI umformulieren",
+    "description": "KI-Vorschlag für Felder einer Kanzlei-Seite (Google Gemini, via cms-ai).",
+    "kind": "plugin"
+  },
+  "exports": {
+    "./package.json": "./package.json",
+    "./strapi-admin": {
+      "source": "./admin/src/index.js",
+      "import": "./admin/src/index.js",
+      "require": "./admin/src/index.js",
+      "default": "./admin/src/index.js"
+    },
+    "./strapi-server": {
+      "source": "./strapi-server.js",
+      "import": "./strapi-server.js",
+      "require": "./strapi-server.js",
+      "default": "./strapi-server.js"
+    }
+  },
+  "scripts": {
+    "build": "echo 'Admin-Bundle wird durch Strapi gebaut.'"
+  },
+  "dependencies": {},
+  "peerDependencies": {
+    "@strapi/strapi": "^5.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-intl": "^6.0.0"
+  },
+  "keywords": ["strapi", "plugin", "ai", "google", "gemini"],
+  "license": "UNLICENSED"
+}

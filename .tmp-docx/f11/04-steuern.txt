@@ -1,0 +1,20 @@
+[berschrift1] 4. Steuern | Übersicht (steuern.html)
+SEO-Title: Steuerrecht Berlin | Einspruch, Betriebsprüfung, Finanzgericht | Kanzlei Karaoglan
+Meta-Description: Steuerrecht in Berlin: Einspruch gegen Steuerbescheide, Betriebsprüfung, Klage vor dem Finanzgericht, Erbschaft- und Schenkungsteuer und Steuerstrafrecht. Anwaltliche Vertretung.
+H1  Steuerrecht  <<COLOR>>
+Subline: Wenn es mit dem Finanzamt ernst wird.
+H2  Steuerrecht  <<COLOR>>
+Wir vertreten Sie gegenüber Finanzamt und Finanzgericht. Als Rechtsanwälte sind wir nach § 3 Nr. 1 StBerG zur unbeschränkten Hilfeleistung in Steuersachen befugt. Das umfasst die Beratung ebenso wie die vollständige Vertretung im Verfahren.
+Rechnet das Finanzamt anders als Sie, prüfen wir den Bescheid rechtlich, führen das Einspruchsverfahren und klagen bei Bedarf vor dem Finanzgericht. Droht ein Steuerstrafverfahren, verteidigen wir Sie auch dort.
+Karte | Allgemeines Steuerrecht
+Einkommen-, Körperschaft-, Gewerbe- und Umsatzsteuer. Beratung und Gestaltung für Unternehmen und Privatpersonen.
+Karte | Steuerverfahren und Steuerstreit
+Einspruch, Aussetzung der Vollziehung, Betriebsprüfung, Haftungsbescheid und Klage vor dem Finanzgericht.
+Karte | Erbschaft- und Schenkungsteuer
+Übertragung von Vermögen und Unternehmen. Erbfälle mit Auslandsbezug, insbesondere zur Türkei.
+Karte | Steuerstrafrecht
+Selbstanzeige, Verteidigung beim Vorwurf der Steuerhinterziehung, Durchsuchung.
+Textlink: Laufende Buchhaltung und Steuererklärungen → steuerberatung.html
+CTA
+H2  Steuerbescheid erhalten, Prüfung angekündigt?  <<COLOR>>
+Schicken Sie uns den Bescheid oder die Prüfungsanordnung. Wir prüfen zuerst die Frist.

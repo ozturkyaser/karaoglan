@@ -70,9 +70,39 @@
 }
 .site-header.is-stuck .logo__name { font-size: 1.3125rem; }
 
+/* --- Berufsträger-Subline am Logo (BGH, Urt. v. 19.04.2001 – I ZR 46/99):
+       Der Zusatz "Anwalts- und Steuerkanzlei" ist nur zulässig, wenn die
+       Berufsbezeichnungen der Berufsträger unmittelbar mitlaufen.
+       Darf deshalb nicht ausgeblendet werden. -------------------------- */
+.logo__sub--traeger {
+  font-size: 0.5rem;
+  letter-spacing: 0.08em;
+  margin-top: 4px;
+  white-space: nowrap;
+  color: var(--color-text-muted);
+}
+.logo--light .logo__sub--traeger { color: var(--color-text-on-dark-muted); }
+@media (min-width: 480px) {
+  .logo__sub--traeger { font-size: 0.5625rem; letter-spacing: 0.1em; }
+}
+@media (min-width: 1024px) {
+  .logo__sub--traeger { font-size: 0.625rem; letter-spacing: 0.12em; }
+}
+
 /* heller Logo-Stil im Footer / auf Dunkel */
 .logo--light .logo__name { color: var(--color-text-on-dark); }
 .logo--light .logo__sub  { color: var(--color-text-on-dark-muted); }
+
+/* --- Bild-Logo (echtes freigestelltes Logo, RELAUNCH 2026) --- */
+.logo__img {
+  display: block;
+  height: 44px;
+  width: auto;
+  transition: height var(--transition);
+}
+.site-header.is-stuck .logo__img { height: 38px; }
+.mobile-nav__top .logo__img { height: 40px; }
+.logo--light .logo__img { height: 52px; }
 
 /* --- Hauptnavigation (Desktop) --- */
 .main-nav { display: none; }
@@ -123,7 +153,13 @@
 .main-nav__trigger {
   background: none;
   border: 0;
-  font: inherit;
+  border-bottom: 3px solid transparent;
+  /* Schrift exakt wie .main-nav__link (Button erbt sonst die groessere Body-Groesse) */
+  font-family: inherit;
+  font-size: var(--fs-body-sm);
+  font-weight: 600;
+  line-height: inherit;
+  cursor: pointer;
 }
 
 /* --- Mega-Menue --- */
@@ -398,17 +434,20 @@ body.nav-open { overflow: hidden; }
   line-height: 1;
   text-decoration: none;
   border: 1.5px solid transparent;
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-sm);
   transition: background-color var(--transition), color var(--transition),
               transform var(--transition), border-color var(--transition);
 }
 .btn svg { width: 16px; height: 16px; flex-shrink: 0; }
 
+/* Primär-CTA (Boutique-Luxe): tiefes Waldgrün, weiße Schrift (12.6:1 AAA).
+   Gold wird NIE als Button-Fläche mit weißer Schrift eingesetzt (Designsystem
+   §CTA-Regeln). Hover → tiefstes Logo-Grün, kein Verlauf, ruhig. */
 .btn--primary {
-  background-color: var(--color-accent);
+  background-color: var(--color-primary);
   color: #FFFFFF;
 }
-.btn--primary:hover { background-color: var(--color-accent-dark); }
+.btn--primary:hover { background-color: var(--color-primary-dark); }
 .btn--primary:active { transform: translateY(1px); }
 
 .btn--secondary {
@@ -440,6 +479,19 @@ body.nav-open { overflow: hidden; }
   color: var(--color-primary);
 }
 .btn--ghost-light:active { transform: translateY(1px); }
+
+/* Gold-CTA (Referenz: Header + Hero) — messinggoldene Fläche, dunkelgrüne
+   Schrift, Versalien mit Sperrung. Gold trägt NIE weiße Schrift (Designsystem). */
+.btn--gold {
+  background-color: var(--color-accent-bright);
+  border-color: var(--color-accent-bright);
+  color: var(--color-primary-dark);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+}
+.btn--gold:hover { background-color: #D8B463; border-color: #D8B463; }
+.btn--gold:active { transform: translateY(1px); }
 
 .btn[disabled], .btn:disabled {
   background-color: var(--color-border-strong);
@@ -549,7 +601,8 @@ a.card { text-decoration: none; }
   border-color: var(--color-primary);
   color: var(--color-text-on-dark);
 }
-.card--feature .card__title { color: var(--color-text-on-dark); }
+.card--feature .card__title,
+.card--feature.is-link .card__title { color: var(--color-text-on-dark); }
 .card--feature .card__text { color: var(--color-text-on-dark-muted); }
 .card--feature .card__icon { color: var(--color-accent); }
 .card--feature .link-arrow { color: var(--color-accent-light); }
@@ -676,12 +729,32 @@ a.card--feature:hover .link-arrow { color: #FFFFFF; }
   .hero__media::after { display: none; }
 }
 
-/* Unterseiten-Hero (Marineblau-Band) */
+/* Unterseiten-Hero (Marken-Grün-Band mit Foto-Panel rechts — analog home-hero) */
 .page-hero {
+  position: relative;
   background-color: var(--color-primary);
   color: var(--color-text-on-dark);
-  padding-block: var(--space-2xl);
+  /* Weniger Luft nach oben, damit der Inhalt direkt unter der Menüleiste
+     ansetzt (kein leeres Grün-Band); unten etwas mehr für ruhigen Abschluss */
+  padding-block: var(--space-lg) var(--space-xl);
+  overflow: hidden;
 }
+/* Zweispalten-Layout: links Text, rechts Foto. Ohne Foto-Figure bleibt der
+   Text dank 1-Spalten-Fallback (siehe :only-child) korrekt gesetzt. */
+.page-hero__grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: var(--space-2xl);
+  align-items: stretch;
+}
+/* Overflow-Guard: verhindert, dass die Foto-Intrinsicbreite die Spalten sprengt */
+.page-hero__grid > * { min-width: 0; }
+/* Kein Foto vorhanden → Text nimmt die volle Breite ein */
+.page-hero__body:only-child { grid-column: 1 / -1; }
+/* Text oben ansetzen statt vertikal zentrieren – so entsteht kein leeres Band
+   zwischen Menü und Überschrift, auch wenn das Foto die Zeile höher macht */
+.page-hero__body { align-self: start; }
 .page-hero__title {
   color: var(--color-text-on-dark);
   margin-top: var(--space-2xs);
@@ -691,6 +764,50 @@ a.card--feature:hover .link-arrow { color: #FFFFFF; }
   font-size: var(--fs-body-lg);
   margin-top: var(--space-sm);
   max-width: var(--container-text);
+}
+
+/* Foto-Panel: läuft bündig bis an die rechte Bildschirmkante und blendet an
+   seiner linken Kante weich ins Grün-Band (identische Werte wie home-hero) */
+.page-hero__media {
+  position: relative;
+  margin: 0;
+  align-self: stretch;
+  overflow: hidden;
+}
+@media (min-width: 960px) {
+  .page-hero__media {
+    min-height: clamp(200px, 21vw, 300px);
+    width: calc(100% + var(--gutter) + max(0px, (100vw - var(--container-wide)) / 2));
+  }
+}
+.page-hero__media img {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+}
+.page-hero__media::after {
+  content: '';
+  position: absolute; inset: 0;
+  background:
+    linear-gradient(90deg, var(--color-primary) 0%, rgba(18,58,44,0.55) 14%, rgba(18,58,44,0) 46%),
+    linear-gradient(0deg, rgba(2,35,28,0.35) 0%, rgba(2,35,28,0) 34%);
+  pointer-events: none;
+}
+
+@media (max-width: 959px) {
+  .page-hero__grid { grid-template-columns: 1fr; gap: var(--space-xl); }
+  /* Foto folgt gestapelt unter dem Text, volle Breite, ruhiges 16:10 */
+  .page-hero__media {
+    width: 100%;
+    min-height: 0;
+    aspect-ratio: 16 / 10;
+    border-radius: var(--radius-md);
+  }
+  .page-hero__media img { position: static; }
+  .page-hero__media::after {
+    background: linear-gradient(0deg, rgba(2,35,28,0.35) 0%, rgba(2,35,28,0) 38%);
+  }
 }
 
 /* ==========================================================================
@@ -940,6 +1057,11 @@ a.card--feature:hover .link-arrow { color: #FFFFFF; }
 .footer-contact p { font-size: var(--fs-body-sm); margin-bottom: var(--space-2xs); }
 .footer-contact a { color: var(--color-text-on-dark); }
 .footer-contact strong { color: var(--color-text-on-dark); }
+/* Pflicht-Berufsträgerzeile im Footer (siehe .logo__sub--traeger) */
+.footer-contact__traeger {
+  color: var(--color-text-on-dark);
+  font-weight: 500;
+}
 
 .site-footer__bar {
   border-top: 1px solid var(--color-primary-light);
@@ -1033,7 +1155,7 @@ a.card--feature:hover .link-arrow { color: #FFFFFF; }
 .field__textarea:focus {
   outline: none;
   border-color: var(--color-primary);
-  box-shadow: 0 0 0 3px rgba(21,35,59,0.15);
+  box-shadow: 0 0 0 3px rgba(18,58,44,0.15);
 }
 .field__select {
   appearance: none;
@@ -1290,14 +1412,14 @@ a.card--feature:hover .link-arrow { color: #FFFFFF; }
    betrifft ausschliesslich Zustand A — eine Hierarchie ist hier zulaessig und
    gewollt. Stil analog .btn--primary. */
 .consent__btn--primary {
-  background-color: var(--color-accent);
+  background-color: var(--color-primary);
   color: #FFFFFF;
-  border-color: var(--color-accent);
+  border-color: var(--color-primary);
 }
 .consent__btn--primary:hover {
-  background-color: var(--color-accent-dark);
+  background-color: var(--color-primary-dark);
   color: #FFFFFF;
-  border-color: var(--color-accent-dark);
+  border-color: var(--color-primary-dark);
 }
 
 /* Schliessen-Icon (nur Zustand B) */
@@ -1479,6 +1601,135 @@ a.card--feature:hover .link-arrow { color: #FFFFFF; }
 }
 .ext-link svg { width: 15px; height: 15px; }
 .ext-link:hover { color: var(--color-primary); text-decoration: underline; }
+
+/* ==========================================================================
+   16b. AKTUELLES — NEWS-KARTEN-GRID & DETAIL
+   ========================================================================== */
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: var(--space-lg);
+}
+
+.news-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+.news-card::before {
+  content: '';
+  position: absolute;
+  top: -1px; left: var(--radius-lg); right: var(--radius-lg);
+  height: 3px;
+  background-color: var(--color-accent);
+  border-radius: 3px 3px 0 0;
+  opacity: 0;
+  transition: opacity var(--transition);
+  z-index: 1;
+}
+.news-card:hover,
+.news-card:focus-within {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+.news-card:hover::before,
+.news-card:focus-within::before { opacity: 1; }
+
+.news-card__media {
+  display: block;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background-color: var(--color-primary);
+}
+.news-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition);
+}
+.news-card:hover .news-card__media img { transform: scale(1.03); }
+
+.news-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xs);
+  padding: var(--space-lg);
+  flex: 1;
+}
+.news-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2xs) var(--space-sm);
+  font-size: var(--fs-caption);
+}
+.news-card__date {
+  color: var(--color-text-muted);
+  letter-spacing: 0.02em;
+}
+.news-card__category {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: var(--fs-caption);
+  color: var(--color-accent-dark);
+  background-color: var(--color-bg-alt);
+  border: 1px solid var(--color-border);
+}
+.news-card__title {
+  margin: 0;
+  font-size: var(--fs-h4, 1.25rem);
+}
+.news-card__title a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+.news-card__title a:hover { color: var(--color-accent-dark); }
+.news-card__text {
+  font-size: var(--fs-body-sm);
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-2xs);
+}
+.news-card__link { margin-top: auto; }
+
+/* Detail-Ansicht eines Beitrags */
+.news-detail__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2xs) var(--space-sm);
+}
+.news-detail__sep { opacity: 0.6; }
+.news-detail__cover {
+  margin: 0 0 var(--space-lg);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+.news-detail__cover img {
+  display: block;
+  width: 100%;
+  /* Quadratische KI-/Nano-Banana-Bilder werden als proportionierter Landscape-
+     Banner dargestellt, statt als überhohes Quadrat in voller Content-Breite. */
+  aspect-ratio: 16 / 9;
+  height: auto;
+  max-height: 460px;
+  object-fit: cover;
+}
+@media (max-width: 599px) {
+  .news-detail__cover img { aspect-ratio: 3 / 2; }
+}
 
 /* ==========================================================================
    17. PERSONEN-/PROFILKARTE
@@ -1669,3 +1920,136 @@ a.card--feature:hover .link-arrow { color: #FFFFFF; }
   font-weight: 700;
   color: var(--color-accent-dark);
 }
+
+/* ==========================================================================
+   23. EIGENE SEITEN (custom-page) — Inline-CTA-Band + platzierte Verweise
+   ========================================================================== */
+
+/* Inline-CTA-Band innerhalb des Inhaltsbereichs einer eigenen Seite:
+   gleiche dunkle Optik wie das globale CTA-Band, aber mit abgerundeten Ecken
+   und Innenabstand statt Vollbreite. */
+.cta-band--inline {
+  border-radius: var(--radius-lg);
+  padding-block: var(--space-2xl);
+}
+.cta-band--inline .cta-band__inner { padding-inline: var(--space-lg); }
+
+/* Platzierter Verweis (related-cta): dezente Karte mit Button, die auf einer
+   Bestandsseite auf eine andere (oft per Co-Autor neu angelegte) Seite zeigt.
+   Wird vor dem globalen Abschluss-CTA-Band eingefügt. */
+.related-cta-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+.related-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  padding: var(--space-lg);
+  background-color: var(--color-bg-alt);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+.related-cta__headline {
+  margin: 0;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+/* ======================================================================
+   Header dunkelgrün (Referenz-Layout 2026-07-06)
+   Header trägt das Marken-Grün und geht auf der Startseite nahtlos in
+   das Hero-Band über; helles Logo + helle Navigation, Gold-CTA.
+   ====================================================================== */
+.site-header {
+  background-color: var(--color-primary);
+  border-bottom: 1px solid rgba(241,240,233,0.12);
+}
+.site-header.is-stuck {
+  background-color: var(--color-primary);
+  box-shadow: 0 10px 30px -18px rgba(2,35,28,0.9);
+}
+.main-nav__link,
+.main-nav__trigger { color: var(--color-text-on-dark); }
+.main-nav__link:hover,
+.main-nav__trigger:hover { color: var(--color-accent-bright); }
+.main-nav__link[aria-current="page"],
+.main-nav__item.is-active > .main-nav__link {
+  color: #FFFFFF;
+  border-bottom-color: var(--color-accent-bright);
+}
+.site-header .lang-switch a { color: var(--color-text-on-dark-muted); }
+.site-header .lang-switch a:hover { color: var(--color-accent-bright); }
+.site-header .lang-switch a[aria-current="page"] { color: #FFFFFF; }
+.site-header .lang-switch__globe { color: var(--color-text-on-dark-muted); }
+.site-header .lang-switch__sep { color: rgba(241,240,233,0.3); }
+.site-header .burger__bar { background-color: var(--color-text-on-dark); }
+.site-header .logo__sub--traeger { color: var(--color-text-on-dark-muted); }
+
+/* ==========================================================================
+   24. CONTENT-BILD-FIGUR  (Text-neben-Bild-Sektionen, §18 .split)
+   Gerahmtes, markenkonformes Content-Bild mit dezentem Bronze-Innenrand,
+   analog zur Hero-Media-Rahmung. Wird in .split__media als <figure> genutzt
+   oder eigenstaendig (.content-figure). 4:3-Seitenverhaeltnis, kein Layout-
+   Shift dank width/height + aspect-ratio.
+   ========================================================================== */
+
+.content-figure {
+  position: relative;
+  margin: 0;
+}
+.content-figure__frame {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  background-color: var(--color-bg-alt);
+}
+.content-figure__frame::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgba(166, 119, 46, 0.4);
+  border-radius: var(--radius-lg);
+  pointer-events: none;
+}
+.content-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+.content-figure__caption {
+  margin-top: var(--space-2xs);
+  padding-left: var(--space-2xs);
+  border-left: 2px solid var(--color-accent);
+  font-size: var(--fs-caption);
+  line-height: 1.5;
+  color: var(--color-text-muted);
+  letter-spacing: 0.01em;
+}
+
+/* Optionaler versetzter Marken-Grund (Tiefe, wie Hero-Media). Dezent, nur wo
+   genug Platz ist; auf Mobile ausgeblendet, um Overflow zu vermeiden. */
+.content-figure--accent .content-figure__frame { z-index: 1; }
+.content-figure--accent::after {
+  content: '';
+  position: absolute;
+  right: -18px;
+  bottom: -18px;
+  width: 55%;
+  height: 55%;
+  background-color: var(--color-primary);
+  border-radius: var(--radius-lg);
+  z-index: 0;
+}
+@media (max-width: 959px) {
+  .content-figure--accent::after { display: none; }
+}
+
+/* Bild sitzt im schmaleren .split__media-Feld — Reveal-Verzoegerung erlaubt */
+.split__media .content-figure { width: 100%; }

@@ -1,0 +1,101 @@
+{
+  "kind": "collectionType",
+  "collectionName": "custom_pages",
+  "info": {
+    "singularName": "custom-page",
+    "pluralName": "custom-pages",
+    "displayName": "Eigene Seite",
+    "description": "Frei anlegbare Website-Unterseite (ergibt <slug>.html) in Kanzlei-CI. Jeder Eintrag = eine sichtbare Seite. Der Inhalt entsteht aus einem Baukasten definierter Block-Typen (kein freies HTML). Wird wie der News-Bereich beim Build materialisiert."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": { "localized": true }
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "description": "Titel der Seite (H1 + Browser-Title). Z. B. „Errungenschaften“.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true,
+      "description": "URL-Slug der Seite (ergibt <slug>.html, z. B. errungenschaften.html). Bestehende Seiten-Slugs (index, kanzlei, recht*, steuer* … ) sind reserviert und dürfen NICHT verwendet werden.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "hero_overline": {
+      "type": "string",
+      "description": "Etikett über der H1 (kleine Vorzeile, z. B. „Kanzlei“ oder „Mandate“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "intro": {
+      "type": "text",
+      "description": "Lead-Absatz direkt unter der H1 (Einleitung der Seite). Dient auch als Fallback für die Meta-Description.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "hero_image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "description": "Optionales Titelbild der Seite (unter dem Hero, auch als og:image). Kann vom KI-Autor automatisch erzeugt werden.",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "hero_image_alt": {
+      "type": "string",
+      "description": "Alternativtext des Titelbildes (Barrierefreiheit).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "blocks": {
+      "type": "dynamiczone",
+      "components": [
+        "blocks.rich-text",
+        "blocks.card-grid",
+        "blocks.table-block",
+        "blocks.accordion-group",
+        "blocks.cta-band",
+        "blocks.feature-list"
+      ],
+      "description": "Inhalt der Seite als Folge von Bausteinen (Reihenfolge = Anzeigereihenfolge). Verfügbar: Fließtext, Kachel-Raster, Tabelle, Akkordeon, CTA-Band, Aufzählungsliste.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "nav_label": {
+      "type": "string",
+      "description": "Wenn gesetzt: Diese Seite erscheint AUTOMATISCH als Menüpunkt mit diesem Text — auf ALLEN bestehenden Seiten. Leer lassen, wenn die Seite nicht in der Navigation auftauchen soll.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "nav_area": {
+      "type": "enumeration",
+      "enum": ["header", "footer-leistungen", "footer-kanzlei", "footer-rechtliches"],
+      "description": "Nur in Kombination mit nav_label: WO der automatische Menüpunkt erscheint — im Header oder in einer der drei Footer-Spalten (Leistungen / Kanzlei / Rechtliches).",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "nav_order": {
+      "type": "integer",
+      "default": 100,
+      "description": "Sortierreihenfolge des automatischen Menüpunkts innerhalb seines Bereichs (höher = weiter hinten). Default 100, damit eigene Seiten hinter den kuratierten Menüpunkten erscheinen.",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "hero_media_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"],
+      "description": "Foto im rechten Hero-Panel (page-hero__media) mit Farbübergang. Ersetzt beim Pflegen das statische Hero-Foto. Wird in die Media Library hochgeladen."
+    },
+    "hero_media_image_alt": {
+      "type": "string",
+      "description": "Alt-Text des Hero-Fotos (Screen-Reader, SEO — verbindlich, sobald ein Bild gepflegt wird).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "seo": {
+      "type": "component",
+      "component": "seo.seo-meta",
+      "repeatable": false,
+      "pluginOptions": { "i18n": { "localized": true } }
+    }
+  }
+}

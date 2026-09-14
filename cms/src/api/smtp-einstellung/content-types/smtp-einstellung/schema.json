@@ -1,0 +1,83 @@
+{
+  "kind": "singleType",
+  "collectionName": "smtp_einstellung",
+  "info": {
+    "singularName": "smtp-einstellung",
+    "pluralName": "smtp-einstellungen",
+    "displayName": "SMTP / E-Mail-Versand",
+    "description": "Zentrale SMTP-Zugangsdaten für den E-Mail-Versand von Website-Anfragen (Admin-Benachrichtigung + Kundenbestätigung). Wird zur Laufzeit gelesen — Änderungen wirken ohne Strapi-Neustart. NICHT öffentlich lesbar (enthält Zugangsdaten)."
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {
+    "i18n": { "localized": false }
+  },
+  "attributes": {
+    "aktiv": {
+      "type": "boolean",
+      "default": false,
+      "description": "Wenn aktiv, werden bei neuen Anfragen E-Mails versendet. Erst einschalten, wenn gültige Zugangsdaten eingetragen sind."
+    },
+    "host": {
+      "type": "string",
+      "description": "SMTP-Server (z. B. smtp.ionos.de)."
+    },
+    "port": {
+      "type": "integer",
+      "default": 587,
+      "description": "SMTP-Port (587 = STARTTLS, 465 = SSL)."
+    },
+    "secure": {
+      "type": "boolean",
+      "default": false,
+      "description": "SSL direkt beim Verbinden (true bei Port 465). Für Port 587 (STARTTLS) auf false lassen."
+    },
+    "benutzer": {
+      "type": "string",
+      "description": "SMTP-Benutzername (i. d. R. die volle E-Mail-Adresse)."
+    },
+    "passwort": {
+      "type": "string",
+      "private": true,
+      "description": "SMTP-Passwort. Wird nicht über die API ausgeliefert."
+    },
+    "absender_email": {
+      "type": "email",
+      "description": "Absender-Adresse (From) der versendeten Mails."
+    },
+    "absender_name": {
+      "type": "string",
+      "default": "Kanzlei Karaoglan",
+      "description": "Anzeigename des Absenders."
+    },
+    "empfaenger_admin": {
+      "type": "email",
+      "description": "Empfänger der Admin-Benachrichtigung (wohin Anfragen gemeldet werden)."
+    },
+    "anhaenge_mitsenden": {
+      "type": "boolean",
+      "default": false,
+      "description": "Hochgeladene Dateien der Admin-Benachrichtigung anhängen. Standard: aus. Mandats- und Bewerbungsunterlagen verlassen dann das System per E-Mail (SMTP ist keine Ende-zu-Ende-Verschlüsselung). Ist die Option aus, steht in der Mail nur der Hinweis, dass Anhänge vorliegen — die Dateien werden im Admin unter „Anhänge (vertraulich)“ heruntergeladen. An die anfragende Person werden Anhänge nie gesendet."
+    },
+    "kunde_bestaetigung_senden": {
+      "type": "boolean",
+      "default": true,
+      "description": "Bestätigungsmail an die anfragende Person senden."
+    },
+    "betreff_admin": {
+      "type": "string",
+      "default": "Neue Anfrage über die Website",
+      "description": "Betreff der Admin-Benachrichtigung."
+    },
+    "betreff_kunde": {
+      "type": "string",
+      "default": "Ihre Anfrage bei der Kanzlei Karaoglan",
+      "description": "Betreff der Kundenbestätigung."
+    },
+    "text_kunde": {
+      "type": "text",
+      "description": "Einleitungstext der Kundenbestätigung (ohne Anrede — die Anrede wird automatisch mit dem Namen ergänzt)."
+    }
+  }
+}

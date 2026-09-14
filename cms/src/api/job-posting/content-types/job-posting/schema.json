@@ -1,0 +1,183 @@
+{
+  "kind": "collectionType",
+  "collectionName": "job_postings",
+  "info": {
+    "singularName": "job-posting",
+    "pluralName": "job-postings",
+    "displayName": "Stellenangebot",
+    "description": "Einzelne Stellenanzeige (karriere-*.html). Felder sind so geschnitten, dass das schema.org-JobPosting-Markup direkt daraus erzeugt werden kann."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": { "localized": true }
+  },
+  "attributes": {
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true,
+      "description": "URL-Slug der Stellenseite (z. B. „werkstudent“, „rechtsanwaltsfachangestellte“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "title": {
+      "type": "string",
+      "required": true,
+      "description": "Stellentitel (z. B. „Ausbildung Steuerfachangestellte/r (m/w/d)“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "hero_overline": {
+      "type": "string",
+      "description": "Hero-Etikett der Stellenseite (z. B. „Karriere“ oder „Werkstudium“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "hero_headline": {
+      "type": "string",
+      "description": "Hero-H1 (in der Regel identisch mit `title`).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "hero_lead": {
+      "type": "text",
+      "description": "Lead-Text als Intro auf der Stellenseite.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "card_headline": {
+      "type": "string",
+      "description": "Kurz-Headline für die Karriere-Übersichts-Kachel.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "card_text": {
+      "type": "text",
+      "description": "Kurztext für die Karriere-Übersichts-Kachel.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "description": {
+      "type": "richtext",
+      "description": "Ausführliche Stellenbeschreibung als Fließtext (1–2 Absätze).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "tasks_headline": {
+      "type": "string",
+      "description": "Überschrift des Aufgaben-Blocks (z. B. „Ihre Aufgaben“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "tasks": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blocks.repeater-item",
+      "description": "Aufgabenliste (Bulletpoints, jeweils 1 Satz).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "profile_headline": {
+      "type": "string",
+      "description": "Überschrift des Profil-Blocks (z. B. „Ihr Profil“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "profile": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blocks.repeater-item",
+      "description": "Anforderungs-/Voraussetzungs-Liste (Bulletpoints).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "reasons_headline": {
+      "type": "string",
+      "description": "Überschrift des Vorteile-Blocks (z. B. „Warum bei uns“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "reasons": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blocks.repeater-item",
+      "description": "Argumente für Bewerber:innen (Bulletpoints, was die Kanzlei bietet).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "application_headline": {
+      "type": "string",
+      "description": "Überschrift des Bewerbungs-Blocks (z. B. „Wie Sie sich bewerben“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "application_body": {
+      "type": "richtext",
+      "description": "Bewerbungsweg / Ansprechpartner / Unterlagen. HART-GESPERRT (E-Mail-Adresse).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "cta_overline": {
+      "type": "string",
+      "description": "Etikett des unteren CTA-Bandes der Stellenseite.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "cta_headline": {
+      "type": "string",
+      "description": "Überschrift des CTA-Bandes (z. B. „Interesse an dieser Stelle?“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "cta_body": {
+      "type": "text",
+      "description": "Beschreibungstext des CTA-Bandes.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "date_posted": {
+      "type": "date",
+      "description": "Veröffentlichungsdatum (für schema.org JobPosting). HART-GESPERRT.",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "valid_through": {
+      "type": "date",
+      "description": "Bewerbungsschluss / Anzeige gültig bis (für schema.org JobPosting). HART-GESPERRT.",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "employment_type": {
+      "type": "enumeration",
+      "enum": ["FULL_TIME", "PART_TIME", "CONTRACTOR", "INTERN", "TEMPORARY", "VOLUNTEER", "PER_DIEM", "OTHER"],
+      "default": "FULL_TIME",
+      "description": "Beschäftigungsart (schema.org JobPosting).",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "order": {
+      "type": "integer",
+      "default": 0,
+      "description": "Sortierreihenfolge.",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "hero_media_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"],
+      "description": "Foto im rechten Hero-Panel (page-hero__media) mit Farbübergang. Ersetzt beim Pflegen das statische Hero-Foto. Wird in die Media Library hochgeladen."
+    },
+    "hero_media_image_alt": {
+      "type": "string",
+      "description": "Alt-Text des Hero-Fotos (Screen-Reader, SEO — verbindlich, sobald ein Bild gepflegt wird).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "content_figures": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blocks.content-figure",
+      "description": "Text-neben-Bild-Blöcke (content-figure) der Stellen-Unterseite im Wechsel. Reihenfolge = Reihenfolge auf der Seite (oben nach unten). Bild, Alt-Text und optionale Bildunterschrift werden ins bestehende Layout injiziert; ohne gepflegtes Bild bleibt das statische Foto stehen.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "blocks": {
+      "type": "dynamiczone",
+      "components": [
+        "blocks.rich-text",
+        "blocks.card-grid",
+        "blocks.table-block",
+        "blocks.accordion-group",
+        "blocks.cta-band",
+        "blocks.feature-list"
+      ],
+      "description": "Zusätzliche, frei editierbare Inhaltsblöcke, die unter dem kuratierten Seiteninhalt (vor dem Abschluss-CTA/Footer) erscheinen. Reihenfolge = Anzeigereihenfolge. Ideal, damit der KI-Co-Autor ganze neue Abschnitte hinzufügen kann.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+
+    "seo": {
+      "type": "component",
+      "component": "seo.seo-meta",
+      "repeatable": false,
+      "pluginOptions": { "i18n": { "localized": true } }
+    }
+  }
+}

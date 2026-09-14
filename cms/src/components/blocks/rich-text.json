@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_blocks_rich_texts",
+  "info": {
+    "displayName": "Fließtext",
+    "description": "Frei formatierter Fließtext-Block (Überschriften, Absätze, Listen, Fettung). Wird im Inhaltsbereich der Seite als Prosa dargestellt."
+  },
+  "options": {},
+  "attributes": {
+    "body": {
+      "type": "richtext",
+      "required": true,
+      "description": "Der Fließtext (Markdown/HTML). Für längere Erklärabschnitte einer Seite."
+    }
+  }
+}

@@ -1,0 +1,9 @@
+[berschrift1] 5.2 Finanzbuchführung (steuerberatung-finanzbuchfuehrung.html)
+SEO-Title: Finanzbuchhaltung Berlin | Buchführung für Unternehmen | Kanzlei Karaoglan
+Meta-Description: Finanzbuchführung für Unternehmen in Berlin: laufende Buchhaltung, Umsatzsteuer-Voranmeldungen und betriebswirtschaftliche Auswertungen.
+H1  Finanzbuchführung  <<COLOR>>
+Eine saubere Buchhaltung ist die Grundlage für Jahresabschluss, Steuererklärung und jede Betriebsprüfung. Wir buchen Ihre Belege laufend und übermitteln die Umsatzsteuer-Voranmeldungen fristgerecht.
+[Listenabsatz] Laufende Buchführung
+[Listenabsatz] Umsatzsteuer-Voranmeldungen und Zusammenfassende Meldungen
+[Listenabsatz] Betriebswirtschaftliche Auswertungen
+[Listenabsatz] Offene-Posten-Verwaltung

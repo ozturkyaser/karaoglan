@@ -1,0 +1,22 @@
+[berschrift1] 3. Recht | Übersicht (recht.html)
+SEO-Title: Rechtsanwalt Berlin | Leistungen im Bereich Recht | Kanzlei Karaoglan
+Meta-Description: Rechtliche Beratung und Vertretung in Berlin: Handels- und Gesellschaftsrecht, Arbeitsrecht, Zivilrecht einschließlich Unfallregulierung, Strafrecht und Bußgeldsachen. Für kleine und mittlere Unternehmen und Privatpersonen.
+H1  Leistungen im Bereich Recht  <<COLOR>>
+Subline: Beratung und Vertretung für inhabergeführte Unternehmen, Selbständige und Privatpersonen. Außergerichtlich und vor Gericht.
+H2  Wo wir Sie vertreten  <<COLOR>>
+Karte | Handels- und Gesellschaftsrecht
+Gründung, Gesellschaftsverträge, Anteilsübertragungen, Geschäftsführerhaftung und Unternehmensnachfolge.
+Karte | Arbeitsrecht
+Kündigung, Aufhebungsvertrag, Abfindung, Arbeitsverträge und Abmahnungen.
+Karte | Allgemeines Zivilrecht
+Forderungen, Verträge, Kaufrecht, Mietrecht und Zwangsvollstreckung. Unfallregulierung und Streit mit Haftpflicht- und Kaskoversicherern, auch für Taxi- und Fuhrparkbetriebe.
+Karte | Strafrecht und Bußgeldsachen
+Verteidigung im Wirtschafts- und Steuerstrafrecht, im Verkehrsstrafrecht und im allgemeinen Strafrecht. Einspruch gegen Bußgeldbescheide, Abwehr von Punkten und Fahrverboten.
+H2  Recht und Steuern aus einer Hand  <<COLOR>>
+Rechtliche Fragen enden selten an der Grenze zum Steuerrecht. Weil beide Bereiche in unserer Kanzlei zusammenlaufen, prüfen wir Ihren Fall von Anfang an im Zusammenhang.
+[Listenabsatz] Feste Ansprechperson für Recht und Steuern
+[Listenabsatz] Persönliche, diskrete Beratung
+[Listenabsatz] Fristen und nächste Schritte zuerst
+CTA
+H2  Sie haben ein rechtliches Anliegen?  <<COLOR>>
+Schildern Sie uns Ihren Fall. Wir prüfen Ihre Möglichkeiten und melden uns zeitnah.

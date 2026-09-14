@@ -1,0 +1,91 @@
+{
+  "$schema": "Optionale Erweiterung der globalen ~/Kundenprojekte/.deploy.json für Projekte mit Companion-Services (z.B. Headless-CMS + KI-Endpoint). Der projekt-deployer-Agent prüft beim Live-Schalten, ob diese Datei im Projekt-Root liegt; wenn ja, führt er nach dem statischen Deploy zusätzlich `scripts/deploy/companions.sh` aus, das die Companion-Services per systemd auf dem Demo-Server hochzieht.",
+  "project": "omerkara",
+  "primary": {
+    "type": "static-with-build",
+    "source": "dist",
+    "fallbackSource": "website",
+    "comment": "Frontend ist statisch generiert (scripts/build-from-strapi.mjs) — Quelle `dist/` (wenn vorhanden), sonst `website/`."
+  },
+  "companions": [
+    {
+      "name": "strapi",
+      "slug": "omerkara-cms",
+      "type": "node",
+      "sourceDir": "cms",
+      "host": "cms.omer.ventureyoungs.de",
+      "port": 9015,
+      "serviceName": "demo-omerkara-cms",
+      "startCommand": "npm run start",
+      "buildCommand": "npm run build",
+      "nodeEnv": "production",
+      "requiredEnvFromHost": [
+        "APP_KEYS",
+        "API_TOKEN_SALT",
+        "ADMIN_JWT_SECRET",
+        "TRANSFER_TOKEN_SALT",
+        "JWT_SECRET",
+        "ENCRYPTION_KEY",
+        "DATABASE_CLIENT",
+        "DATABASE_URL"
+      ],
+      "comment": "Strapi v5 als langlaufender Node-Prozess. Port 9015 ist in der globalen .deploy.json für omerkara bereits reserviert. Datenbank: bevorzugt Postgres (managed oder lokal). SQLite läuft technisch auch, dann liegt die DB unter /var/www/omerkara-cms/.tmp/data.db — siehe Risikohinweis in 05-Headless-CMS-Plan.md §14.3."
+    },
+    {
+      "name": "cms-ai",
+      "slug": "omerkara-cms-ai",
+      "type": "node",
+      "sourceDir": "cms-ai",
+      "host": null,
+      "port": 9016,
+      "serviceName": "demo-omerkara-cms-ai",
+      "startCommand": "npm run start",
+      "buildCommand": null,
+      "nodeEnv": "production",
+      "bindHost": "127.0.0.1",
+      "requiredEnvFromHost": [
+        "ANTHROPIC_API_KEY",
+        "STRAPI_EDITOR_BOT_TOKEN",
+        "CMS_AI_SHARED_SECRET"
+      ],
+      "phase": "2",
+      "comment": "Optionaler KI-Editor-Service. Lauscht NUR auf 127.0.0.1:9016 — wird vom Strapi-Plugin per Same-Host-HTTP angesprochen und ist von außen nicht erreichbar (kein Caddy-Vhost). Kann beim ersten Deploy auch noch ausbleiben — Setup als Phase 2."
+    },
+    {
+      "name": "cms-ai-mcp",
+      "slug": "omerkara-cms-ai-mcp",
+      "type": "node",
+      "sourceDir": "cms-ai-mcp",
+      "host": null,
+      "port": 9031,
+      "serviceName": "demo-omerkara-cms-ai-mcp",
+      "startCommand": "npm run start",
+      "buildCommand": null,
+      "nodeEnv": "production",
+      "bindHost": "127.0.0.1",
+      "requiredEnvFromHost": [
+        "CMS_AI_MCP_SECRET",
+        "MCP_CLIENT_TOKEN"
+      ],
+      "phase": "3",
+      "comment": "MCP-Server für den KI-Autor: exponiert die 12 Strapi-Werkzeuge als MCP-Tools, damit ein beliebiges MCP-fähiges Modell (Claude/OpenAI) das CMS steuern kann. Dünner Adapter über die Roh-Route /ai-rewrite/mcp/* (dieselbe buildTools-Schicht wie der Wizard). Lauscht NUR auf 127.0.0.1:9031; von außen via Caddy-Pfad https://cms.omer.ventureyoungs.de/mcp (Bearer MCP_CLIENT_TOKEN). Secrets in /etc/karaoglan-cms.env (CMS_AI_MCP_SECRET liest auch Strapi). Opt-in beim Deploy via ENABLE_CMS_AI_MCP=1. Siehe 08-MCP-Server-Plan.md."
+    },
+    {
+      "name": "rebuild-listener",
+      "slug": "omerkara-rebuild",
+      "type": "node-inline",
+      "sourceFile": "scripts/deploy/rebuild-listener.mjs",
+      "host": null,
+      "port": 9020,
+      "serviceName": "demo-omerkara-rebuild",
+      "bindHost": "127.0.0.1",
+      "requiredEnvFromHost": ["REBUILD_SECRET"],
+      "comment": "Auto-Rebuild bei Strapi-Publish. Lauscht NUR auf 127.0.0.1:9020 (9017-9019 auf dem Demo-Server belegt). Strapi-Webhook 'Frontend Auto-Rebuild' (in Tabelle strapi_webhooks) ruft POST /rebuild mit Header x-rebuild-secret -> post-deploy.sh (debounced 8s). companions.sh richtet ihn via ENABLE_REBUILD_LISTENER=1 (default) ein und erzeugt REBUILD_SECRET bei Bedarf. Siehe 05-Headless-CMS-Plan.md §14.5."
+    }
+  ],
+  "postDeploy": {
+    "script": "scripts/deploy/post-deploy.sh",
+    "comment": "Läuft auf dem Server NACH dem statischen Frontend-Deploy. Baut dist/ frisch aus der Live-Strapi-Instanz (STRAPI_URL=http://127.0.0.1:9015) und spiegelt dist/ in das öffentliche Webroot (/var/www/omerkara/). Wird vom Deployer aufgerufen, sobald die Strapi-Companion läuft."
+  },
+  "deployerInstructions": "Beim nächsten Lauf des projekt-deployer für omerkara: zusätzlich zum normalen Static-Deploy (rsync website/ -> /var/www/omerkara/) auf dem Server `bash /var/www/omerkara/scripts/deploy/companions.sh` ausführen. Das Script ist idempotent. Voraussetzung: die in companions[].requiredEnvFromHost gelisteten Secrets liegen auf dem Server unter /etc/karaoglan-cms.env bereit (Inhaber legt sie einmalig per SSH an — siehe 05-Headless-CMS-Plan.md §14.2)."
+}

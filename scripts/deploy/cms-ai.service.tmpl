@@ -1,0 +1,31 @@
+# =============================================================================
+# /etc/systemd/system/demo-omerkara-cms-ai.service
+# =============================================================================
+# Wird von companions.sh dynamisch GENERIERT (nur wenn ENABLE_CMS_AI=1).
+# Referenz-Vorlage.
+# =============================================================================
+
+[Unit]
+Description=cms-ai (Anthropic-Proxy für Strapi) — demo-omerkara-cms-ai
+After=network-online.target demo-omerkara-cms.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/var/www/omerkara-cms-ai
+EnvironmentFile=/etc/karaoglan-cms-ai.env
+Environment=NODE_ENV=production
+Environment=HOST=127.0.0.1
+Environment=PORT=9016
+ExecStart=/usr/bin/npm run start
+Restart=always
+RestartSec=5
+
+ProtectSystem=full
+ProtectHome=true
+NoNewPrivileges=true
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

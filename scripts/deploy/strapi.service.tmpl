@@ -1,0 +1,35 @@
+# =============================================================================
+# /etc/systemd/system/demo-omerkara-cms.service
+# =============================================================================
+# Diese Datei wird von companions.sh dynamisch GENERIERT (samt Pfaden/Ports).
+# Hier liegt sie nur als nachvollziehbare Referenz-Vorlage.
+# =============================================================================
+
+[Unit]
+Description=Strapi CMS (Karaoglan) — demo-omerkara-cms
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/var/www/omerkara-cms
+EnvironmentFile=/etc/karaoglan-cms.env
+Environment=NODE_ENV=production
+Environment=HOST=127.0.0.1
+Environment=PORT=9015
+# OOM-Schutz beim Build und Laufzeit (Droplet 2GB RAM, 5GB Swap).
+Environment=NODE_OPTIONS=--max-old-space-size=3072
+ExecStart=/usr/bin/npm run start
+Restart=always
+RestartSec=5
+
+ProtectSystem=full
+ProtectHome=true
+NoNewPrivileges=true
+# Strapi muss in seinem Working-Dir Cache + Uploads schreiben dürfen.
+ReadWritePaths=/var/www/omerkara-cms
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

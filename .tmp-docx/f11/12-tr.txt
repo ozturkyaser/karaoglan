@@ -1,0 +1,50 @@
+[berschrift1] 12. Türkische Seite (tr/index.html) | vollständiger Ersatztext
+SEO-Title: Karaoglan Avukatlık Bürosu Berlin | Hukuk ve Vergi Danışmanlığı
+Meta-Description: Berlin'de Karaoglan Avukatlık Bürosu: Alman hukuku ve vergi hukuku alanında danışmanlık. Türkiye bağlantılı şirket, miras ve vergi konuları. Türkçe ve Almanca.
+[TECH] "Karaoglan Hukuk ve Vergi Bürosu" überall durch "Karaoglan Avukatlık Bürosu" ersetzen, auch im Footer und Copyright. Das Wort "mandan" überall durch "müvekkil" ersetzen.
+H1  Hukuk ve vergi: tek elden danışmanlık  <<COLOR>>
+Subline: Karaoglan Avukatlık Bürosu, hukuki ve vergisel danışmanlığı bir araya getirir. Berlin'de, Türkçe ve Almanca.
+Butonlar: Randevu talep et | Hizmetleri gör
+Güven satırı
+Vergi hukuku odaklı çalışma
+Berlin-Wilmersdorf
+Türkçe ve Almanca danışmanlık
+Büro
+Etiket: Avukat (Almanya) | Büro sahibi
+H2  Avukat Ömer Karaoglan  <<COLOR>>
+Ömer Karaoglan Berlin'de doğmuş, hukuk öğrenimini Frankfurt (Oder)'da tamamlamıştır. Stajını Berlin Yüksek Eyalet Mahkemesi (Kammergericht) bünyesinde yapmış, Berlin Bölge Mahkemesi (Landgericht), Berlin Cumhuriyet Başsavcılığı ve Wedding Vergi Dairesi'nde görev almıştır. Bir hukuk bürosunda avukat olarak çalıştıktan sonra kendi bürosunu kurmuştur. Çalışma alanları vergi hukuku, şirketler hukuku ve Türk-Alman hukuki ilişkileridir.
+Avukat Onur Kuzu büromuzda iş hukuku, trafik kazaları ve genel medeni hukuk alanlarında çalışmaktadır. Almanca, Türkçe ve İngilizce danışmanlık vermektedir.
+Uzmanlık
+H2  Türk-Alman hukuki ve ticari ilişkiler  <<COLOR>>
+Almanya ile Türkiye arasında bağlantısı olan şirketler ve aileler, tek bir hukuk düzeninin cevaplayamadığı sorularla karşılaşır. Şirketi nerede kurmalıyım? Vergiyi nerede ödemeliyim? Miras iki ülkede nasıl vergilendirilir? Alman hukuku ve Alman vergi hukuku çerçevesinde, Türkiye tarafını da göz önünde bulundurarak danışmanlık veriyoruz.
+Bilgilendirme: Avukatlarımız Almanya'da baroya kayıtlıdır. Yalnızca Türk hukukunu ilgilendiren konularda, örneğin Türkiye'deki dava veya sicil işlemlerinde, Türkiye'deki ortak hukuk bürosumuzla birlikte çalışıyoruz. Muhatabınız Berlin'de kalır.
+Özel not: Almanya ile Türkiye arasında veraset ve intikal vergisine ilişkin bir çifte vergilendirmeyi önleme anlaşması bulunmamaktadır. Bu nedenle bir miras her iki ülkede de vergiye tabi olabilir.
+Hizmetler
+H2  Hukuk ve vergi alanındaki hizmetlerimiz  <<COLOR>>
+Hukuk
+Ticaret ve şirketler hukuku, iş hukuku, trafik kazaları dahil genel medeni hukuk ve ceza hukuku. İşletmeler ve bireyler için danışmanlık ve temsil.
+Vergi
+Vergi itirazı, vergi incelemesi, vergi mahkemesi, veraset ve intikal vergisi ile vergi ceza hukuku.
+Muhasebe ve beyannameler
+Bordro, muhasebe, yıllık bilanço ve gelir vergisi beyannameleri.
+Türk-Alman konular
+Almanya'da şirket ve şube kuruluşu, ticari sözleşmeler, iki ülkede mal varlığı olan miras ve bağış durumları, Türkiye'deki gelir ve banka hesaplarının Almanya'da beyanı.
+Tüm hizmetlerimizin ayrıntılı açıklaması Almanca sayfamızda yer almaktadır.
+Form
+H2  Randevu talebi  <<COLOR>>
+Bu form ile bize randevu talebinizi iletebilirsiniz. Talebinizi aldıktan sonra randevuyu teyit etmek için sizinle iletişime geçeriz.
+Konu seçenekleri: Hukuk | Vergi | Muhasebe ve beyannameler | Türk-Alman konular | Diğer
+Formun altındaki not (onay kutusu yerine):
+Bilgileriniz yalnızca talebinizin işlenmesi amacıyla kullanılır. Ayrıntılar Almanca gizlilik politikamızda yer almaktadır.
+Bu form üzerinden yapılan talep henüz bir vekâlet ilişkisi kurmaz. Süresi yaklaşan bir işiniz varsa lütfen ayrıca telefonla arayın.
+İletişim
+Karaoglan Avukatlık Bürosu
+Wittelsbacherstraße 18
+10707 Berlin
+Telefon: 030 232582520
+E-posta: info@ra-karaoglan.de
+Görüşmeler randevu ile yapılır.
+CTA
+H2  Hukuki veya vergisel bir konunuz mu var?  <<COLOR>>
+Kişisel iletişime önem veriyoruz. Talebinizi bize iletin, en kısa sürede size dönüş yapalım.
+[TECH] Entfernen: "Vergi Hukuku Uzman Avukatı" (Trust-Leiste, Label, Meta), den Satz zur Gestattung 2025, "Büyük ve orta ölçekli hukuk, vergi ve denetim şirketlerindeki uzun yıllara dayanan deneyimi", "Türkiye'de ve Almanya'da çok sayıda şirket ... kuruluşunda deneyimliyiz", "doğru adres biziz", Karte "Türk hukuku ... büromuzun özel uzmanlık alanı".

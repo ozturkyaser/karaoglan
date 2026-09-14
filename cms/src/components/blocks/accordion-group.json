@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_blocks_accordion_groups",
+  "info": {
+    "displayName": "Akkordeon-Gruppe",
+    "description": "Aufklappbarer Block: Gruppentitel + Liste von Bullet-Items. Wird auf den 12 Leistungs-Detailseiten verwendet (z. B. „Beratung & Vertretung“, „Verträge & Vertragsgestaltung“, „Besondere Konstellationen“)."
+  },
+  "options": {},
+  "attributes": {
+    "group_title": {
+      "type": "string",
+      "required": true,
+      "description": "Titel der Akkordeon-Gruppe (z. B. „Beratung & Vertretung“)."
+    },
+    "intro": {
+      "type": "text",
+      "description": "Optionaler Einleitungstext direkt unter dem Gruppentitel."
+    },
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blocks.repeater-item",
+      "description": "Bullet-Liste der Leistungen in dieser Gruppe (Listen-Eintrag mit `text`-Pflichtfeld)."
+    }
+  }
+}

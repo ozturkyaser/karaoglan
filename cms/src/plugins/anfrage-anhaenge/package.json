@@ -1,0 +1,39 @@
+{
+  "name": "strapi-plugin-anfrage-anhaenge",
+  "version": "1.0.0",
+  "description": "Strapi-Admin-Plugin: zeigt die vertraulichen Datei-Anhänge einer Anfrage im Edit-View und liefert sie ausschließlich über eine admin-authentifizierte Route aus. Die Dateien liegen außerhalb von public/uploads und haben bewusst KEINE öffentliche URL.",
+  "type": "commonjs",
+  "strapi": {
+    "name": "anfrage-anhaenge",
+    "displayName": "Anfrage-Anhänge",
+    "description": "Vertrauliche Anhänge zu Kontakt-, Termin- und Bewerbungsanfragen.",
+    "kind": "plugin"
+  },
+  "exports": {
+    "./package.json": "./package.json",
+    "./strapi-admin": {
+      "source": "./admin/src/index.js",
+      "import": "./admin/src/index.js",
+      "require": "./admin/src/index.js",
+      "default": "./admin/src/index.js"
+    },
+    "./strapi-server": {
+      "source": "./strapi-server.js",
+      "import": "./strapi-server.js",
+      "require": "./strapi-server.js",
+      "default": "./strapi-server.js"
+    }
+  },
+  "scripts": {
+    "build": "echo 'Admin-Bundle wird durch Strapi gebaut.'"
+  },
+  "dependencies": {},
+  "peerDependencies": {
+    "@strapi/strapi": "^5.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-intl": "^6.0.0"
+  },
+  "keywords": ["strapi", "plugin", "anfrage", "upload"],
+  "license": "UNLICENSED"
+}

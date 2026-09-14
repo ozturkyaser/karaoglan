@@ -1,0 +1,147 @@
+{
+  "kind": "singleType",
+  "collectionName": "kontakt_pages",
+  "info": {
+    "singularName": "kontakt-page",
+    "pluralName": "kontakt-pages",
+    "displayName": "Kontakt-Seite",
+    "description": "Kontaktseite (kontakt.html) inkl. Formularen, Bürozeiten und Karten-Sektion. Telefon/Adresse/E-Mail kommen aus dem Single-Type „Stammdaten der Kanzlei“ (hart-gesperrt)."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": { "localized": true }
+  },
+  "attributes": {
+    "hero_overline": {
+      "type": "string",
+      "description": "Hero-Etikett (z. B. „Kontakt“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "hero_headline": {
+      "type": "string",
+      "required": true,
+      "description": "Hero-H1 (z. B. „Kontakt“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "hero_lead": {
+      "type": "text",
+      "description": "Unterzeile zum Hero (z. B. „Ihr Weg zu uns – wir legen großen Wert auf eine persönliche Betreuung.“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "intro_body": {
+      "type": "richtext",
+      "description": "Einleitungstext über dem Kontaktformular.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "form_overline": {
+      "type": "string",
+      "description": "Etikett über dem Formularbereich (z. B. „Schreiben Sie uns“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "form_headline": {
+      "type": "string",
+      "description": "Überschrift über dem Formularbereich (z. B. „Kontakt & Terminanfrage“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "form_intro": {
+      "type": "text",
+      "description": "Lead-Text neben dem Formular.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "form_termin_notice": {
+      "type": "text",
+      "description": "Hinweistext über dem Terminanfrage-Tab („Unverbindliche Terminanfrage – wir melden uns zur Bestätigung“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "office_hours_headline": {
+      "type": "string",
+      "description": "Überschrift des Bürozeiten-Blocks (z. B. „Bürozeiten“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "office_hours_rows": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blocks.repeater-item",
+      "description": "Bürozeiten-Tabelle. Feld `text` = Wochentag-Bereich (z. B. „Montag – Donnerstag“), Feld `detail` = Zeit-Angabe („nach Vereinbarung“, „geschlossen“). HART-GESPERRT.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "office_hours_hint": {
+      "type": "text",
+      "description": "Hinweistext unter der Bürozeiten-Tabelle (z. B. „Termine vereinbaren wir individuell – auch außerhalb der genannten Zeiten“). HART-GESPERRT.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "directions_overline": {
+      "type": "string",
+      "description": "Etikett des Anfahrtsblocks (z. B. „Standort“ oder „Anfahrt“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "directions_headline": {
+      "type": "string",
+      "description": "Überschrift des Anfahrtsblocks (z. B. „So finden Sie uns“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "directions_body": {
+      "type": "richtext",
+      "description": "Anfahrtsbeschreibung (ÖPNV, Parken, Lage). HART-GESPERRT.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "map_consent_text": {
+      "type": "text",
+      "description": "Hinweistext der 2-Klick-Kartenfreigabe (Datenschutz).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "map_address_hint": {
+      "type": "text",
+      "description": "Zusatzhinweis unter dem Karten-Consent (z. B. Adresse + Link „In neuem Tab öffnen“). HART-GESPERRT (Adresse).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "cta_overline": {
+      "type": "string",
+      "description": "Etikett des unteren CTA-Bandes.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "cta_headline": {
+      "type": "string",
+      "description": "Überschrift des CTA-Bandes (z. B. „Lieber direkt einen Termin vereinbaren?“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "cta_body": {
+      "type": "text",
+      "description": "Beschreibungstext des CTA-Bandes.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "hero_media_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"],
+      "description": "Foto im rechten Hero-Panel (page-hero__media) mit Farbübergang. Ersetzt beim Pflegen das statische Hero-Foto. Wird in die Media Library hochgeladen."
+    },
+    "hero_media_image_alt": {
+      "type": "string",
+      "description": "Alt-Text des Hero-Fotos (Screen-Reader, SEO — verbindlich, sobald ein Bild gepflegt wird).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "blocks": {
+      "type": "dynamiczone",
+      "components": [
+        "blocks.rich-text",
+        "blocks.card-grid",
+        "blocks.table-block",
+        "blocks.accordion-group",
+        "blocks.cta-band",
+        "blocks.feature-list"
+      ],
+      "description": "Zusätzliche, frei editierbare Inhaltsblöcke, die unter dem kuratierten Seiteninhalt (vor dem Abschluss-CTA/Footer) erscheinen. Reihenfolge = Anzeigereihenfolge. Ideal, damit der KI-Co-Autor ganze neue Abschnitte hinzufügen kann.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+
+    "seo": {
+      "type": "component",
+      "component": "seo.seo-meta",
+      "repeatable": false,
+      "pluginOptions": { "i18n": { "localized": true } }
+    }
+  }
+}

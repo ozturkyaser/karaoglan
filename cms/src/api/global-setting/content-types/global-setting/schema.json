@@ -1,0 +1,133 @@
+{
+  "kind": "singleType",
+  "collectionName": "global_settings",
+  "info": {
+    "singularName": "global-setting",
+    "pluralName": "global-settings",
+    "displayName": "Stammdaten der Kanzlei",
+    "description": "Kanzlei-weite Stammdaten: Name, Adresse, Telefon, E-Mail, Bürozeiten, Geokoordinaten, Standard-SEO und Logo. Diese Inhalte sind HART-GESPERRT gegen KI-Schreibzugriff (Headless-CMS-Plan §4.3) — die KI darf hier weder lesen noch schreiben."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": { "localized": true }
+  },
+  "attributes": {
+    "site_name": {
+      "type": "string",
+      "required": true,
+      "default": "Rechts- und Steuerkanzlei Karaoglan",
+      "description": "Name der Kanzlei (Wortmarke). HART-GESPERRT.",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "site_brand_short": {
+      "type": "string",
+      "default": "Karaoglan",
+      "description": "Kurzform der Wortmarke (Logo-Schriftzug, z. B. „Karaoglan“). HART-GESPERRT.",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "site_brand_sub": {
+      "type": "string",
+      "default": "Recht · Steuern",
+      "description": "Logo-Untertitel (z. B. „Recht · Steuern“). HART-GESPERRT.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "site_tagline": {
+      "type": "string",
+      "default": "Recht & Steuern aus einer Hand",
+      "description": "Slogan unter dem Logo / Header (max. 70 Zeichen).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "site_footer_intro": {
+      "type": "text",
+      "description": "Kurztext in der ersten Footer-Spalte (z. B. „Rechts- und Steuerkanzlei in Berlin – ganzheitliche Beratung in Recht und Steuern …“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "street": {
+      "type": "string",
+      "description": "Straße & Hausnummer. HART-GESPERRT.",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "postal_code": {
+      "type": "string",
+      "description": "Postleitzahl. HART-GESPERRT.",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "city": {
+      "type": "string",
+      "description": "Ort. HART-GESPERRT.",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "country_code": {
+      "type": "string",
+      "default": "DE",
+      "description": "ISO-Ländercode. HART-GESPERRT.",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "phone": {
+      "type": "string",
+      "description": "Telefonnummer der Kanzlei. HART-GESPERRT.",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "phone_label": {
+      "type": "string",
+      "description": "Anzeigeformat des Telefons (z. B. „+49 (0)30 – XXXXXXX“). HART-GESPERRT.",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "fax": {
+      "type": "string",
+      "description": "Faxnummer. HART-GESPERRT.",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "email_info": {
+      "type": "email",
+      "description": "Allgemeine Kontakt-E-Mail. HART-GESPERRT.",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "email_application": {
+      "type": "email",
+      "description": "Bewerbungs-E-Mail. HART-GESPERRT.",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "office_hours": {
+      "type": "text",
+      "description": "Kurzbeschreibung der Bürozeiten (z. B. „Mo–Fr nach Vereinbarung“). HART-GESPERRT.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "geo_lat": {
+      "type": "decimal",
+      "description": "Breitengrad für die Karte. HART-GESPERRT.",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "geo_lng": {
+      "type": "decimal",
+      "description": "Längengrad für die Karte. HART-GESPERRT.",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "favicon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images", "files"],
+      "description": "Favicon der Website (SVG bevorzugt)."
+    },
+    "logo_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"],
+      "description": "Optionales Logo-Bild (falls die Wortmarke nicht reicht). Bisher wird die Wortmarke via CSS gerendert."
+    },
+    "og_default_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"],
+      "description": "Standard-Social-Sharing-Bild (Open Graph / Twitter Card). 1200×630, PNG/JPG."
+    },
+    "default_seo": {
+      "type": "component",
+      "component": "seo.seo-meta",
+      "repeatable": false,
+      "description": "Standard-SEO-Werte (Title-Default, Description-Default, Canonical-Root)."
+    }
+  }
+}

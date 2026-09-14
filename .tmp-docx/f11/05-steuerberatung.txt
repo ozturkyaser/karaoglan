@@ -1,0 +1,19 @@
+[berschrift1] 5. Steuerberatung | Übersicht (steuerberatung.html)
+SEO-Title: Buchhaltung, Jahresabschluss und Steuererklärung Berlin | Kanzlei Karaoglan
+Meta-Description: Laufende steuerliche Betreuung in Berlin: Lohnbuchführung, Finanzbuchführung, Jahresabschluss und Steuererklärungen für Unternehmen und Privatpersonen.
+H1  Laufende steuerliche Betreuung  <<COLOR>>
+Subline: Buchhaltung, Abschluss und Erklärungen. Termingerecht und nachvollziehbar.
+Neben dem Steuerstreit übernehmen wir die laufenden steuerlichen Aufgaben für inhabergeführte Unternehmen, Selbständige und Privatpersonen: Lohnbuchführung, Finanzbuchführung, Jahresabschluss und Steuererklärungen. Als Rechtsanwälte dürfen wir Sie in Steuersachen unbeschränkt vertreten, von der Buchhaltung bis zum Finanzgericht. Ihr Vorteil: Wird aus der Buchhaltung ein Streit mit dem Finanzamt, bleibt Ihr Mandat in derselben Kanzlei.
+Die laufende Buchhaltung bearbeiten unsere Steuerfachangestellten unter der Verantwortung der Rechtsanwälte. Sie haben eine feste Ansprechperson, die Ihre Zahlen kennt, und dieselbe Kanzlei im Rücken, wenn das Finanzamt Fragen stellt. Buchhaltungsfragen besprechen wir mit Ihnen auf Deutsch, Türkisch oder Arabisch.
+Karte | Lohnbuchführung
+Monatliche Lohn- und Gehaltsabrechnung, Meldungen an Finanzamt und Sozialversicherung, Lohnkonten.
+Karte | Finanzbuchführung
+Laufende Buchhaltung, Umsatzsteuer-Voranmeldungen und betriebswirtschaftliche Auswertungen.
+Karte | Jahresabschluss
+Bilanz oder Einnahmenüberschussrechnung und betriebliche Steuererklärungen.
+Karte | Steuererklärung
+Einkommensteuererklärungen für Arbeitnehmer, Selbständige und Vermieter. Prüfung des Bescheids.
+[TECH] Den Satz "Maximieren Sie Ihre Steuervorteile" auf allen Seiten entfernen. Tippfehler im Staging: "So bleibt Ihnen den Rücken frei" entfällt mit dem neuen Text.
+CTA
+H2  Wir übernehmen Ihre laufende Buchhaltung  <<COLOR>>
+Sprechen Sie mit uns über die steuerliche Betreuung Ihres Unternehmens. Wir sagen Ihnen, was wir übernehmen und was es kostet.

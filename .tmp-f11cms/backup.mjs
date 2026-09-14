@@ -1,0 +1,12 @@
+import {writeFile} from 'node:fs/promises';
+const B='https://cms.omer.ventureyoungs.de/api';
+const T=process.env.T;
+const g=async(p)=>{const r=await fetch(B+p,{headers:{Authorization:`Bearer ${T}`}});const t=await r.text();return r.ok?JSON.parse(t).data:{__err:r.status,t:t.slice(0,200)};};
+const singles=['home-page','kanzlei-page','kontakt-page','karriere-page','links-page','tr-landing-page','global-setting','legal-impressum','legal-datenschutz'];
+const cols=['service-areas','service-details','job-postings','news-articles','nav-items','external-links','custom-pages','related-ctas'];
+const out={};
+for(const s of singles) out[s]=await g(`/${s}?locale=de&populate=*&status=draft`) ?? null;
+for(const c of cols) out[c]=await g(`/${c}?locale=de&populate=*&pagination[pageSize]=200&status=draft`);
+for(const c of ['external-links','news-articles','nav-items']) out[c+'__pub']=await g(`/${c}?populate=*&pagination[pageSize]=200`);
+await writeFile(new URL('./cms-backup-'+new Date().toISOString().slice(0,19).replace(/[:T]/g,'')+'.json',import.meta.url), JSON.stringify(out,null,2));
+console.log('Backup geschrieben.');

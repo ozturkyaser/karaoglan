@@ -1,0 +1,158 @@
+{
+  "kind": "singleType",
+  "collectionName": "tr_landing_pages",
+  "info": {
+    "singularName": "tr-landing-page",
+    "pluralName": "tr-landing-pages",
+    "displayName": "Türkische Landingpage",
+    "description": "Vollständige türkische Startseite (website/tr/index.html). Single-Type ohne i18n — alle Texte ausschließlich auf Türkisch."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": { "localized": false }
+  },
+  "attributes": {
+    "hero_overline": {
+      "type": "string",
+      "description": "Hero-Etikett auf Türkisch (z. B. „Berlin Hukuk ve Vergi Bürosu“)."
+    },
+    "hero_headline": {
+      "type": "string",
+      "required": true,
+      "description": "Hero-H1 auf Türkisch."
+    },
+    "hero_lead": {
+      "type": "text",
+      "description": "Hero-Lead-Text auf Türkisch."
+    },
+    "hero_primary_cta_label": {
+      "type": "string",
+      "description": "Primär-Button-Beschriftung (z. B. „Randevu talep et“)."
+    },
+    "hero_secondary_cta_label": {
+      "type": "string",
+      "description": "Sekundär-Button-Beschriftung (z. B. „Hizmetleri gör“)."
+    },
+    "hero_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"],
+      "description": "Hero-Bild der türkischen Landingpage."
+    },
+    "hero_image_alt": {
+      "type": "string",
+      "description": "Alt-Text des Hero-Bildes auf Türkisch."
+    },
+    "hero_trust_items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blocks.repeater-item",
+      "description": "Drei Vertrauens-Marker unter dem türkischen Hero."
+    },
+    "kanzlei_overline": {
+      "type": "string",
+      "description": "Etikett des Büro-Blocks (z. B. „Büro“)."
+    },
+    "kanzlei_headline": {
+      "type": "string",
+      "description": "Überschrift des Büro-Blocks („Avukat Ömer Karaoglan“). HART-GESPERRT."
+    },
+    "kanzlei_subtitle": {
+      "type": "string",
+      "description": "Untertitel zum Büro-Block (Berufsbezeichnung auf Türkisch). HART-GESPERRT."
+    },
+    "kanzlei_body": {
+      "type": "richtext",
+      "description": "Beschreibung des Büros auf Türkisch (Werdegang, Erfahrung). HART-GESPERRT."
+    },
+    "portrait_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"],
+      "description": "Porträt für die TR-Seite."
+    },
+    "portrait_alt": {
+      "type": "string",
+      "description": "Alt-Text des Porträts auf Türkisch."
+    },
+    "schwerpunkt_overline": {
+      "type": "string",
+      "description": "Etikett des Schwerpunkt-Blocks („Uzmanlık alanımız“)."
+    },
+    "schwerpunkt_headline": {
+      "type": "string",
+      "description": "Überschrift des Schwerpunkt-Blocks („Türk-Alman hukuki ve ticari ilişkiler“)."
+    },
+    "schwerpunkt_body": {
+      "type": "richtext",
+      "description": "Beschreibung des Schwerpunkts (Türkisch)."
+    },
+    "leistungen_overline": {
+      "type": "string",
+      "description": "Etikett der Leistungs-Sektion („Hizmetler“)."
+    },
+    "leistungen_headline": {
+      "type": "string",
+      "description": "Überschrift der Leistungs-Sektion."
+    },
+    "leistungen_lead": {
+      "type": "text",
+      "description": "Einleitungstext zur Leistungs-Sektion."
+    },
+    "leistungen_items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blocks.repeater-item",
+      "description": "Vier Leistungs-Kacheln auf Türkisch (Titel + Kurzbeschreibung)."
+    },
+    "leistungen_footnote": {
+      "type": "text",
+      "description": "Hinweistext unter der Leistungs-Übersicht (z. B. „Detaylar Almanca web sayfamızda“)."
+    },
+    "form_overline": {
+      "type": "string",
+      "description": "Etikett über dem Kontakt-Formular („Bize yazın“)."
+    },
+    "form_headline": {
+      "type": "string",
+      "description": "Überschrift des Formularbereichs („Randevu talebi“)."
+    },
+    "form_intro_notice": {
+      "type": "text",
+      "description": "Hinweistext über dem Formular („Bağlayıcı olmayan randevu talebi“)."
+    },
+    "cta_overline": {
+      "type": "string",
+      "description": "Etikett des unteren CTA-Bandes."
+    },
+    "cta_headline": {
+      "type": "string",
+      "description": "Überschrift des CTA-Bandes."
+    },
+    "cta_body": {
+      "type": "text",
+      "description": "Beschreibungstext des CTA-Bandes."
+    },
+    "blocks": {
+      "type": "dynamiczone",
+      "components": [
+        "blocks.rich-text",
+        "blocks.card-grid",
+        "blocks.table-block",
+        "blocks.accordion-group",
+        "blocks.cta-band",
+        "blocks.feature-list"
+      ],
+      "description": "Zusätzliche, frei editierbare Inhaltsblöcke, die unter dem kuratierten Seiteninhalt (vor dem Abschluss-CTA/Footer) erscheinen. Reihenfolge = Anzeigereihenfolge. Ideal, damit der KI-Co-Autor ganze neue Abschnitte hinzufügen kann.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+
+    "seo": {
+      "type": "component",
+      "component": "seo.seo-meta",
+      "repeatable": false
+    }
+  }
+}

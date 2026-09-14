@@ -1,0 +1,137 @@
+{
+  "kind": "collectionType",
+  "collectionName": "service_areas",
+  "info": {
+    "singularName": "service-area",
+    "pluralName": "service-areas",
+    "displayName": "Leistungsbereich",
+    "description": "Übergeordneter Leistungsbereich (Übersichtsseite): Recht, Steuern, Steuerberatung, Türkisches Recht. Einzelne Detail-Leistungen liegen unter „Leistung (Detail)“."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": { "localized": true }
+  },
+  "attributes": {
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true,
+      "description": "URL-Slug (z. B. „recht“, „steuern“, „steuerberatung“, „tuerkisches-recht“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "title": {
+      "type": "string",
+      "required": true,
+      "description": "Titel der Bereichsseite (H1 des Bereich-Heros, z. B. „Leistungen im Bereich Recht“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "subtitle": {
+      "type": "string",
+      "description": "Unterzeile zum Hero-Titel.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "section_overline": {
+      "type": "string",
+      "description": "Etikett über dem Einleitungs-Block der Bereichsseite (z. B. „Recht“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "section_headline": {
+      "type": "string",
+      "description": "Überschrift im Einleitungs-Block (z. B. „Vier Rechtsgebiete, ein Ansprechpartner“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "intro": {
+      "type": "richtext",
+      "description": "Einleitungstext der Bereichsseite über den Kacheln (1–2 Absätze).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "card_text": {
+      "type": "text",
+      "description": "Kurztext für die Leistungs-Kachel auf der Startseite und im Mega-Menü.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "card_title": {
+      "type": "string",
+      "description": "Kurztitel der Kachel (oft kürzer als der Hero-Titel, z. B. „Recht“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "feature_text": {
+      "type": "text",
+      "description": "Beschreibungstext der Feature-Karte im Mega-Menü („Spezialgebiet …“) — nur für `tuerkisch`.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "cta_overline": {
+      "type": "string",
+      "description": "Etikett des unteren CTA-Bandes der Bereichsseite.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "cta_headline": {
+      "type": "string",
+      "description": "Überschrift des unteren CTA-Bandes (z. B. „Sie haben ein rechtliches Anliegen?“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "cta_body": {
+      "type": "text",
+      "description": "Beschreibungstext des CTA-Bandes.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "order": {
+      "type": "integer",
+      "default": 0,
+      "description": "Sortierreihenfolge (1 = oben).",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "area_color": {
+      "type": "enumeration",
+      "enum": ["recht", "steuern", "steuerberatung", "tuerkisch"],
+      "description": "Akzentfarben-Bezug (steuert Farbe der Karte / Trennlinie).",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "service_details": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::service-detail.service-detail",
+      "mappedBy": "service_area"
+    },
+    "hero_media_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"],
+      "description": "Foto im rechten Hero-Panel (page-hero__media) mit Farbübergang. Ersetzt beim Pflegen das statische Hero-Foto. Wird in die Media Library hochgeladen."
+    },
+    "hero_media_image_alt": {
+      "type": "string",
+      "description": "Alt-Text des Hero-Fotos (Screen-Reader, SEO — verbindlich, sobald ein Bild gepflegt wird).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "content_figures": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blocks.content-figure",
+      "description": "Text-neben-Bild-Blöcke (content-figure) im Wechsel. Reihenfolge = Reihenfolge auf der Seite (oben nach unten). Bild, Alt-Text und optionale Bildunterschrift werden ins bestehende Layout injiziert.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "blocks": {
+      "type": "dynamiczone",
+      "components": [
+        "blocks.rich-text",
+        "blocks.card-grid",
+        "blocks.table-block",
+        "blocks.accordion-group",
+        "blocks.cta-band",
+        "blocks.feature-list"
+      ],
+      "description": "Zusätzliche, frei editierbare Inhaltsblöcke, die unter dem kuratierten Seiteninhalt (vor dem Abschluss-CTA/Footer) erscheinen. Reihenfolge = Anzeigereihenfolge. Ideal, damit der KI-Co-Autor ganze neue Abschnitte hinzufügen kann.",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+
+    "seo": {
+      "type": "component",
+      "component": "seo.seo-meta",
+      "repeatable": false,
+      "pluginOptions": { "i18n": { "localized": true } }
+    }
+  }
+}

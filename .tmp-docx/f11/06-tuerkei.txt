@@ -1,0 +1,33 @@
+[berschrift1] 6. Mandate mit Türkei-Bezug (tuerkisches-recht.html)
+[TECH] Diese Seite läuft im Staging noch mit altem Layout (Text-Logo, andere Farbe #15233B). Auf das aktuelle Template umstellen. URL bleibt aus SEO-Gründen.
+SEO-Title: Deutsch-türkische Rechtsberatung Berlin | Recht und Steuern | Kanzlei Karaoglan
+Meta-Description: Deutsch-türkischer Rechts- und Wirtschaftsverkehr in Berlin: Gründung und Niederlassung in Deutschland, Verträge, Erbfälle und Steuern mit Türkei-Bezug. Beratung auf Deutsch und Türkisch.
+Label: Schwerpunkt der Kanzlei
+H1  Recht und Steuern mit Türkei-Bezug  <<COLOR>>
+Subline: Für Sachverhalte, die Deutschland und die Türkei berühren. Auf Deutsch und Türkisch.
+H2  Zwei Länder, ein Ansprechpartner in Berlin  <<COLOR>>
+Unternehmen, Familien und Privatpersonen mit Verbindungen in die Türkei stehen vor Fragen, die eine Rechtsordnung allein nicht beantwortet. Wo gründe ich? Wo zahle ich Steuern? Welches Recht gilt für den Vertrag? Wie wird ein Erbe in beiden Ländern besteuert?
+Wir beraten zum deutschen Recht und zum deutschen Steuerrecht und haben dabei die türkische Seite im Blick. Die Beratung führen wir auf Deutsch oder Türkisch.
+H3  Zur Einordnung  <<COLOR>>
+Wir sind in Deutschland als Rechtsanwälte zugelassen und beraten zum deutschen Recht. Fragen, die allein das türkische Recht betreffen, etwa Verfahren vor türkischen Gerichten oder Registern, bearbeiten wir gemeinsam mit unserer Partnerkanzlei in der Türkei. Ihr Ansprechpartner bleibt in Berlin.
+H2  Womit wir Sie unterstützen  <<COLOR>>
+Unternehmen
+Gründung einer GmbH, Zweigniederlassung oder Betriebsstätte in Deutschland durch türkische Unternehmen. Handelsregister, Gewerbeanmeldung und steuerliche Erfassung.
+Verträge und Warenverkehr
+Liefer- und Vertriebsverträge, Rechtswahl und Gerichtsstand, Streit über Mängel und Zahlungen.
+Erbschaft und Schenkung
+Erbfälle und Schenkungen mit Vermögen in beiden Ländern. Zwischen Deutschland und der Türkei gibt es kein Doppelbesteuerungsabkommen für die Erbschaftsteuer. (Link: Erbschaft- und Schenkungsteuer)
+Steuern
+Einkünfte, Konten und Immobilien in der Türkei, Erklärungspflichten in Deutschland, Doppelbesteuerungsabkommen, Wegzug.
+H2  Türkçe danışmanlık  <<COLOR>>
+Für türkischsprachige Mandantinnen und Mandanten gibt es eine eigene Übersichtsseite auf Türkisch.
+Button: Türkçe sayfaya git → tr/index.html
+FAQ
+Beraten Sie auch zum türkischen Recht?
+Unser Schwerpunkt ist das deutsche Recht und Steuerrecht mit Bezug zur Türkei. Wo türkisches Recht entscheidet, arbeiten wir mit unserer Partnerkanzlei in der Türkei zusammen und koordinieren das Mandat von Berlin aus.
+Kann ein türkisches Unternehmen in Deutschland eine GmbH gründen?
+Ja. Eine ausländische Gesellschaft kann Gesellschafterin einer deutschen GmbH sein. Erforderlich sind ein notariell beurkundeter Gesellschaftsvertrag, die Einzahlung des Stammkapitals und die Eintragung ins Handelsregister. Für den Geschäftsführer sind je nach Wohnsitz und Staatsangehörigkeit aufenthaltsrechtliche Fragen zu klären.
+CTA
+H2  Eine Rechtsfrage mit Türkei-Bezug?  <<COLOR>>
+Sprechen Sie mit uns. Auf Deutsch oder auf Türkisch.
+[TECH] Entfernen: "Wir zeichnen uns durch die Gründung zahlreicher Firmen, Zweigniederlassungen, Filialen und einfacher Repräsentanzen in der Türkei und in Deutschland aus", "Spezialgebiet der Kanzlei", "sind wir die richtigen Ansprechpartner", Karte "Türkisches Recht".

@@ -1,0 +1,31 @@
+[berschrift1] 0. Globale Elemente (alle Seiten)
+Kanzleiname (Logo, Header, Footer, og:site_name, Copyright, Impressum)
+Anwalts- und Steuerkanzlei Karaoglan
+Kurzform in SEO-Titeln, weil dort die Zeichenzahl begrenzt ist: Kanzlei Karaoglan
+[TECH] BEDINGUNG ZUR FIRMIERUNG, zwingend umsetzen. Der BGH hat die Bezeichnung "Anwalts- und Steuerkanzlei" nur deshalb zugelassen, weil im selben Briefkopf die Namen der Berufsträger mit ihren Berufsbezeichnungen standen (BGH, Urt. v. 19.04.2001 – I ZR 46/99). Überall dort, wo der Kanzleiname erscheint, müssen deshalb auch die Berufsbezeichnungen erscheinen:
+[Listenabsatz] Logo im Header jeder Seite: direkt unter oder neben dem Schriftzug die Zeile "Rechtsanwälte Karaoglan und Kuzu", in kleinerer Schrift, fest mit dem Logo verbunden
+[Listenabsatz] Footer jeder Seite: unter dem Kanzleinamen die Zeile "Rechtsanwalt Ömer Karaoglan | Rechtsanwalt Onur Kuzu"
+[Listenabsatz] Meta-Descriptions, og:site_name und Social-Media-Vorschauen: dort erscheint der Name ohne die Seite ringsum, deshalb muss das Wort "Rechtsanwälte" im Text vorkommen
+[Listenabsatz] Briefkopf, Kanzleischild, Stempel, Visitenkarten, Social-Media-Profile: gleiche Regel
+[Listenabsatz] Kein Hinweis, der einen Steuerberater oder eine Steuerberatungsgesellschaft nahelegt
+Steht der Name isoliert ohne diesen Zusatz, entfällt die Grundlage der Entscheidung.
+[TECH] Zwei Logovarianten anlegen. Volle Variante "Anwalts- und Steuerkanzlei Karaoglan" mit der Subline "Rechtsanwälte Karaoglan und Kuzu" für Header, Briefkopf, Kanzleischild und Visitenkarten. Kompakte Variante ohne den Steuerzusatz, nur Wortmarke oder Siegel, für Favicon, Stempel, Social-Media-Avatar und alle Flächen, auf denen die Subline nicht lesbar mitläuft. Der Steuerzusatz darf nie ohne die Berufsbezeichnung erscheinen.
+[TECH] "Rechts- und Steuerkanzlei Karaoglan" überall ersetzen, auch in Meta-Tags und im Copyright.
+Footer-Claim
+Kanzlei in Berlin-Wilmersdorf für Recht und Steuern. Schwerpunkt im deutsch-türkischen Rechts- und Wirtschaftsverkehr.
+Footer-Kontakt
+Anwalts- und Steuerkanzlei Karaoglan
+Rechtsanwalt Ömer Karaoglan | Rechtsanwalt Onur Kuzu
+Wittelsbacherstraße 18
+10707 Berlin
+Telefon: 030 232582520
+E-Mail: info@ra-karaoglan.de
+Termine nach Vereinbarung
+[TECH] Footer zeigt "+49 (0)30 – XXXXXXX". Auf tuerkisches-recht.html zeigt der tel:-Link auf +49XXXXXXXX. Überall dieselbe geprüfte Nummer einsetzen.
+Footer-Links Leistungen: Recht | Steuern | Steuerberatung | Türkei-Bezug
+Footer-Links Kanzlei: Über die Kanzlei | Karriere | Aktuelles | Kontakt
+Navigation [TECH]
+Mobile Navigation: "Steuern" samt Unterseiten und "Deutsch-Türkisch" fehlen, ergänzen.
+"Links" aus der Hauptnavigation entfernen.
+Label "Türkisches Recht" überall ersetzen: Navigation "Türkei-Bezug", Footer und Formulare "Mandate mit Türkei-Bezug".
+Mega-Menü-Teaser: "Deutsch-türkischer Wirtschafts- und Rechtsverkehr. Ein Schwerpunkt der Kanzlei."

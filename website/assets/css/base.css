@@ -63,6 +63,13 @@ h1, h2, h3, h4 {
   hyphens: auto;
 }
 
+/* Silbentrennung nur auf schmalen Viewports. Ab Tablet-Breite trennen die langen
+   Überschriften der Fassung 11 ("Recht und Steuern mit Türkei-Bezug") sonst mitten
+   im Wort — das wirkt auf einer Kanzlei-Seite unsauber. */
+@media (min-width: 768px) {
+  h1, h2, h3, h4 { hyphens: manual; }
+}
+
 h1 { font-size: var(--fs-h1); line-height: var(--lh-h1); }
 h2 { font-size: var(--fs-h2); line-height: var(--lh-h2); }
 h3 { font-size: var(--fs-h3); line-height: var(--lh-h3); }
@@ -168,6 +175,9 @@ strong, b { font-weight: 700; }
 
 /* --- Grid-Helfer --- */
 .grid { display: grid; gap: var(--space-lg); }
+/* Grid-Kinder duerfen unter ihre min-content-Breite schrumpfen — schuetzt
+   generell vor Horizontal-Ueberstand durch lange, umbrucharme Woerter. */
+.grid > * { min-width: 0; }
 
 .grid--2 { grid-template-columns: repeat(2, 1fr); }
 .grid--3 { grid-template-columns: repeat(3, 1fr); }

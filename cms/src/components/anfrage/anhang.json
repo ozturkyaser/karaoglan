@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_anfrage_anhaenge",
+  "info": {
+    "displayName": "Anhang (vertraulich)",
+    "icon": "paperClip",
+    "description": "Metadaten einer zur Anfrage hochgeladenen Datei. Die Datei selbst liegt NICHT in der Medienbibliothek und NICHT im öffentlichen uploads-Ordner, sondern in der privaten Ablage cms/.private-uploads/anfragen/. Herunterladen nur über die Aktion „Anhänge (vertraulich)“ im Edit-View — die verlangt einen Admin-Login."
+  },
+  "options": {},
+  "attributes": {
+    "dateiname": {
+      "type": "string",
+      "description": "Ursprünglicher Dateiname, wie ihn die absendende Person hochgeladen hat (bereinigt)."
+    },
+    "typ": {
+      "type": "string",
+      "description": "Erkannter Dateityp (MIME), z. B. application/pdf."
+    },
+    "groesse_bytes": {
+      "type": "integer",
+      "description": "Dateigröße in Bytes."
+    },
+    "ablage": {
+      "type": "string",
+      "description": "Relativer Pfad in der privaten Ablage (Zufallsname). Nur intern — es gibt keine öffentliche URL zu dieser Datei."
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "kind": "collectionType",
+  "collectionName": "nav_items",
+  "info": {
+    "singularName": "nav-item",
+    "pluralName": "nav-items",
+    "displayName": "Navigations-Eintrag",
+    "description": "Einzelner Eintrag der Navigation — Header, Footer, Mega-Menü oder Mobile-Menü. Sortierung über `order` innerhalb des Bereichs."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": { "localized": true }
+  },
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true,
+      "description": "Anzeigetext des Menüpunkts (z. B. „Kanzlei“, „Leistungen“, „Kontakt“).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "target_slug": {
+      "type": "string",
+      "description": "Interne Ziel-Seite (Datei ohne .html, z. B. „kanzlei“, „recht-arbeitsrecht“). Wird im Frontend zur Linkadresse.",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "external_url": {
+      "type": "string",
+      "description": "Externe URL — alternativ zu `target_slug` (z. B. für Datenschutz-Subdomain).",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "area": {
+      "type": "enumeration",
+      "enum": ["header", "footer-leistungen", "footer-kanzlei", "footer-rechtliches", "mega-menu", "mobile"],
+      "required": true,
+      "description": "Anzeige-Bereich. „footer-leistungen“ / „footer-kanzlei“ / „footer-rechtliches“ entsprechen den drei Footer-Spalten.",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "mega_column": {
+      "type": "enumeration",
+      "enum": ["recht", "steuern", "steuerberatung", "tuerkisch"],
+      "description": "Nur bei area = „mega-menu“: Spaltenzuordnung im Mega-Menü.",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "mega_feature_text": {
+      "type": "text",
+      "description": "Beschreibungstext für die Feature-Spalte im Mega-Menü (nur bei area=mega-menu + tuerkisch).",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "order": {
+      "type": "integer",
+      "default": 0,
+      "description": "Sortierreihenfolge innerhalb des Bereichs.",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "is_header_link": {
+      "type": "boolean",
+      "default": false,
+      "description": "Top-Level-Header-Link (für Mobile-Menü-Gruppen relevant)."
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true,
+      "description": "Ist dieser Menüpunkt aktiv eingeblendet?"
+    }
+  }
+}

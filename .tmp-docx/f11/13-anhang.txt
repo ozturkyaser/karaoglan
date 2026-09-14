@@ -1,0 +1,51 @@
+[berschrift1] Anhang: Offene Punkte vor Go-Live
+Nr.  <<COLOR>>
+Punkt  <<COLOR>>
+Seite  <<COLOR>>
+Blocker  <<COLOR>>
+Status  <<COLOR>>
+1
+Ist Sami Matar angestellt oder externer Dienstleister mit eigenem Büro? Bei externer Tätigkeit braucht es vor dem ersten Mandantenkontakt eine Verschwiegenheitsvereinbarung in Textform (§ 43e BRAO), und die Teamdarstellung muss die Art der Zusammenarbeit erkennen lassen
+Kanzlei
+ja
+offen
+2
+Name und Anschrift Berufshaftpflichtversicherer, räumlicher Geltungsbereich
+Impressum
+ja
+wird gemacht
+3
+Hoster, Logfile-Dauer, Kartenanbieter, Löschfrist Anfragen
+Datenschutz
+ja
+wird gemacht
+4
+Verschwiegenheitsvereinbarung in Textform (§ 43e BRAO) und AV-Vertrag mit Agentur/CMS-Betreiber
+intern
+ja
+offen
+5
+Firmierung: zwei Logovarianten anlegen (siehe Kapitel 0). Der Steuerzusatz nur mit Subline "Rechtsanwälte Karaoglan und Kuzu", kompakte Variante ohne Steuerzusatz für Favicon, Stempel und Social-Media-Avatar
+global
+ja
+offen
+6
+Einwilligung von Sami Matar für Name und Foto auf der Website, in Textform, widerruflich
+Kanzlei
+ja
+offen
+7
+Spricht Sami Matar außer Deutsch und Arabisch weitere Sprachen? Betrifft nur sein Kurzprofil
+Startseite
+nein
+offen
+8
+Fotos aller drei Teammitglieder
+Kanzlei, Startseite
+nein
+offen
+9
+Aktuelles-Block bleibt ausgeblendet, bis drei geprüfte Beiträge stehen
+Startseite, Aktuelles
+nein
+offen

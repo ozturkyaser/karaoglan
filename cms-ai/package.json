@@ -1,0 +1,21 @@
+{
+  "name": "karaoglan-cms-ai",
+  "private": true,
+  "version": "0.3.0",
+  "description": "Kleiner Node-Service: nimmt KI-Schreibanfragen aus dem Strapi-Admin entgegen, ruft die Google-Gemini-API, schreibt Drafts zurück nach Strapi, loggt in ai-edit-log.",
+  "type": "module",
+  "main": "src/server.mjs",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "dev": "node --watch src/server.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "^0.7.0",
+    "express": "^4.19.0",
+    "morgan": "^1.10.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "UNLICENSED"
+}

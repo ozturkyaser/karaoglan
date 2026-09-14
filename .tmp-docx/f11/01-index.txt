@@ -1,0 +1,80 @@
+[berschrift1] 1. Startseite (index.html)
+SEO-Title: Kanzlei Karaoglan Berlin | Rechtsanwälte für Recht und Steuern
+Meta-Description: Anwalts- und Steuerkanzlei Karaoglan in Berlin: Rechtsanwälte für Recht und Steuern aus einer Hand. Für kleine und mittlere Unternehmen und Privatpersonen. Steuerstreit, Gesellschaftsrecht, Unfallregulierung und Türkei-Bezug.
+H1  Recht und Steuern aus einer Hand  <<COLOR>>
+Subline: Wir verbinden rechtliche und steuerliche Beratung. Für inhabergeführte Unternehmen, Selbständige und Privatpersonen. In Berlin und mit Bezug zur Türkei.
+Buttons: Termin anfragen | Leistungen ansehen
+Trust-Leiste
+Tätigkeitsschwerpunkt Steuerrecht
+Standort Berlin-Wilmersdorf
+Wir sprechen Deutsch, Türkisch, Englisch und Arabisch
+Persönlich und diskret
+[TECH] Alt-Text Hero-Bild: "Fassade eines Berliner Altbaus". Der Text "Gestalteter Platzhalter" muss raus.
+Block "Aus einer Hand"
+Willkommen in der Anwalts- und Steuerkanzlei Karaoglan. Als Rechtsanwälte beraten und vertreten wir inhabergeführte Unternehmen, Selbständige und Privatpersonen in rechtlichen und steuerlichen Fragen.
+Viele Probleme haben eine rechtliche und eine steuerliche Seite. Ein Aufhebungsvertrag regelt die Abfindung und bestimmt zugleich, wie viel davon nach Steuern bleibt. Eine Übertragung von GmbH-Anteilen ist Gesellschaftsrecht und Schenkungsteuer in einem. Wir prüfen beide Seiten von Anfang an. Sie brauchen für Ihr Anliegen keine zweite Kanzlei.
+Wo es sinnvoll ist, lösen wir Ihr Anliegen außergerichtlich. Wo es nötig ist, vertreten wir Sie vor Finanzamt, Behörden und Gerichten.
+Für Spezialfragen arbeiten wir mit ausgewählten Steuerberatern und Kollegen zusammen.
+Leistungen
+H2  Beratungsbereiche der Kanzlei  <<COLOR>>
+Intro: Vier Schwerpunkte für Unternehmen und Privatpersonen.
+Karte 1 | Unternehmen und Selbständige
+Gründung, Gesellschaftsverträge, Geschäftsführerhaftung, Arbeitsrecht für Arbeitgeber, Buchhaltung und Jahresabschluss. Für Handel, Handwerk, Gastronomie, Dienstleister sowie Taxi- und Mietwagenbetriebe.
+Link: Unternehmerberatung ansehen → recht-handels-gesellschaftsrecht.html
+Karte 2 | Privatpersonen
+Steuererklärung und Einspruch, Erbschaft und Schenkung, Unfallregulierung, Verträge und Forderungen, Strafverfahren.
+Link: Leistungen für Privatpersonen → recht.html
+Karte 3 | Steuerrecht und Steuerstreit
+Einspruch, Betriebsprüfung, Finanzgericht, Erbschaft- und Schenkungsteuer und Steuerstrafrecht.
+Link: Steuerrecht ansehen → steuern.html
+Karte 4 | Türkei-Bezug
+Rechtliche und steuerliche Fragen, die Deutschland und die Türkei berühren. Beratung auf Deutsch und Türkisch.
+Link: Mehr erfahren → tuerkisches-recht.html
+Textlink unter den Karten: Alle Rechtsgebiete im Überblick → recht.html
+Karriere-Teaser
+H2  Werden Sie Teil unseres Teams  <<COLOR>>
+Wir suchen Steuerfachangestellte und Verstärkung für unser Sekretariat. Sie arbeiten in einem kleinen Team in Berlin-Wilmersdorf und von Anfang an nah an echten Mandaten.
+Drei Wertebausteine
+Rechtliche Klarheit
+Wir ordnen Ihren Fall ein und sagen Ihnen offen, welche Schritte sinnvoll sind und wo die Risiken liegen. Auch dann, wenn sich ein Verfahren nicht lohnt.
+Fristen im Blick
+Im Steuer- und Arbeitsrecht entscheiden oft wenige Wochen. Wir prüfen die Fristen zuerst und halten Sie über jeden Verfahrensschritt auf dem Laufenden.
+Steuerliches Fachwissen
+Steuerrecht ist ein Schwerpunkt der Kanzlei. Wir zeigen Ihnen Pflichten und Gestaltungsspielräume und vertreten Sie, wenn es mit dem Finanzamt zum Streit kommt.
+Schwerpunkt-Block
+H2  Recht und Steuern mit Türkei-Bezug  <<COLOR>>
+Unternehmen und Familien mit Verbindungen in beide Länder stehen vor Fragen, die eine Rechtsordnung allein nicht beantwortet. Wir beraten zum deutschen Recht und Steuerrecht mit Blick auf die Türkei. Auf Deutsch und auf Türkisch.
+[Listenabsatz] Gründung und Niederlassung türkischer Unternehmen in Deutschland
+[Listenabsatz] Erbfälle und Schenkungen mit Vermögen in beiden Ländern
+[Listenabsatz] Einkünfte und Konten in der Türkei: Erklärungspflichten in Deutschland
+Button: Mehr erfahren → tuerkisches-recht.html
+Arbeitsweise
+H2  Klarer Ablauf. Persönliche Beratung.  <<COLOR>>
+01 Anfrage
+Sie schildern Ihr Anliegen telefonisch oder über das Kontaktformular.
+02 Erste Einordnung
+Wir prüfen Fristen, Dringlichkeit und welche Unterlagen wir benötigen.
+03 Beratungsgespräch
+Wir besprechen Sachverhalt, Risiken, Handlungsoptionen und die voraussichtlichen Kosten.
+04 Umsetzung
+Wir vertreten Ihre Interessen außergerichtlich, gegenüber Behörden oder vor Gericht.
+Team-Block (ersetzt den bisherigen Einzelblock "Rechtsanwalt Ömer Karaoglan")
+H2  Ihre Ansprechpartner  <<COLOR>>
+Ömer Karaoglan
+Rechtsanwalt | Kanzleiinhaber
+Steuerrecht, Gesellschaftsrecht und Sachverhalte mit Türkei-Bezug. Referendariat am Kammergericht Berlin mit Station im Finanzamt. Berät auf Deutsch, Türkisch und Englisch.
+Onur Kuzu
+Rechtsanwalt
+Arbeitsrecht, Verkehrsunfälle und allgemeines Zivilrecht. Referendariat am Kammergericht Berlin, zuvor Syndikusrechtsanwalt bei einem kommunalen Arbeitgeberverband. Berät auf Deutsch, Türkisch und Englisch.
+Sami Matar
+Steuerfachangestellter
+Finanz- und Lohnbuchhaltung. Langjährig in Berliner Kanzleien tätig, dort auch zuständig für Digitalisierung und Arbeitsabläufe. Spricht Deutsch und Arabisch. [PRÜFEN: weitere Sprachen?]  <<HL>>
+Button: Mehr über die Kanzlei → kanzlei.html
+[TECH] Die Liste "Rechtsanwalt seit 2021 / Fachanwalt für Steuerrecht seit 2025" ersatzlos löschen.
+Aktuelles-Block
+[TECH] Bis zum Launch ausblenden. Die drei Teaser (Einspruch, Betriebsprüfung, GmbH-Gründung) verlinken auf keine existierenden Beiträge. Wieder einblenden, sobald drei geprüfte Beiträge online sind.
+Kontakt-Block
+H2  Sie haben ein rechtliches oder steuerliches Anliegen?  <<COLOR>>
+Schildern Sie uns Ihr Anliegen. Wir melden uns zeitnah mit einer ersten Einschätzung zum weiteren Vorgehen.
+Buttons: Anliegen vertraulich schildern → kontakt.html | 030 232582520 (tel:-Link)
+[TECH] Der zweite Button "Kontakt aufnehmen" zeigt derzeit auf steuern.html.

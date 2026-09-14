@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_blocks_cta_bands",
+  "info": {
+    "displayName": "CTA-Band",
+    "description": "Dunkles Aufruf-Band am Ende eines Abschnitts (Call-to-Action). Überschrift + Text + ein Button, der auf eine andere Seite verlinkt. Z. B. „Sie haben ein ähnliches Anliegen? — Termin anfragen“."
+  },
+  "options": {},
+  "attributes": {
+    "overline": {
+      "type": "string",
+      "description": "Kleines Etikett über der Überschrift (z. B. „Kontakt“)."
+    },
+    "headline": {
+      "type": "string",
+      "required": true,
+      "description": "Hauptüberschrift des CTA-Bandes (z. B. „Sie haben eine konkrete Frage?“)."
+    },
+    "body": {
+      "type": "text",
+      "description": "Beschreibungstext unter der Überschrift."
+    },
+    "button_text": {
+      "type": "string",
+      "description": "Beschriftung des Buttons (z. B. „Termin anfragen“). Nur wirksam zusammen mit button_slug."
+    },
+    "button_slug": {
+      "type": "string",
+      "description": "Link-Ziel des Buttons: interner Seiten-Slug (Datei ohne .html, z. B. „kontakt“). Default ist die Kontaktseite, wenn leer."
+    }
+  }
+}

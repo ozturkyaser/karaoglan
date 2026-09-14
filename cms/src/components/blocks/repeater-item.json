@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_blocks_repeater_items",
+  "info": {
+    "displayName": "Listen-Eintrag",
+    "description": "Generischer Listen-Eintrag (Haupttext + optionaler Untertext). Wird für Trust-Marker, USP-Punkte, Karriere-Vorteile, Bürozeiten-Tabelle und Werdegangs-Stationen verwendet."
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string",
+      "required": true,
+      "description": "Haupttext / Titel des Eintrags (z. B. „Fachanwalt für Steuerrecht“, „Mo – Do“, oder „Rechtliche Klarheit“)."
+    },
+    "detail": {
+      "type": "text",
+      "description": "Optionaler Untertext / Beschreibung — z. B. die Erklärung zum USP-Punkt oder die Uhrzeit der Bürozeit."
+    }
+  }
+}
