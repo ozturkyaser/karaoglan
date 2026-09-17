@@ -15,6 +15,30 @@ Gegenprobe läuft `node scripts/check-f11.mjs` — das Skript sucht Resttreffer 
 Formulierungen und prüft die beiden BGH-Pflichtelemente auf allen 31 deutschen Seiten.
 Stand 14.09.2026: **0 Resttreffer, beide Pflichtelemente vollständig.**
 
+**Livegang der Fassung 11 (14.09.2026):** Der Stand ist auf der Demo-Domain
+https://omer.ventureyoungs.de **ausgerollt**. Ablauf: Repo-Snapshot nach
+`/var/www/omerkara-src/` gespiegelt (inkl. der neuen Strapi-Schemas), `companions.sh` mit
+`NODE_OPTIONS=--max-old-space-size=3072` gelaufen (Admin-Build 143 s, kein OOM, 324 Dateien
+in `cms/build/`), Strapi anschließend **explizit neu gestartet** — `enable --now` startet einen
+bereits laufenden Dienst nicht neu, ohne Restart migrieren die neuen Felder nicht.
+`post-deploy.sh` hat danach 30 Seiten mit 1100 Feldern aus der Live-Strapi gebaut
+(30 Felder über den statischen Fallback) und nach `/var/www/omerkara/` gespiegelt.
+Gegenprobe: `check-f11.mjs` gegen die **heruntergeladenen Live-Seiten** → 0 Resttreffer,
+31/31 Seiten HTTP 200, Impressum und Datenschutz tragen die Fassung-11-Prosa (der befürchtete
+Rückfall auf Fassung-10-Text aus dem Produktiv-Strapi ist **nicht** eingetreten).
+Die freie `blocks`-Zone antwortet jetzt mit 200 statt 400, das SEO-Description-Limit steht auf 320.
+
+**Nachzug der beiden langen Meta-Descriptions (14.09.2026):** Startseite (225 Zeichen) und
+`recht.html` (223 Zeichen) lagen über dem alten 200-Zeichen-Limit der Komponente `seo.seo-meta`
+und standen deshalb im CMS leer — der Build fiel dort auf den statischen Wert zurück. Nach dem
+Anheben des Limits auf 320 wurden beide Felder mit
+`SEO_DESC_MAX=320 node cms/scripts/sync-f11-to-cms.mjs --only=home,areas` ins Produktiv-CMS
+geschrieben (über einen temporären Full-Access-Token, der danach wieder gelöscht wurde).
+Ergebnis des folgenden Rebuilds: **1102 Felder aus Strapi statt 1100, nur noch 28 statt 30
+Fallbacks**; die ausgelieferten Seiten sind byte-identisch geblieben (gleiche Prüfsumme vor und
+nach dem Lauf), `scripts/diff-html.mjs` auf dem Server meldet **30 OK · 0 DIFF · 0 MISSING**.
+Damit sind diese beiden Meta-Texte jetzt auch im Admin pflegbar.
+
 ---
 
 ## 0. Was das Dokument grundsätzlich sagt
@@ -326,22 +350,28 @@ laufen lassen. Die Aktuelles-Beiträge liegen ausschließlich in Strapi (`news-a
 - [x] **B-38** Intro-Text ersetzt: „Hier informieren wir über Entwicklungen im Recht und
       Steuerrecht … Die Beiträge geben den Stand zum Veröffentlichungsdatum wieder."
       *Verifiziert: `aktuelles.html:209`.*
-- [ ] **B-39** Beitrag **„Steuerfreiheit in der Türkei nach neuem Gesetz" löschen**.
-      *Status: In der lokalen Dev-Datenbank (`cms/.tmp/data.db`, Tabelle `news_articles`)
-      existiert der Beitrag nicht — dort liegen nur „Unser neuer Bereich Aktuelles ist online"
-      und „Abgabefristen für die Steuererklärung 2025". Der Beitrag steht damit noch im
-      **Produktiv**-Strapi und ist dort zu depublizieren.* Siehe F-06 und Abschnitt I.
-- [ ] **B-40** Beitrag **„Vermögensauskunft für deutsche Steuerpflichtige mit Vermögen in der
-      Türkei" offline nehmen**, bis inhaltlich geprüft (schon der Titel ist falsch —
-      „Vermögensauskunft" = § 802c ZPO, Zwangsvollstreckung, nicht Steuerrecht).
-      *Status wie B-39: nur im Produktiv-Strapi vorhanden, dort zu depublizieren.*
-- [ ] **B-41** Beitrag **„Abgabefristen für die Steuererklärung 2025"** inhaltlich aktualisieren
-      oder depublizieren — die Frist für nicht beratene Steuerpflichtige lief am 31.07.2026 ab.
-      *Verifiziert: Beitrag ist in `cms/.tmp/data.db` mit Slug `fristen-steuererklaerung-2025`
-      **noch veröffentlicht** (`published_at` gesetzt).*
+- [x] **B-39** Beitrag **„Steuerfreiheit in der Türkei nach neuem Gesetz"** ist **depubliziert**
+      (nicht gelöscht — Vorentscheidung F-06, die Historie bleibt erhalten und der Beitrag
+      lässt sich nach inhaltlicher Prüfung wieder freischalten).
+      *Verifiziert am 14.09.2026 im **Produktiv**-Strapi: `news_articles.published_at` für
+      `steuerfreiheit-tuerkei-neues-gesetz` ist NULL; live erscheint der Beitrag nicht mehr
+      auf `/aktuelles.html`.*
+- [x] **B-40** Beitrag **„Vermögensauskunft für deutsche Steuerpflichtige mit Vermögen in der
+      Türkei"** ist **offline** (depubliziert), bis der Inhalt geprüft ist — schon der Titel ist
+      falsch („Vermögensauskunft" = § 802c ZPO, Zwangsvollstreckung, nicht Steuerrecht).
+      *Verifiziert am 14.09.2026: beide Datensätze (`vermoegensauskunft` und
+      `vermoegensauskunft-fuer-deutsche-steuerpflichtige-mit-vermoegen-in-der-tuerkei`)
+      haben `published_at = NULL`.*
+- [x] **B-41** Beitrag **„Abgabefristen für die Steuererklärung 2025"** ist **depubliziert** —
+      die Frist für nicht beratene Steuerpflichtige lief am 31.07.2026 ab, der Beitrag war
+      damit sachlich überholt. Eine inhaltliche Neufassung (Fristen 2026) ist optional und
+      steht als Content-Idee offen.
+      *Verifiziert am 14.09.2026: `fristen-steuererklaerung-2025` hat `published_at = NULL`.*
 - [ ] **B-42** Beitrag „Unser neuer Bereich Aktuelles ist online": **Datum auf das Launch-Datum**
-      setzen. *Offen — Launch-Datum steht noch nicht fest. Beitrag liegt in
-      `cms/.tmp/data.db` mit Slug `willkommen`, aktuell veröffentlicht.*
+      setzen. *Offen — Launch-Datum steht noch nicht fest. Der Beitrag (Slug `willkommen`) ist
+      als einziger veröffentlicht, `published_at` steht auf dem 04.06.2026. Sobald das
+      Launch-Datum feststeht: im Strapi-Admin das Veröffentlichungsdatum umsetzen, danach
+      Rebuild (läuft automatisch über den rebuild-listener).*
 - [ ] **B-43 KUNDE/Design** **KI-Symbolbilder mit Flaggen und „Finanzsymbolen" ersetzen.**
       *Offen. Die Beiträge liegen in Strapi (`news-article`) — dort ändern, danach Rebuild.*
 

@@ -1,0 +1,1480 @@
+[
+  {
+    "page": "/",
+    "w": 1440,
+    "probe": {
+      "vw": 1440,
+      "docSW": 1440,
+      "scrollY": 0,
+      "title": "Kanzlei Karaoglan Berlin | Rechtsanwälte für Recht und Steuern",
+      "lang": "de",
+      "metaDesc": 1,
+      "overflow": [],
+      "header": {
+        "t": 0,
+        "b": 85,
+        "l": 0,
+        "r": 1440,
+        "w": 1440,
+        "h": 85
+      },
+      "hero": {
+        "t": 85,
+        "b": 797,
+        "l": 0,
+        "r": 1440,
+        "w": 1440,
+        "h": 712
+      },
+      "heroBody": null,
+      "heroMedia": null,
+      "crumb": null,
+      "heroBg": "rgb(18, 58, 44)",
+      "h1count": 1,
+      "h1": "Recht und Steuern aus einer Hand",
+      "imgCount": 6,
+      "brokenImgs": [],
+      "imgNoSrc": 0,
+      "imgNoAlt": [],
+      "suspectEmpty": [],
+      "subline": true,
+      "footerBerufstraeger": false,
+      "consentVisible": true
+    },
+    "late": {
+      "broken": [],
+      "n": 6
+    },
+    "console": [],
+    "net": [],
+    "fullH": 6421
+  },
+  {
+    "page": "/",
+    "w": 390,
+    "probe": {
+      "vw": 390,
+      "docSW": 390,
+      "scrollY": 0,
+      "title": "Kanzlei Karaoglan Berlin | Rechtsanwälte für Recht und Steuern",
+      "lang": "de",
+      "metaDesc": 1,
+      "overflow": [],
+      "header": {
+        "t": 0,
+        "b": 65,
+        "l": 0,
+        "r": 390,
+        "w": 390,
+        "h": 65
+      },
+      "hero": {
+        "t": 65,
+        "b": 878,
+        "l": 0,
+        "r": 390,
+        "w": 390,
+        "h": 813
+      },
+      "heroBody": null,
+      "heroMedia": null,
+      "crumb": null,
+      "heroBg": "rgb(18, 58, 44)",
+      "h1count": 1,
+      "h1": "Recht und Steuern aus einer Hand",
+      "imgCount": 6,
+      "brokenImgs": [],
+      "imgNoSrc": 0,
+      "imgNoAlt": [],
+      "suspectEmpty": [],
+      "subline": true,
+      "footerBerufstraeger": false,
+      "consentVisible": true
+    },
+    "late": {
+      "broken": [],
+      "n": 6
+    },
+    "console": [],
+    "net": [],
+    "fullH": 10013
+  },
+  {
+    "page": "/kanzlei.html",
+    "w": 1440,
+    "probe": {
+      "vw": 1440,
+      "docSW": 1440,
+      "scrollY": 0,
+      "title": "Über die Kanzlei | Kanzlei Karaoglan Berlin",
+      "lang": "de",
+      "metaDesc": 1,
+      "overflow": [],
+      "header": {
+        "t": 0,
+        "b": 85,
+        "l": 0,
+        "r": 1440,
+        "w": 1440,
+        "h": 85
+      },
+      "hero": {
+        "t": 85,
+        "b": 465,
+        "l": 0,
+        "r": 1440,
+        "w": 1440,
+        "h": 380
+      },
+      "heroBody": {
+        "t": 117,
+        "b": 251,
+        "l": 128,
+        "r": 716,
+        "w": 588,
+        "h": 134
+      },
+      "heroMedia": {
+        "t": 117,
+        "b": 417,
+        "l": 780,
+        "r": 1440,
+        "w": 660,
+        "h": 300
+      },
+      "crumb": {
+        "t": 117,
+        "b": 143,
+        "l": 128,
+        "r": 716,
+        "w": 588,
+        "h": 26
+      },
+      "heroBg": "rgb(18, 58, 44)",
+      "h1count": 1,
+      "h1": "Die Kanzlei",
+      "imgCount": 5,
+      "brokenImgs": [],
+      "imgNoSrc": 0,
+      "imgNoAlt": [],
+      "suspectEmpty": [],
+      "subline": true,
+      "footerBerufstraeger": false,
+      "consentVisible": true
+    },
+    "late": {
+      "broken": [],
+      "n": 5
+    },
+    "console": [],
+    "net": [],
+    "fullH": 5540
+  },
+  {
+    "page": "/kanzlei.html",
+    "w": 390,
+    "probe": {
+      "vw": 390,
+      "docSW": 390,
+      "scrollY": 0,
+      "title": "Über die Kanzlei | Kanzlei Karaoglan Berlin",
+      "lang": "de",
+      "metaDesc": 1,
+      "overflow": [],
+      "header": {
+        "t": 0,
+        "b": 65,
+        "l": 0,
+        "r": 390,
+        "w": 390,
+        "h": 65
+      },
+      "hero": {
+        "t": 65,
+        "b": 554,
+        "l": 0,
+        "r": 390,
+        "w": 390,
+        "h": 489
+      },
+      "heroBody": {
+        "t": 97,
+        "b": 240,
+        "l": 20,
+        "r": 370,
+        "w": 350,
+        "h": 143
+      },
+      "heroMedia": {
+        "t": 288,
+        "b": 506,
+        "l": 20,
+        "r": 370,
+        "w": 350,
+        "h": 219
+      },
+      "crumb": {
+        "t": 97,
+        "b": 123,
+        "l": 20,
+        "r": 370,
+        "w": 350,
+        "h": 26
+      },
+      "heroBg": "rgb(18, 58, 44)",
+      "h1count": 1,
+      "h1": "Die Kanzlei",
+      "imgCount": 5,
+      "brokenImgs": [],
+      "imgNoSrc": 0,
+      "imgNoAlt": [],
+      "suspectEmpty": [],
+      "subline": true,
+      "footerBerufstraeger": false,
+      "consentVisible": true
+    },
+    "late": {
+      "broken": [],
+      "n": 5
+    },
+    "console": [],
+    "net": [],
+    "fullH": 7804
+  },
+  {
+    "page": "/recht.html",
+    "w": 1440,
+    "probe": {
+      "vw": 1440,
+      "docSW": 1440,
+      "scrollY": 0,
+      "title": "Rechtsanwalt Berlin | Leistungen im Bereich Recht | Kanzlei Karaoglan",
+      "lang": "de",
+      "metaDesc": 1,
+      "overflow": [],
+      "header": {
+        "t": 0,
+        "b": 85,
+        "l": 0,
+        "r": 1440,
+        "w": 1440,
+        "h": 85
+      },
+      "hero": {
+        "t": 85,
+        "b": 465,
+        "l": 0,
+        "r": 1440,
+        "w": 1440,
+        "h": 380
+      },
+      "heroBody": {
+        "t": 117,
+        "b": 283,
+        "l": 128,
+        "r": 716,
+        "w": 588,
+        "h": 166
+      },
+      "heroMedia": {
+        "t": 117,
+        "b": 417,
+        "l": 780,
+        "r": 1440,
+        "w": 660,
+        "h": 300
+      },
+      "crumb": {
+        "t": 117,
+        "b": 143,
+        "l": 128,
+        "r": 716,
+        "w": 588,
+        "h": 26
+      },
+      "heroBg": "rgb(18, 58, 44)",
+      "h1count": 1,
+      "h1": "Leistungen im Bereich Recht",
+      "imgCount": 5,
+      "brokenImgs": [],
+      "imgNoSrc": 0,
+      "imgNoAlt": [],
+      "suspectEmpty": [],
+      "subline": true,
+      "footerBerufstraeger": false,
+      "consentVisible": true
+    },
+    "late": {
+      "broken": [],
+      "n": 5
+    },
+    "console": [],
+    "net": [],
+    "fullH": 3025
+  },
+  {
+    "page": "/recht.html",
+    "w": 390,
+    "probe": {
+      "vw": 390,
+      "docSW": 390,
+      "scrollY": 0,
+      "title": "Rechtsanwalt Berlin | Leistungen im Bereich Recht | Kanzlei Karaoglan",
+      "lang": "de",
+      "metaDesc": 1,
+      "overflow": [],
+      "header": {
+        "t": 0,
+        "b": 65,
+        "l": 0,
+        "r": 390,
+        "w": 390,
+        "h": 65
+      },
+      "hero": {
+        "t": 65,
+        "b": 619,
+        "l": 0,
+        "r": 390,
+        "w": 390,
+        "h": 554
+      },
+      "heroBody": {
+        "t": 97,
+        "b": 304,
+        "l": 20,
+        "r": 370,
+        "w": 350,
+        "h": 207
+      },
+      "heroMedia": {
+        "t": 352,
+        "b": 571,
+        "l": 20,
+        "r": 370,
+        "w": 350,
+        "h": 219
+      },
+      "crumb": {
+        "t": 97,
+        "b": 123,
+        "l": 20,
+        "r": 370,
+        "w": 350,
+        "h": 26
+      },
+      "heroBg": "rgb(18, 58, 44)",
+      "h1count": 1,
+      "h1": "Leistungen im Bereich Recht",
+      "imgCount": 5,
+      "brokenImgs": [],
+      "imgNoSrc": 0,
+      "imgNoAlt": [],
+      "suspectEmpty": [],
+      "subline": true,
+      "footerBerufstraeger": false,
+      "consentVisible": true
+    },
+    "late": {
+      "broken": [],
+      "n": 5
+    },
+    "console": [],
+    "net": [],
+    "fullH": 4785
+  },
+  {
+    "page": "/steuern.html",
+    "w": 1440,
+    "probe": {
+      "vw": 1440,
+      "docSW": 1440,
+      "scrollY": 0,
+      "title": "Steuerrecht Berlin | Einspruch, Betriebsprüfung, Finanzgericht | Kanzlei Karaoglan",
+      "lang": "de",
+      "metaDesc": 1,
+      "overflow": [],
+      "header": {
+        "t": 0,
+        "b": 85,
+        "l": 0,
+        "r": 1440,
+        "w": 1440,
+        "h": 85
+      },
+      "hero": {
+        "t": 85,
+        "b": 465,
+        "l": 0,
+        "r": 1440,
+        "w": 1440,
+        "h": 380
+      },
+      "heroBody": {
+        "t": 117,
+        "b": 251,
+        "l": 128,
+        "r": 716,
+        "w": 588,
+        "h": 134
+      },
+      "heroMedia": {
+        "t": 117,
+        "b": 417,
+        "l": 780,
+        "r": 1440,
+        "w": 660,
+        "h": 300
+      },
+      "crumb": {
+        "t": 117,
+        "b": 143,
+        "l": 128,
+        "r": 716,
+        "w": 588,
+        "h": 26
+      },
+      "heroBg": "rgb(18, 58, 44)",
+      "h1count": 1,
+      "h1": "Steuerrecht",
+      "imgCount": 4,
+      "brokenImgs": [],
+      "imgNoSrc": 0,
+      "imgNoAlt": [],
+      "suspectEmpty": [],
+      "subline": true,
+      "footerBerufstraeger": false,
+      "consentVisible": true
+    },
+    "late": {
+      "broken": [],
+      "n": 4
+    },
+    "console": [],
+    "net": [],
+    "fullH": 2654
+  },
+  {
+    "page": "/steuern.html",
+    "w": 390,
+    "probe": {
+      "vw": 390,
+      "docSW": 390,
+      "scrollY": 0,
+      "title": "Steuerrecht Berlin | Einspruch, Betriebsprüfung, Finanzgericht | Kanzlei Karaoglan",
+      "lang": "de",
+      "metaDesc": 1,
+      "overflow": [],
+      "header": {
+        "t": 0,
+        "b": 65,
+        "l": 0,
+        "r": 390,
+        "w": 390,
+        "h": 65
+      },
+      "hero": {
+        "t": 65,
+        "b": 526,
+        "l": 0,
+        "r": 390,
+        "w": 390,
+        "h": 461
+      },
+      "heroBody": {
+        "t": 97,
+        "b": 211,
+        "l": 20,
+        "r": 370,
+        "w": 350,
+        "h": 114
+      },
+      "heroMedia": {
+        "t": 259,
+        "b": 478,
+        "l": 20,
+        "r": 370,
+        "w": 350,
+        "h": 219
+      },
+      "crumb": {
+        "t": 97,
+        "b": 123,
+        "l": 20,
+        "r": 370,
+        "w": 350,
+        "h": 26
+      },
+      "heroBg": "rgb(18, 58, 44)",
+      "h1count": 1,
+      "h1": "Steuerrecht",
+      "imgCount": 4,
+      "brokenImgs": [],
+      "imgNoSrc": 0,
+      "imgNoAlt": [],
+      "suspectEmpty": [],
+      "subline": true,
+      "footerBerufstraeger": false,
+      "consentVisible": true
+    },
+    "late": {
+      "broken": [],
+      "n": 4
+    },
+    "console": [],
+    "net": [],
+    "fullH": 4221
+  },
+  {
+    "page": "/aktuelles-willkommen.html",
+    "w": 1440,
+    "probe": {
+      "vw": 1440,
+      "docSW": 1440,
+      "scrollY": 0,
+      "title": "Unser neuer Bereich „Aktuelles“ ist online | Kanzlei Karaoglan",
+      "lang": "de",
+      "metaDesc": 1,
+      "overflow": [],
+      "header": {
+        "t": 0,
+        "b": 85,
+        "l": 0,
+        "r": 1440,
+        "w": 1440,
+        "h": 85
+      },
+      "hero": {
+        "t": 85,
+        "b": 465,
+        "l": 0,
+        "r": 1440,
+        "w": 1440,
+        "h": 380
+      },
+      "heroBody": {
+        "t": 117,
+        "b": 345,
+        "l": 128,
+        "r": 716,
+        "w": 588,
+        "h": 228
+      },
+      "heroMedia": {
+        "t": 117,
+        "b": 417,
+        "l": 780,
+        "r": 1440,
+        "w": 660,
+        "h": 300
+      },
+      "crumb": {
+        "t": 117,
+        "b": 143,
+        "l": 128,
+        "r": 716,
+        "w": 588,
+        "h": 26
+      },
+      "heroBg": "rgb(18, 58, 44)",
+      "h1count": 1,
+      "h1": "Unser neuer Bereich „Aktuelles“ ist online",
+      "imgCount": 4,
+      "brokenImgs": [],
+      "imgNoSrc": 0,
+      "imgNoAlt": [],
+      "suspectEmpty": [],
+      "subline": true,
+      "footerBerufstraeger": false,
+      "consentVisible": true
+    },
+    "late": {
+      "broken": [],
+      "n": 4
+    },
+    "console": [],
+    "net": [],
+    "fullH": 2081
+  },
+  {
+    "page": "/aktuelles-willkommen.html",
+    "w": 390,
+    "probe": {
+      "vw": 390,
+      "docSW": 390,
+      "scrollY": 0,
+      "title": "Unser neuer Bereich „Aktuelles“ ist online | Kanzlei Karaoglan",
+      "lang": "de",
+      "metaDesc": 1,
+      "overflow": [],
+      "header": {
+        "t": 0,
+        "b": 65,
+        "l": 0,
+        "r": 390,
+        "w": 390,
+        "h": 65
+      },
+      "hero": {
+        "t": 65,
+        "b": 636,
+        "l": 0,
+        "r": 390,
+        "w": 390,
+        "h": 571
+      },
+      "heroBody": {
+        "t": 97,
+        "b": 321,
+        "l": 20,
+        "r": 370,
+        "w": 350,
+        "h": 224
+      },
+      "heroMedia": {
+        "t": 369,
+        "b": 588,
+        "l": 20,
+        "r": 370,
+        "w": 350,
+        "h": 219
+      },
+      "crumb": {
+        "t": 97,
+        "b": 156,
+        "l": 20,
+        "r": 370,
+        "w": 350,
+        "h": 59
+      },
+      "heroBg": "rgb(18, 58, 44)",
+      "h1count": 1,
+      "h1": "Unser neuer Bereich „Aktuelles“ ist online",
+      "imgCount": 4,
+      "brokenImgs": [],
+      "imgNoSrc": 0,
+      "imgNoAlt": [],
+      "suspectEmpty": [],
+      "subline": true,
+      "footerBerufstraeger": false,
+      "consentVisible": true
+    },
+    "late": {
+      "broken": [],
+      "n": 4
+    },
+    "console": [],
+    "net": [],
+    "fullH": 3139
+  },
+  {
+    "page": "/aktuelles.html",
+    "w": 1440,
+    "probe": {
+      "vw": 1440,
+      "docSW": 1440,
+      "scrollY": 0,
+      "title": "Aktuelles – Neuigkeiten aus Recht & Steuern | Kanzlei Karaoglan",
+      "lang": "de",
+      "metaDesc": 1,
+      "overflow": [],
+      "header": {
+        "t": 0,
+        "b": 85,
+        "l": 0,
+        "r": 1440,
+        "w": 1440,
+        "h": 85
+      },
+      "hero": {
+        "t": 85,
+        "b": 465,
+        "l": 0,
+        "r": 1440,
+        "w": 1440,
+        "h": 380
+      },
+      "heroBody": {
+        "t": 117,
+        "b": 325,
+        "l": 128,
+        "r": 716,
+        "w": 588,
+        "h": 208
+      },
+      "heroMedia": {
+        "t": 117,
+        "b": 417,
+        "l": 780,
+        "r": 1440,
+        "w": 660,
+        "h": 300
+      },
+      "crumb": {
+        "t": 117,
+        "b": 143,
+        "l": 128,
+        "r": 716,
+        "w": 588,
+        "h": 26
+      },
+      "heroBg": "rgb(18, 58, 44)",
+      "h1count": 1,
+      "h1": "Aktuelles",
+      "imgCount": 5,
+      "brokenImgs": [],
+      "imgNoSrc": 0,
+      "imgNoAlt": [],
+      "suspectEmpty": [],
+      "subline": true,
+      "footerBerufstraeger": false,
+      "consentVisible": true
+    },
+    "late": {
+      "broken": [],
+      "n": 5
+    },
+    "console": [],
+    "net": [],
+    "fullH": 2218
+  },
+  {
+    "page": "/aktuelles.html",
+    "w": 390,
+    "probe": {
+      "vw": 390,
+      "docSW": 390,
+      "scrollY": 0,
+      "title": "Aktuelles – Neuigkeiten aus Recht & Steuern | Kanzlei Karaoglan",
+      "lang": "de",
+      "metaDesc": 1,
+      "overflow": [],
+      "header": {
+        "t": 0,
+        "b": 65,
+        "l": 0,
+        "r": 390,
+        "w": 390,
+        "h": 65
+      },
+      "hero": {
+        "t": 65,
+        "b": 596,
+        "l": 0,
+        "r": 390,
+        "w": 390,
+        "h": 531
+      },
+      "heroBody": {
+        "t": 97,
+        "b": 281,
+        "l": 20,
+        "r": 370,
+        "w": 350,
+        "h": 184
+      },
+      "heroMedia": {
+        "t": 329,
+        "b": 548,
+        "l": 20,
+        "r": 370,
+        "w": 350,
+        "h": 219
+      },
+      "crumb": {
+        "t": 97,
+        "b": 123,
+        "l": 20,
+        "r": 370,
+        "w": 350,
+        "h": 26
+      },
+      "heroBg": "rgb(18, 58, 44)",
+      "h1count": 1,
+      "h1": "Aktuelles",
+      "imgCount": 5,
+      "brokenImgs": [],
+      "imgNoSrc": 0,
+      "imgNoAlt": [],
+      "suspectEmpty": [],
+      "subline": true,
+      "footerBerufstraeger": false,
+      "consentVisible": true
+    },
+    "late": {
+      "broken": [],
+      "n": 5
+    },
+    "console": [],
+    "net": [],
+    "fullH": 3125
+  },
+  {
+    "page": "/kontakt.html",
+    "w": 1440,
+    "probe": {
+      "vw": 1440,
+      "docSW": 1440,
+      "scrollY": 0,
+      "title": "Kontakt | Kanzlei Karaoglan Berlin-Wilmersdorf",
+      "lang": "de",
+      "metaDesc": 1,
+      "overflow": [],
+      "header": {
+        "t": 0,
+        "b": 85,
+        "l": 0,
+        "r": 1440,
+        "w": 1440,
+        "h": 85
+      },
+      "hero": {
+        "t": 85,
+        "b": 465,
+        "l": 0,
+        "r": 1440,
+        "w": 1440,
+        "h": 380
+      },
+      "heroBody": {
+        "t": 117,
+        "b": 251,
+        "l": 128,
+        "r": 716,
+        "w": 588,
+        "h": 134
+      },
+      "heroMedia": {
+        "t": 117,
+        "b": 417,
+        "l": 780,
+        "r": 1440,
+        "w": 660,
+        "h": 300
+      },
+      "crumb": {
+        "t": 117,
+        "b": 143,
+        "l": 128,
+        "r": 716,
+        "w": 588,
+        "h": 26
+      },
+      "heroBg": "rgb(18, 58, 44)",
+      "h1count": 1,
+      "h1": "Kontakt",
+      "imgCount": 4,
+      "brokenImgs": [],
+      "imgNoSrc": 0,
+      "imgNoAlt": [],
+      "suspectEmpty": [],
+      "subline": true,
+      "footerBerufstraeger": false,
+      "consentVisible": true
+    },
+    "late": {
+      "broken": [],
+      "n": 4
+    },
+    "console": [],
+    "net": [],
+    "fullH": 3533
+  },
+  {
+    "page": "/kontakt.html",
+    "w": 390,
+    "probe": {
+      "vw": 390,
+      "docSW": 390,
+      "scrollY": 0,
+      "title": "Kontakt | Kanzlei Karaoglan Berlin-Wilmersdorf",
+      "lang": "de",
+      "metaDesc": 1,
+      "overflow": [],
+      "header": {
+        "t": 0,
+        "b": 65,
+        "l": 0,
+        "r": 390,
+        "w": 390,
+        "h": 65
+      },
+      "hero": {
+        "t": 65,
+        "b": 554,
+        "l": 0,
+        "r": 390,
+        "w": 390,
+        "h": 489
+      },
+      "heroBody": {
+        "t": 97,
+        "b": 240,
+        "l": 20,
+        "r": 370,
+        "w": 350,
+        "h": 143
+      },
+      "heroMedia": {
+        "t": 288,
+        "b": 506,
+        "l": 20,
+        "r": 370,
+        "w": 350,
+        "h": 219
+      },
+      "crumb": {
+        "t": 97,
+        "b": 123,
+        "l": 20,
+        "r": 370,
+        "w": 350,
+        "h": 26
+      },
+      "heroBg": "rgb(18, 58, 44)",
+      "h1count": 1,
+      "h1": "Kontakt",
+      "imgCount": 4,
+      "brokenImgs": [],
+      "imgNoSrc": 0,
+      "imgNoAlt": [],
+      "suspectEmpty": [],
+      "subline": true,
+      "footerBerufstraeger": false,
+      "consentVisible": true
+    },
+    "late": {
+      "broken": [],
+      "n": 4
+    },
+    "console": [],
+    "net": [],
+    "fullH": 5462
+  },
+  {
+    "page": "/impressum.html",
+    "w": 1440,
+    "probe": {
+      "vw": 1440,
+      "docSW": 1440,
+      "scrollY": 0,
+      "title": "Impressum – Anwalts- und Steuerkanzlei Karaoglan Berlin",
+      "lang": "de",
+      "metaDesc": 1,
+      "overflow": [],
+      "header": {
+        "t": 0,
+        "b": 85,
+        "l": 0,
+        "r": 1440,
+        "w": 1440,
+        "h": 85
+      },
+      "hero": {
+        "t": 85,
+        "b": 465,
+        "l": 0,
+        "r": 1440,
+        "w": 1440,
+        "h": 380
+      },
+      "heroBody": {
+        "t": 117,
+        "b": 202,
+        "l": 128,
+        "r": 716,
+        "w": 588,
+        "h": 85
+      },
+      "heroMedia": {
+        "t": 117,
+        "b": 417,
+        "l": 780,
+        "r": 1440,
+        "w": 660,
+        "h": 300
+      },
+      "crumb": {
+        "t": 117,
+        "b": 143,
+        "l": 128,
+        "r": 716,
+        "w": 588,
+        "h": 26
+      },
+      "heroBg": "rgb(18, 58, 44)",
+      "h1count": 1,
+      "h1": "Impressum",
+      "imgCount": 4,
+      "brokenImgs": [],
+      "imgNoSrc": 0,
+      "imgNoAlt": [],
+      "suspectEmpty": [],
+      "subline": true,
+      "footerBerufstraeger": false,
+      "consentVisible": true
+    },
+    "late": {
+      "broken": [],
+      "n": 4
+    },
+    "console": [],
+    "net": [],
+    "fullH": 4003
+  },
+  {
+    "page": "/impressum.html",
+    "w": 390,
+    "probe": {
+      "vw": 390,
+      "docSW": 390,
+      "scrollY": 0,
+      "title": "Impressum – Anwalts- und Steuerkanzlei Karaoglan Berlin",
+      "lang": "de",
+      "metaDesc": 1,
+      "overflow": [],
+      "header": {
+        "t": 0,
+        "b": 65,
+        "l": 0,
+        "r": 390,
+        "w": 390,
+        "h": 65
+      },
+      "hero": {
+        "t": 65,
+        "b": 481,
+        "l": 0,
+        "r": 390,
+        "w": 390,
+        "h": 416
+      },
+      "heroBody": {
+        "t": 97,
+        "b": 166,
+        "l": 20,
+        "r": 370,
+        "w": 350,
+        "h": 69
+      },
+      "heroMedia": {
+        "t": 214,
+        "b": 433,
+        "l": 20,
+        "r": 370,
+        "w": 350,
+        "h": 219
+      },
+      "crumb": {
+        "t": 97,
+        "b": 123,
+        "l": 20,
+        "r": 370,
+        "w": 350,
+        "h": 26
+      },
+      "heroBg": "rgb(18, 58, 44)",
+      "h1count": 1,
+      "h1": "Impressum",
+      "imgCount": 4,
+      "brokenImgs": [],
+      "imgNoSrc": 0,
+      "imgNoAlt": [],
+      "suspectEmpty": [],
+      "subline": true,
+      "footerBerufstraeger": false,
+      "consentVisible": true
+    },
+    "late": {
+      "broken": [],
+      "n": 4
+    },
+    "console": [],
+    "net": [],
+    "fullH": 5009
+  },
+  {
+    "page": "/datenschutz.html",
+    "w": 1440,
+    "probe": {
+      "vw": 1440,
+      "docSW": 1440,
+      "scrollY": 0,
+      "title": "Datenschutzerklärung – Anwalts- und Steuerkanzlei Karaoglan Berlin",
+      "lang": "de",
+      "metaDesc": 1,
+      "overflow": [],
+      "header": {
+        "t": 0,
+        "b": 85,
+        "l": 0,
+        "r": 1440,
+        "w": 1440,
+        "h": 85
+      },
+      "hero": {
+        "t": 85,
+        "b": 465,
+        "l": 0,
+        "r": 1440,
+        "w": 1440,
+        "h": 380
+      },
+      "heroBody": {
+        "t": 117,
+        "b": 202,
+        "l": 128,
+        "r": 716,
+        "w": 588,
+        "h": 85
+      },
+      "heroMedia": {
+        "t": 117,
+        "b": 417,
+        "l": 780,
+        "r": 1440,
+        "w": 660,
+        "h": 300
+      },
+      "crumb": {
+        "t": 117,
+        "b": 143,
+        "l": 128,
+        "r": 716,
+        "w": 588,
+        "h": 26
+      },
+      "heroBg": "rgb(18, 58, 44)",
+      "h1count": 1,
+      "h1": "Datenschutzerklärung",
+      "imgCount": 4,
+      "brokenImgs": [],
+      "imgNoSrc": 0,
+      "imgNoAlt": [],
+      "suspectEmpty": [],
+      "subline": true,
+      "footerBerufstraeger": false,
+      "consentVisible": true
+    },
+    "late": {
+      "broken": [],
+      "n": 4
+    },
+    "console": [],
+    "net": [],
+    "fullH": 6938
+  },
+  {
+    "page": "/datenschutz.html",
+    "w": 390,
+    "probe": {
+      "vw": 390,
+      "docSW": 390,
+      "scrollY": 0,
+      "title": "Datenschutzerklärung – Anwalts- und Steuerkanzlei Karaoglan Berlin",
+      "lang": "de",
+      "metaDesc": 1,
+      "overflow": [],
+      "header": {
+        "t": 0,
+        "b": 65,
+        "l": 0,
+        "r": 390,
+        "w": 390,
+        "h": 65
+      },
+      "hero": {
+        "t": 65,
+        "b": 481,
+        "l": 0,
+        "r": 390,
+        "w": 390,
+        "h": 416
+      },
+      "heroBody": {
+        "t": 97,
+        "b": 166,
+        "l": 20,
+        "r": 370,
+        "w": 350,
+        "h": 69
+      },
+      "heroMedia": {
+        "t": 214,
+        "b": 433,
+        "l": 20,
+        "r": 370,
+        "w": 350,
+        "h": 219
+      },
+      "crumb": {
+        "t": 97,
+        "b": 123,
+        "l": 20,
+        "r": 370,
+        "w": 350,
+        "h": 26
+      },
+      "heroBg": "rgb(18, 58, 44)",
+      "h1count": 1,
+      "h1": "Datenschutzerklärung",
+      "imgCount": 4,
+      "brokenImgs": [],
+      "imgNoSrc": 0,
+      "imgNoAlt": [],
+      "suspectEmpty": [],
+      "subline": true,
+      "footerBerufstraeger": false,
+      "consentVisible": true
+    },
+    "late": {
+      "broken": [],
+      "n": 4
+    },
+    "console": [],
+    "net": [],
+    "fullH": 8955
+  },
+  {
+    "page": "/recht-arbeitsrecht.html",
+    "w": 1440,
+    "probe": {
+      "vw": 1440,
+      "docSW": 1440,
+      "scrollY": 0,
+      "title": "Arbeitsrecht Berlin | Kündigung, Abfindung, Aufhebungsvertrag | Kanzlei Karaoglan",
+      "lang": "de",
+      "metaDesc": 1,
+      "overflow": [],
+      "header": {
+        "t": 0,
+        "b": 85,
+        "l": 0,
+        "r": 1440,
+        "w": 1440,
+        "h": 85
+      },
+      "hero": {
+        "t": 85,
+        "b": 465,
+        "l": 0,
+        "r": 1440,
+        "w": 1440,
+        "h": 380
+      },
+      "heroBody": {
+        "t": 117,
+        "b": 283,
+        "l": 128,
+        "r": 716,
+        "w": 588,
+        "h": 166
+      },
+      "heroMedia": {
+        "t": 117,
+        "b": 417,
+        "l": 780,
+        "r": 1440,
+        "w": 660,
+        "h": 300
+      },
+      "crumb": {
+        "t": 117,
+        "b": 143,
+        "l": 128,
+        "r": 716,
+        "w": 588,
+        "h": 26
+      },
+      "heroBg": "rgb(18, 58, 44)",
+      "h1count": 1,
+      "h1": "Arbeitsrecht",
+      "imgCount": 5,
+      "brokenImgs": [],
+      "imgNoSrc": 0,
+      "imgNoAlt": [],
+      "suspectEmpty": [],
+      "subline": true,
+      "footerBerufstraeger": false,
+      "consentVisible": true
+    },
+    "late": {
+      "broken": [],
+      "n": 5
+    },
+    "console": [],
+    "net": [],
+    "fullH": 4583
+  },
+  {
+    "page": "/recht-arbeitsrecht.html",
+    "w": 390,
+    "probe": {
+      "vw": 390,
+      "docSW": 390,
+      "scrollY": 0,
+      "title": "Arbeitsrecht Berlin | Kündigung, Abfindung, Aufhebungsvertrag | Kanzlei Karaoglan",
+      "lang": "de",
+      "metaDesc": 1,
+      "overflow": [],
+      "header": {
+        "t": 0,
+        "b": 65,
+        "l": 0,
+        "r": 390,
+        "w": 390,
+        "h": 65
+      },
+      "hero": {
+        "t": 65,
+        "b": 554,
+        "l": 0,
+        "r": 390,
+        "w": 390,
+        "h": 489
+      },
+      "heroBody": {
+        "t": 97,
+        "b": 240,
+        "l": 20,
+        "r": 370,
+        "w": 350,
+        "h": 143
+      },
+      "heroMedia": {
+        "t": 288,
+        "b": 506,
+        "l": 20,
+        "r": 370,
+        "w": 350,
+        "h": 219
+      },
+      "crumb": {
+        "t": 97,
+        "b": 123,
+        "l": 20,
+        "r": 370,
+        "w": 350,
+        "h": 26
+      },
+      "heroBg": "rgb(18, 58, 44)",
+      "h1count": 1,
+      "h1": "Arbeitsrecht",
+      "imgCount": 5,
+      "brokenImgs": [],
+      "imgNoSrc": 0,
+      "imgNoAlt": [],
+      "suspectEmpty": [],
+      "subline": true,
+      "footerBerufstraeger": false,
+      "consentVisible": true
+    },
+    "late": {
+      "broken": [],
+      "n": 5
+    },
+    "console": [],
+    "net": [],
+    "fullH": 5381
+  },
+  {
+    "page": "/tr/",
+    "w": 1440,
+    "probe": {
+      "vw": 1440,
+      "docSW": 1440,
+      "scrollY": 0,
+      "title": "Karaoglan Avukatlık Bürosu Berlin | Hukuk ve Vergi Danışmanlığı",
+      "lang": "tr",
+      "metaDesc": 1,
+      "overflow": [],
+      "header": {
+        "t": 0,
+        "b": 85,
+        "l": 0,
+        "r": 1440,
+        "w": 1440,
+        "h": 85
+      },
+      "hero": {
+        "t": 85,
+        "b": 940,
+        "l": 0,
+        "r": 1440,
+        "w": 1440,
+        "h": 855
+      },
+      "heroBody": null,
+      "heroMedia": null,
+      "crumb": null,
+      "heroBg": "rgb(18, 58, 44)",
+      "h1count": 1,
+      "h1": "Hukuk ve vergi: tek elden danışmanlık",
+      "imgCount": 4,
+      "brokenImgs": [],
+      "imgNoSrc": 0,
+      "imgNoAlt": [],
+      "suspectEmpty": [],
+      "subline": false,
+      "footerBerufstraeger": false,
+      "consentVisible": true
+    },
+    "late": {
+      "broken": [],
+      "n": 4
+    },
+    "console": [],
+    "net": [],
+    "fullH": 5011
+  },
+  {
+    "page": "/tr/",
+    "w": 390,
+    "probe": {
+      "vw": 390,
+      "docSW": 390,
+      "scrollY": 0,
+      "title": "Karaoglan Avukatlık Bürosu Berlin | Hukuk ve Vergi Danışmanlığı",
+      "lang": "tr",
+      "metaDesc": 1,
+      "overflow": [],
+      "header": {
+        "t": 0,
+        "b": 65,
+        "l": 0,
+        "r": 390,
+        "w": 390,
+        "h": 65
+      },
+      "hero": {
+        "t": 65,
+        "b": 1064,
+        "l": 0,
+        "r": 390,
+        "w": 390,
+        "h": 999
+      },
+      "heroBody": null,
+      "heroMedia": null,
+      "crumb": null,
+      "heroBg": "rgb(18, 58, 44)",
+      "h1count": 1,
+      "h1": "Hukuk ve vergi: tek elden danışmanlık",
+      "imgCount": 4,
+      "brokenImgs": [],
+      "imgNoSrc": 0,
+      "imgNoAlt": [],
+      "suspectEmpty": [],
+      "subline": false,
+      "footerBerufstraeger": false,
+      "consentVisible": true
+    },
+    "late": {
+      "broken": [],
+      "n": 4
+    },
+    "console": [],
+    "net": [],
+    "fullH": 7583
+  }
+]

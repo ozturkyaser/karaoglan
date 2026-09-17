@@ -1799,7 +1799,10 @@ async function buildLegal(shared) {
 
 async function buildPassThrough() {
   console.log('\n— Pass-Through (404, robots, sitemap, assets) —');
-  for (const f of ['404.html']) {
+  // 'en/index.html' ist eine handgepflegte Einzelseite ohne CMS-Anbindung
+  // (wie tr/, das aber über buildTrLanding() läuft) — sie muss hier durchgereicht
+  // werden, sonst fehlt sie in dist/ und post-deploy.sh löscht sie live weg.
+  for (const f of ['404.html', 'en/index.html']) {
     await writeDist(f, await readFile(join(WEBSITE, f), 'utf8'));
   }
   for (const f of ['robots.txt', 'sitemap.xml']) {

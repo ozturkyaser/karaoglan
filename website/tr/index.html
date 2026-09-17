@@ -8,6 +8,7 @@
   <link rel="canonical" href="https://www.ra-karaoglan.de/tr/">
   <link rel="alternate" hreflang="de" href="https://www.ra-karaoglan.de/">
   <link rel="alternate" hreflang="tr" href="https://www.ra-karaoglan.de/tr/">
+  <link rel="alternate" hreflang="en" href="https://www.ra-karaoglan.de/en/">
   <link rel="alternate" hreflang="x-default" href="https://www.ra-karaoglan.de/">
   <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="../assets/fonts/spectral-600-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -19,6 +20,7 @@
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/components.css">
   <link rel="stylesheet" href="../assets/css/pages.css">
+  <meta name="cms-api-base" content="https://cms.omer.ventureyoungs.de">
   <meta name="theme-color" content="#123A2C">
   <script type="application/ld+json">
   {
@@ -80,12 +82,16 @@
           <a href="../index.html" lang="de" hreflang="de">DE</a>
           <span class="lang-switch__sep" aria-hidden="true">|</span>
           <a href="index.html" aria-current="page" lang="tr">TR</a>
+          <span class="lang-switch__sep" aria-hidden="true">|</span>
+          <a href="../en/index.html" lang="en" hreflang="en">ENG</a>
         </div>
         <a class="btn btn--gold" href="#kontakt">Randevu talep et</a>
         <span class="lang-switch mobile-lang" role="group" aria-label="Dil seçimi">
           <a href="../index.html" lang="de" hreflang="de">DE</a>
           <span class="lang-switch__sep" aria-hidden="true">|</span>
           <a href="index.html" aria-current="page" lang="tr">TR</a>
+          <span class="lang-switch__sep" aria-hidden="true">|</span>
+          <a href="../en/index.html" lang="en" hreflang="en">ENG</a>
         </span>
         <button class="burger" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="mobile-nav">
           <span class="burger__bar" aria-hidden="true"></span>
@@ -234,13 +240,20 @@
             <span class="overline">Bize yazın</span>
             <h2 class="mb-md">Randevu talebi</h2>
             <p class="lead mb-lg">Bu form ile bize randevu talebinizi iletebilirsiniz. Talebinizi aldıktan sonra randevuyu teyit etmek için sizinle iletişime geçeriz.</p>
-            <!-- RANDEVU FORMU — gönderim forms.js içinde açıklanmıştır (statik sürümde istemci taraflı onay mesajı) -->
-            <form class="form" data-validate-form novalidate>
+            <!-- RANDEVU FORMU — gönderim: POST {cms-api-base}/api/anfragen (bkz. forms.js) -->
+            <form class="form" data-validate-form data-anfrage-art="termin" novalidate>
               <div class="notice notice--success" data-form-success hidden>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
                 <div>
                   <p class="notice__title">Talebiniz için teşekkür ederiz!</p>
                   <p>Talebinizi aldık ve en kısa sürede sizinle iletişime geçeceğiz.</p>
+                </div>
+              </div>
+              <div class="notice notice--error" data-form-error role="alert" hidden>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                <div>
+                  <p class="notice__title">Talebiniz gönderilemedi.</p>
+                  <p>Lütfen daha sonra tekrar deneyin veya bize 030 232582520 numaralı telefondan ya da info@ra-karaoglan.de adresinden ulaşın.</p>
                 </div>
               </div>
               <div class="hp-field" aria-hidden="true">
@@ -266,7 +279,7 @@
               </div>
               <div class="field">
                 <label class="field__label" for="tr-konu">Konu</label>
-                <select class="field__select" id="tr-konu" name="konu">
+                <select class="field__select" id="tr-konu" name="anliegen">
                   <option value="">Lütfen seçin</option>
                   <option>Hukuk</option>
                   <option>Vergi</option>
@@ -384,6 +397,8 @@
           <a href="../index.html" lang="de" hreflang="de">DE</a>
           <span class="lang-switch__sep" aria-hidden="true">|</span>
           <a href="index.html" aria-current="page" lang="tr">TR</a>
+          <span class="lang-switch__sep" aria-hidden="true">|</span>
+          <a href="../en/index.html" lang="en" hreflang="en">ENG</a>
         </div>
       </div>
     </div>

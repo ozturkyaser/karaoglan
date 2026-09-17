@@ -20,6 +20,8 @@ const RULES = [
   ['Hinweis-Kasten für den Kunden',     /Hinweis für den Kunden/],
   ['EU-Streitschlichtung',              /EU-Streitschlichtung|ec\.europa\.eu\/consumers\/odr/],
   ['Einwilligungs-Checkbox',            /name="datenschutz"[^>]*required|willige in die Verarbeitung ein/i],
+  // Freigabe Feinschliff 3 (17.09.2026): Die Mobilnummer darf auf
+  // steuern-steuerstrafrecht.html stehen — dort nimmt sie die Ausnahme unten aus.
   ['Notfall-Mobilnummer',               /0176\s?70235142|017670235142/],
   ['Steuerberater-Anmutung',            /Steuerberatungsgesellschaft|unsere Steuerberater|als Ihr Steuerberater|bestellter Steuerberater/i],
   ['"Links" noch in Navigation',        /(main-nav__link|mobile-nav__link)"[^>]*href="links\.html"/],
@@ -35,6 +37,7 @@ for (const file of files) {
   const hits = [];
   lines.forEach((l, i) => {
     for (const [label, re] of RULES) {
+      if (label === 'Notfall-Mobilnummer' && file.endsWith('steuern-steuerstrafrecht.html')) continue;
       if (re.test(l)) hits.push(`  ${String(i + 1).padStart(4)}  [${label}] ${l.trim().slice(0, 130)}`);
     }
   });
@@ -43,10 +46,17 @@ for (const file of files) {
 
 // Pflicht-Elemente, die auf JEDER deutschen Seite vorhanden sein müssen
 console.log('\n--- Pflichtprüfung (BGH-Firmierungsauflage) ---');
+// Feinschliff 3 (17.09.2026): Der Kunde hat die Träger-Subline am Kopf-Logo
+// gestrichen. Sie bleibt im Footer-Logo stehen — zusammen mit der
+// Berufsträgerzeile trägt damit weiterhin JEDE Seite die Auflage.
 const de = files.filter(f => !f.includes('/tr/'));
-const missSub = de.filter(f => !fs.readFileSync(f, 'utf8').includes('Rechtsanwälte Karaoglan und Kuzu'));
+const missSub = de.filter(f => {
+  const html = fs.readFileSync(f, 'utf8');
+  const footer = html.slice(html.indexOf('<footer'));
+  return !footer.includes('Rechtsanwälte Karaoglan und Kuzu');
+});
 const missFoot = de.filter(f => !fs.readFileSync(f, 'utf8').includes('Rechtsanwalt Ömer Karaoglan | Rechtsanwalt Onur Kuzu'));
-console.log(missSub.length  ? `FEHLT Logo-Subline:   ${missSub.join(', ')}`   : 'OK  Logo-Subline auf allen ' + de.length + ' Seiten');
+console.log(missSub.length  ? `FEHLT Footer-Logo-Subline: ${missSub.join(', ')}` : 'OK  Träger-Subline im Footer-Logo auf allen ' + de.length + ' Seiten');
 console.log(missFoot.length ? `FEHLT Footer-Zeile:   ${missFoot.join(', ')}` : 'OK  Footer-Berufsträgerzeile auf allen ' + de.length + ' Seiten');
 
 console.log(`\nResttreffer gesamt: ${total}`);

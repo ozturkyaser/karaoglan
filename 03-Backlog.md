@@ -1657,3 +1657,69 @@ Messung vor dem Eingriff: **29 von 30 Seiten** wichen ab (`node scripts/diff-htm
       Nicht eigenmächtig getauscht — Motivwahl trifft der Inhaber.
 - [ ] Inhaltlich weiter offen (unverändert): Berufshaftpflichtversicherer,
       Hoster + Logfile-Dauer + Kartenanbieter + Löschfristen, Notfallnummer
+
+---
+
+# Feinschliff 3 (Kundendokument vom 17.09.2026)
+
+Vollständige Herleitung und Rückfragen: **`11-Kundenaenderungen-Feinschliff-3.md`**.
+Gegenprobe: `node scripts/check-f12.mjs` (15 Prüfungen) und `node scripts/check-f11.mjs`.
+
+**Wichtig für den nächsten Kundendurchgang:** Das gelieferte RTF trägt seine eigentliche
+Aussage in der **Durchstreichung** — neun Passagen sind gestrichen und damit widerrufen.
+Ein Text-Export zeigt gestrichenen und gültigen Text identisch. Kundendokumente deshalb
+immer im Quelltext auf `\strike` (RTF) bzw. `<w:strike>` (DOCX) prüfen, bevor daraus ein
+Auftrag abgeleitet wird.
+
+**Umgesetzt (alle im Code verifiziert):**
+- [x] **F12-1** Träger-Subline „Rechtsanwälte Karaoglan und Kuzu" aus Kopfzeile und
+      Mobilnavigation entfernt (31 Seiten). **Im Footer-Logo bleibt sie** — zusammen mit der
+      Berufsträgerzeile ist die BGH-Auflage (A-03) weiterhin auf jeder Seite erfüllt.
+      `check-f11.mjs` prüft die Subline jetzt gezielt im Footer.
+- [x] **F12-3** Listenpunkt „Mietrecht: …" auf `recht-zivilrecht.html` entfernt, ebenso aus
+      deren Meta-/OG-/Twitter-Description und aus der Leistungskachel auf `recht.html`.
+- [x] **F12-5** „Steuerberatung" als Navigations- und Bereichslabel vollständig entfernt:
+      Mega-Menü-Spalte (jetzt 3 statt 4 Spalten, CSS angepasst), Mobilnavigationsgruppe,
+      Footer-Link, Brotkrümel + JSON-LD, Overlines. „Steuererklärung" hängt jetzt unter
+      „Steuern". Seiten und URLs bleiben unverändert online.
+- [x] **F12-5g** Neuer Abschnitt „Für Unternehmer / Laufende Buchhaltung und Abschluss" auf
+      `steuerberatung-steuererklaerung.html` — drei anklickbare Karten (`a.card is-link`,
+      vorhandenes CSS, kein neues Regelwerk) zu Lohnbuchführung, Finanzbuchführung,
+      Jahresabschluss.
+- [x] **F12-6** `steuern-steuerstrafrecht.html` vollständig neu: SEO-Title, Meta-Description,
+      Subline, Einleitung, vier H2 in der vorgegebenen Reihenfolge. Notfall-Mobilnummer
+      0176 70235142 als `tel:`-Link freigegeben — **nur auf dieser Seite**.
+- [x] **F12-7** Sprachumschalter DE | TR | ENG auf allen Seiten, `hreflang="en"`,
+      neue englische Startseite `website/en/index.html`.
+- [x] Textfeinschliffe auf `index.html` und `kanzlei.html` (Willkommenstext,
+      Beratungsbereiche-Untertitel, Karriere-Teaser, Karte „Steuerliches Fachwissen",
+      Profile Ömer Karaoglan / Onur Kuzu / Sami Matar).
+
+**Nicht umgesetzt — bewusst:**
+- **F12-2** „Fachanwalt für Steuerrecht" war bereits mit Fassung 11 gestrichen. Die
+  Vertrauensleiste trägt die dort vorgegebene Ersatzformulierung „Tätigkeitsschwerpunkt
+  Steuerrecht" und bleibt unverändert (Rückfrage R-2).
+- **F12-4** Der gestrichene Zielgruppen-Kasten war nie gebaut. `check-f12.mjs` verhindert,
+  dass er später versehentlich entsteht.
+
+**Offen / Inhaber:**
+- [ ] Rückfragen **R-1 bis R-5** aus `11-Kundenaenderungen-Feinschliff-3.md` beantworten
+      (Beschriftung „TR + ENG", Kachel „Tätigkeitsschwerpunkt Steuerrecht", Türkei-Bezug in
+      Ömer Karaoglans Schwerpunkten, Mobilnummer auf weiteren Seiten, Zukunft von
+      `steuerberatung.html`).
+- [ ] **CMS-Abgleich vor dem nächsten Rebuild:** `cms/scripts/sync-f11-to-cms.mjs` gegen das
+      Produktiv-Strapi laufen lassen. Sonst gewinnen an den geänderten Textstellen die alten
+      CMS-Werte gegen `website/`.
+- [ ] Entscheidung, ob über die englische Startseite hinaus weitere Seiten übersetzt werden.
+
+**Nebenbefunde aus dem Feinschliff-3-Lauf — beide behoben:**
+- [x] **Türkisches Kontaktformular sendete nichts.** `website/tr/index.html` hatte weder
+      `data-anfrage-art` noch `<meta name="cms-api-base">`; `forms.js` zeigte deshalb nur die
+      clientseitige Erfolgsmeldung und verwarf die Eingabe. Zusätzlich hieß das Betrefffeld
+      `konu` — im Schema `anfrage` nicht vorhanden. Jetzt verdrahtet wie `kontakt.html`
+      (`art: termin`, Feld `anliegen`, Fehlerbox mit Telefon-/E-Mail-Rückfallweg).
+      **Nach dem Deploy mit einer Probeanfrage gegenprüfen** (TR und EN), keine Testdaten in
+      die Live-Datenbank geschrieben.
+- [x] **`en/index.html` wäre nie ausgeliefert worden.** `buildPassThrough()` reichte nur
+      `404.html` durch, `post-deploy.sh` spiegelt `dist/` mit `rsync --delete`. Die Datei steht
+      jetzt in der Pass-Through-Liste.

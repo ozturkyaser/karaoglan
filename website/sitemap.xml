@@ -6,6 +6,7 @@
     <loc>https://www.ra-karaoglan.de/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.ra-karaoglan.de/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.ra-karaoglan.de/tr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ra-karaoglan.de/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ra-karaoglan.de/"/>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -156,6 +157,17 @@
     <loc>https://www.ra-karaoglan.de/tr/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.ra-karaoglan.de/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.ra-karaoglan.de/tr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ra-karaoglan.de/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ra-karaoglan.de/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.ra-karaoglan.de/en/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.ra-karaoglan.de/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.ra-karaoglan.de/tr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ra-karaoglan.de/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ra-karaoglan.de/"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
